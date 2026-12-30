@@ -36,8 +36,11 @@ templates/resource.html          Starting point for a new resource page
 
 Current collections:
 
-- `coordination-collaboration-ai`: the ten resources for *Leading Coordination
-  and Collaboration in AI-Accelerated Organisations*, grouped by module.
+- `coordination-collaboration-ai`: the nine resources for *Close the AI
+  Performance Gap: From Faster Individuals to Effective Organisations*,
+  grouped by module.
+- `conflict-and-feedback`: two resources in a topic collection that does not
+  belong to a course.
 - `effective-meetings`: three resources for *Designing and Facilitating
   Meetings That Move Work Forward*, grouped by module.
 - `product-ownership`: ten resources and twelve printable templates for

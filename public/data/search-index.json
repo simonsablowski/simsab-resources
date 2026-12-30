@@ -7,7 +7,7 @@
   },
   {
    "slug": "coordination-collaboration-ai",
-   "title": "Leading Coordination and Collaboration in AI-Accelerated Organisations",
+   "title": "Close the AI Performance Gap: From Faster Individuals to Effective Organisations",
    "url": "/coordination-collaboration-ai/"
   },
   {
@@ -190,10 +190,10 @@
   },
   {
    "collection": "coordination-collaboration-ai",
-   "collectionTitle": "Leading Coordination and Collaboration in AI-Accelerated Organisations",
-   "number": "03",
-   "module": 2,
-   "moduleTitle": "Decision-Making and Alignment",
+   "collectionTitle": "Close the AI Performance Gap: From Faster Individuals to Effective Organisations",
+   "number": "01",
+   "module": 1,
+   "moduleTitle": "Wait Time Analysis",
    "title": "Decision Latency and Flow Diagnosis",
    "url": "/coordination-collaboration-ai/decision-latency-and-flow-diagnosis",
    "pdf": "/coordination-collaboration-ai/pdf/decision-latency-and-flow-diagnosis.pdf",
@@ -279,7 +279,7 @@
     {
      "id": "connecting-wait-time-analysis-to-decision-protocol-design",
      "heading": "Connecting wait time analysis to decision protocol design",
-     "text": "Wait time analysis is a powerful setup for decision protocol design because it makes the cost of poor decision-making visible in concrete terms. A decision gate that takes eight days is not an abstract governance problem — it is a visible delay in the analysis, with a calculable effect on lead time and customer value. When participants analyse their own work and find their decision gates, the conversation about decision protocols becomes practical rather than theoretical. The question shifts from \"what is best practice for decision-making?\" to \"what needs to be true about how we make decisions here in order to remove this specific wait?\" The three causes point the answer in a direction: name the right decision-maker, agree a rule, or bring the context to the decider earlier. This is the frame for the decision protocol design work in the Decision-Making and Alignment module."
+     "text": "Wait time analysis is a powerful setup for decision protocol design because it makes the cost of poor decision-making visible in concrete terms. A decision gate that takes eight days is not an abstract governance problem — it is a visible delay in the analysis, with a calculable effect on lead time and customer value. When participants analyse their own work and find their decision gates, the conversation about decision protocols becomes practical rather than theoretical. The question shifts from \"what is best practice for decision-making?\" to \"what needs to be true about how we make decisions here in order to remove this specific wait?\" The three causes point the answer in a direction: name the right decision-maker, agree a rule, or bring the context to the decider earlier. This is the frame for the decision protocol design work in the Decisions module."
     },
     {
      "id": "try-it-with-your-own-team",
@@ -295,10 +295,10 @@
   },
   {
    "collection": "coordination-collaboration-ai",
-   "collectionTitle": "Leading Coordination and Collaboration in AI-Accelerated Organisations",
-   "number": "04",
+   "collectionTitle": "Close the AI Performance Gap: From Faster Individuals to Effective Organisations",
+   "number": "02",
    "module": 2,
-   "moduleTitle": "Decision-Making and Alignment",
+   "moduleTitle": "Decisions",
    "title": "The Cynefin Framework",
    "url": "/coordination-collaboration-ai/cynefin-framework",
    "pdf": "/coordination-collaboration-ai/pdf/cynefin-framework.pdf",
@@ -358,10 +358,10 @@
   },
   {
    "collection": "coordination-collaboration-ai",
-   "collectionTitle": "Leading Coordination and Collaboration in AI-Accelerated Organisations",
-   "number": "05",
+   "collectionTitle": "Close the AI Performance Gap: From Faster Individuals to Effective Organisations",
+   "number": "04",
    "module": 2,
-   "moduleTitle": "Decision-Making and Alignment",
+   "moduleTitle": "Decisions",
    "title": "Facilitating Convergence",
    "url": "/coordination-collaboration-ai/facilitating-convergence",
    "pdf": "/coordination-collaboration-ai/pdf/facilitating-convergence.pdf",
@@ -448,10 +448,10 @@
   },
   {
    "collection": "coordination-collaboration-ai",
-   "collectionTitle": "Leading Coordination and Collaboration in AI-Accelerated Organisations",
-   "number": "06",
+   "collectionTitle": "Close the AI Performance Gap: From Faster Individuals to Effective Organisations",
+   "number": "05",
    "module": 3,
-   "moduleTitle": "Cross-Team Collaboration",
+   "moduleTitle": "Dependencies",
    "title": "Team Design and Dependency Discovery",
    "url": "/coordination-collaboration-ai/team-design-and-dependency-discovery",
    "pdf": "/coordination-collaboration-ai/pdf/team-design-and-dependency-discovery.pdf",
@@ -532,10 +532,10 @@
   },
   {
    "collection": "coordination-collaboration-ai",
-   "collectionTitle": "Leading Coordination and Collaboration in AI-Accelerated Organisations",
-   "number": "07",
+   "collectionTitle": "Close the AI Performance Gap: From Faster Individuals to Effective Organisations",
+   "number": "06",
    "module": 3,
-   "moduleTitle": "Cross-Team Collaboration",
+   "moduleTitle": "Dependencies",
    "title": "Competency and Skills Analysis",
    "url": "/coordination-collaboration-ai/competency-and-skills-analysis",
    "pdf": "/coordination-collaboration-ai/pdf/competency-and-skills-analysis.pdf",
@@ -584,7 +584,7 @@
     {
      "id": "skills-mapping-as-input-to-dependency-management",
      "heading": "Skills mapping as input to dependency management",
-     "text": "The direct connection between skills analysis and dependency discovery — the practice covered in Team Design and Dependency Discovery — is that most technical and knowledge dependencies can be loosened by adding capability to the dependent team. If Team A depends on Team B because Team B has a data engineering expert and Team A does not, there are three structural responses: develop a data engineering capability within Team A, move someone with data engineering skills from Team B to Team A, or formalise the dependency as a service relationship (which does not remove the dependency but makes it more manageable). Skills maps make these choices visible and concrete. Instead of a vague discussion about \"reducing dependencies,\" you can point to a specific skill gap in a specific team and evaluate specific options for addressing it. This is the connection between the skills mapping work in the Cross-Team Collaboration module and the broader coordination pattern design work that follows ."
+     "text": "The direct connection between skills analysis and dependency discovery — the practice covered in Team Design and Dependency Discovery — is that most technical and knowledge dependencies can be loosened by adding capability to the dependent team. If Team A depends on Team B because Team B has a data engineering expert and Team A does not, there are three structural responses: develop a data engineering capability within Team A, move someone with data engineering skills from Team B to Team A, or formalise the dependency as a service relationship (which does not remove the dependency but makes it more manageable). Skills maps make these choices visible and concrete. Instead of a vague discussion about \"reducing dependencies,\" you can point to a specific skill gap in a specific team and evaluate specific options for addressing it. This is the connection between the skills mapping work in the Dependencies module and the broader coordination pattern design work that follows ."
     },
     {
      "id": "current-vs-needed-the-strategic-gap",
@@ -600,10 +600,10 @@
   },
   {
    "collection": "coordination-collaboration-ai",
-   "collectionTitle": "Leading Coordination and Collaboration in AI-Accelerated Organisations",
-   "number": "08",
+   "collectionTitle": "Close the AI Performance Gap: From Faster Individuals to Effective Organisations",
+   "number": "07",
    "module": 3,
-   "moduleTitle": "Cross-Team Collaboration",
+   "moduleTitle": "Dependencies",
    "title": "Coordination Patterns and Flight Levels",
    "url": "/coordination-collaboration-ai/coordination-patterns-and-flight-levels",
    "pdf": "/coordination-collaboration-ai/pdf/coordination-patterns-and-flight-levels.pdf",
@@ -651,7 +651,7 @@
     {
      "id": "flight-levels",
      "heading": "Flight Levels",
-     "text": "The Flight Levels model, developed by Klaus Leopold, provides a framework for thinking about where in an organisation coordination should happen — and what kind of coordination is appropriate at each level. It borrows the aviation metaphor of altitude: different altitudes give you different views, and effective coordination requires being at the right altitude for the question you are trying to answer. Flight Level 1 is the level of individual teams — the altitude of day-to-day work. At this level, you can see individual tasks, stories, and work items. The coordination happening here is within-team: who is doing what, what is blocked, what is ready to be worked on. Kanban boards, daily standups, and sprint planning operate at Flight Level 1. The field of vision is wide in detail and narrow in scope. Flight Level 2 is the level of cross-team coordination — the altitude at which dependencies between teams become visible. At this level, you can see how work flows across team boundaries: where it gets stuck, where it accelerates, where team interfaces are creating overhead. The coordination happening at Flight Level 2 is between teams, not within them. A Flight Level 2 board shows the progress of capabilities or initiatives that span multiple teams, making the dependencies and blockers visible in one view. This is the level at which most of the coordination work in the Cross-Team Collaboration module operates. Flight Level 3 is the level of organisational strategy — the altitude at which portfolio-level decisions are made. At this level, you can see which initiatives the organisation is investing in, how those investments are distributed across strategic priorities, and whether the portfolio of work is aligned with organisational goals. The coordination happening at Flight Level 3 is about capacity allocation, strategic sequencing, and trade-off decisions between major initiatives."
+     "text": "The Flight Levels model, developed by Klaus Leopold, provides a framework for thinking about where in an organisation coordination should happen — and what kind of coordination is appropriate at each level. It borrows the aviation metaphor of altitude: different altitudes give you different views, and effective coordination requires being at the right altitude for the question you are trying to answer. Flight Level 1 is the level of individual teams — the altitude of day-to-day work. At this level, you can see individual tasks, stories, and work items. The coordination happening here is within-team: who is doing what, what is blocked, what is ready to be worked on. Kanban boards, daily standups, and sprint planning operate at Flight Level 1. The field of vision is wide in detail and narrow in scope. Flight Level 2 is the level of cross-team coordination — the altitude at which dependencies between teams become visible. At this level, you can see how work flows across team boundaries: where it gets stuck, where it accelerates, where team interfaces are creating overhead. The coordination happening at Flight Level 2 is between teams, not within them. A Flight Level 2 board shows the progress of capabilities or initiatives that span multiple teams, making the dependencies and blockers visible in one view. This is the level at which most of the coordination work in the Dependencies module operates. Flight Level 3 is the level of organisational strategy — the altitude at which portfolio-level decisions are made. At this level, you can see which initiatives the organisation is investing in, how those investments are distributed across strategic priorities, and whether the portfolio of work is aligned with organisational goals. The coordination happening at Flight Level 3 is about capacity allocation, strategic sequencing, and trade-off decisions between major initiatives."
     },
     {
      "id": "the-critical-insight-altitude-mismatch",
@@ -672,10 +672,10 @@
   },
   {
    "collection": "coordination-collaboration-ai",
-   "collectionTitle": "Leading Coordination and Collaboration in AI-Accelerated Organisations",
-   "number": "09",
+   "collectionTitle": "Close the AI Performance Gap: From Faster Individuals to Effective Organisations",
+   "number": "08",
    "module": 4,
-   "moduleTitle": "Stakeholder Management",
+   "moduleTitle": "Stakeholders and Meetings",
    "title": "Stakeholder Segmentation and Mapping",
    "url": "/coordination-collaboration-ai/stakeholder-segmentation-and-mapping",
    "pdf": "/coordination-collaboration-ai/pdf/stakeholder-segmentation-and-mapping.pdf",
@@ -738,10 +738,10 @@
   },
   {
    "collection": "coordination-collaboration-ai",
-   "collectionTitle": "Leading Coordination and Collaboration in AI-Accelerated Organisations",
-   "number": "10",
+   "collectionTitle": "Close the AI Performance Gap: From Faster Individuals to Effective Organisations",
+   "number": "09",
    "module": 4,
-   "moduleTitle": "Stakeholder Management",
+   "moduleTitle": "Stakeholders and Meetings",
    "title": "Alignment Cadences and Expectation Management",
    "url": "/coordination-collaboration-ai/alignment-cadences-and-expectation-management",
    "pdf": "/coordination-collaboration-ai/pdf/alignment-cadences-and-expectation-management.pdf",
