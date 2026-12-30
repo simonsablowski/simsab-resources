@@ -14,6 +14,11 @@
    "slug": "effective-meetings",
    "title": "Designing and Facilitating Meetings That Move Work Forward",
    "url": "/effective-meetings/"
+  },
+  {
+   "slug": "product-discovery-ai",
+   "title": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "url": "/product-discovery-ai/"
   }
  ],
  "resources": [
@@ -1238,6 +1243,105 @@
      "id": "five-practical-adjustments",
      "heading": "Five practical adjustments",
      "text": "Separating the facilitator from the content owner keeps the clock protected. When the same person is presenting the material and also managing the discussion and the time, timekeeping is usually the first thing to slip. Agreeing the decision criteria before the meeting , rather than during it, stops a Decide meeting turning into a debate about what \"good enough\" looks like. If the group agrees the standard in advance, the meeting itself can focus on applying it to the options in front of them. Unclear decision criteria are part of a missing protocol , one of the three main causes of slow decisions. Giving a recurring meeting a standing structure , the same shape every time, saves the time that would otherwise go into re-establishing the format at the start of each session. Novelty is expensive in a meeting that happens every week. Defaulting to written input before open discussion , the same principle behind brainwriting , moves the live conversation from restating positions to actually resolving disagreement, since everyone has already read what everyone else thinks. Closing with a short, explicit recap , what was decided, who owns the next step, and by when, prevents a meeting from trailing off without a clean end. A meeting that ends this way rarely needs a second meeting later just to re-establish what was agreed."
+    }
+   ]
+  },
+  {
+   "collection": "product-discovery-ai",
+   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "number": "02",
+   "module": 1,
+   "moduleTitle": "Collect Evidence from Users",
+   "title": "Discovery Conversations",
+   "url": "/product-discovery-ai/discovery-conversations",
+   "pdf": "/product-discovery-ai/pdf/discovery-conversations.pdf",
+   "summary": "How to ask about past behaviour instead of opinions, prepare with jobs to be done, find people to talk to, practise in a triad, avoid influencing the answers and record each conversation in an interview snapshot.",
+   "tags": [
+    "User research",
+    "Interviews"
+   ],
+   "readingTime": 8,
+   "concepts": [
+    {
+     "name": "Questions about past behaviour",
+     "id": "ask-about-past-behaviour"
+    },
+    {
+     "name": "Jobs to be done",
+     "id": "jobs-to-be-done"
+    },
+    {
+     "name": "Interview triad",
+     "id": "practising-in-a-triad"
+    },
+    {
+     "name": "Observer effect",
+     "id": "the-observer-effect"
+    },
+    {
+     "name": "Ladder of inference",
+     "id": "the-ladder-of-inference"
+    },
+    {
+     "name": "Interview snapshot",
+     "id": "the-interview-snapshot"
+    }
+   ],
+   "sections": [
+    {
+     "id": "what-this-resource-is-for",
+     "heading": "What this resource is for",
+     "text": "Conversations with the people who use a product are the cheapest form of evidence a team has. They reveal requirements that nobody wrote down and show where the team's assumptions differ from what actually happens. Many teams still avoid them, because users seem hard to reach or because the conversations seem slow. In practice, two or three conversations often change what a team builds. This resource describes how to ask questions that produce evidence, how to find people to talk to, how to practise, and how to record what you heard before you interpret it. It uses one example throughout: a fictional scheduling tool for small physiotherapy clinics, whose team wants to reduce the number of patients who do not come to their appointments by sending reminders on WhatsApp."
+    },
+    {
+     "id": "ask-about-past-behaviour",
+     "heading": "Ask about past behaviour",
+     "text": "The most natural questions about a new idea are also the least useful ones. A team might ask clinic staff whether they would use WhatsApp reminders, whether they think this is a good idea, or whether they would pay for it. Each of these questions asks the other person to predict the future. People are polite, and they are poor at predicting their own behaviour, so the answers are usually more positive than what they later do. Rob Fitzpatrick's advice is to ask about the person's life and about things that have already happened. The team in the example can ask when a patient last missed an appointment and what happened then, how the clinic handles such cases today, and what it has tried or paid for to solve the problem. The answers to the second set of questions describe events, and events can be checked and compared. They also show how much the problem matters. A clinic that calls every patient on the day before the appointment is already spending time on it. If someone has never tried to solve a problem, it may not be a problem worth solving. Some habits help during the conversation. Ask one question at a time and let the answer finish. Ask for a specific occasion when someone says that something happens \"often\" or \"usually\". Keep your own idea out of the conversation for as long as you can, because the other person will start to judge the idea instead of describing their work."
+    },
+    {
+     "id": "jobs-to-be-done",
+     "heading": "Jobs to be done as preparation",
+     "text": "Before a conversation, it helps to think about what the person is trying to achieve. Clayton Christensen described this with the idea of jobs to be done: people hire a product to make progress in a particular situation. A job can be written in three parts, which are the situation (\"when\"), the motivation (\"I want to\") and the expected outcome (\"so I can\"). For a clinic, one job could read as follows: when a patient cancels at short notice, I want to fill the slot quickly, so I can keep the day's revenue. The sentence describes a situation and not a product. This makes it easier to see the alternatives that people already use, such as a telephone list or a paper calendar, and to ask about them. A job written before the conversation is a guess. Use it to prepare your questions, and change it when the answers show that the situation or the motivation is different."
+    },
+    {
+     "id": "finding-people-to-talk-to",
+     "heading": "Finding people to talk to",
+     "text": "The most common reason for not talking to users is that they seem difficult to reach. Four routes usually lead to a conversation within a week. Support and sales teams know who has recently been in contact and what they asked about. Existing users often agree to a short conversation if the message is specific about the time needed, for example twenty minutes. Colleagues and partners can introduce you to people who do not yet use the product. If none of these routes is open, talk to colleagues who meet users in their daily work. Their account is second-hand, so note that it is, and try to confirm the important points with a user later. You do not need many conversations to begin. One or two are enough to discover that a question was badly chosen or that the problem looks different from what the team expected."
+    },
+    {
+     "id": "practising-in-a-triad",
+     "heading": "Practising in a triad",
+     "text": "Interviewing is a skill that improves with practice and feedback. A simple way to practise is the interview triad, in which three people take the roles of interviewer, user and observer. The interviewer asks about a real past situation. The user answers from what really happened and does not play an invented role, because invented answers cannot be checked and teach the interviewer the wrong habits. The observer does not take part in the conversation and notes two things: leading questions, and what the user actually did. An interview lasts eight minutes and is followed by two minutes of feedback, in which the observer reports one leading question and one thing the user did. The three people then exchange roles. After three rounds, each of them has played every role, and the whole exercise takes about half an hour. The observer's notes are often surprising to the interviewer. Questions such as \"That must be annoying, isn't it?\" sound like sympathy while you are asking them, and are clearly leading when someone reads them back."
+    },
+    {
+     "id": "the-observer-effect",
+     "heading": "The observer effect",
+     "text": "In the early twentieth century, a horse in Germany known as Clever Hans seemed to be able to count. He tapped his hoof until he reached the right answer. It turned out that he was reacting to small cues from the people watching him, who relaxed when he reached the correct number. An interview works in a similar way. Your questions, your facial expression, a nod or a pause tell the other person which answer you hope for. Most people want to be helpful and will move towards it. You cannot remove this influence completely, but you can reduce it: ask open and neutral questions, react in the same calm way to answers that support your idea and to answers that do not, and allow silence instead of suggesting an answer."
+    },
+    {
+     "id": "the-ladder-of-inference",
+     "heading": "The ladder of inference",
+     "text": "Chris Argyris described how people move from what they observe to what they do, often without noticing the steps in between. This is known as the ladder of inference. At the bottom is the observable data. We select some of it, add meaning, make assumptions, draw conclusions, form beliefs and then act. In interviews the climb happens quickly. A receptionist says, \"I call some patients the day before.\" An interviewer who hopes to build reminders may hear that the receptionist wants the calls to be automated. The data says only that some patients are called. It does not say which patients, why those, or whether the receptionist would like to stop. To climb down, ask four questions. What data is this conclusion based on? What else could it mean? Which assumptions am I making? What would change my mind? The answers often lead to the next interview question, for example: \"How do you decide whom to call?\""
+    },
+    {
+     "id": "the-interview-snapshot",
+     "heading": "The interview snapshot",
+     "text": "The interview snapshot, a format introduced by Teresa Torres, records each conversation in a form that can be compared with others. The version used here has four fields, filled in this order. Person and date: who you spoke to, in what role, and when. What they did: the events and actions they described, in the order in which they happened. Direct quote: one or two sentences in their own words. Opportunity: the need, difficulty or wish that you see in what they told you. The order matters because it keeps observation and interpretation apart. Write down what happened before you decide what it means. An opportunity that cannot be traced back to an action or a quote is an assumption, and it should be recorded as one. In the example, a snapshot could read like this. Person and date: a receptionist at a small clinic. What they did: telephoned patients by hand on the afternoon before their appointments and did not reach all of them. Direct quote: \"If I get the answering machine, I never know whether they will come.\" Opportunity: the clinic cannot tell in advance which patients will not attend. The quote is invented for this example. In your own snapshots, use only words that were really said. Fill in the snapshot directly after the conversation, while you still remember the details. Keep the snapshots together, because later steps depend on them: a summary produced with AI should be checked against them, and every opportunity in an opportunity solution tree should lead back to at least one of them."
+    },
+    {
+     "id": "try-it-with-your-own-initiative",
+     "heading": "Try it with your own initiative",
+     "text": "Plan one or two hours for the following steps. Write down one job that your users are trying to get done, with situation, motivation and expected outcome. Prepare three questions about past behaviour. Check that none of them asks what someone would do. Choose one of the four routes and arrange one or two conversations. If conversations are not possible, review existing research instead. Fill in an interview snapshot directly after each conversation. Mark every statement in your opportunity field that goes beyond what was said, and turn it into a question for the next conversation."
+    },
+    {
+     "id": "templates",
+     "heading": "Templates",
+     "text": "A printable A4 worksheet for recording three conversations. Interview Snapshot Record what happened before you interpret it. Download PDF"
+    },
+    {
+     "id": "further-reading",
+     "heading": "Further reading",
+     "text": "Fitzpatrick, R. The Mom Test: How to talk to customers and learn if your business is a good idea when everyone is lying to you, 2013. It is a short and practical guide to questions that people cannot answer with politeness alone. Torres, T. Continuous Discovery Habits: Discover Products that Create Customer Value and Business Value, Product Talk, 2021. It shows how interviews and snapshots become a weekly routine of a product team. Christensen, C. M., Hall, T., Dillon, K. & Duncan, D. S. \"Know Your Customers' 'Jobs to Be Done'\", Harvard Business Review, September 2016. It introduces the idea of jobs to be done with examples. Portigal, S. Interviewing Users: How to Uncover Compelling Insights, second edition, Rosenfeld Media, 2023. It covers the craft of preparing and conducting interviews in detail. Argyris, C. Overcoming Organizational Defenses: Facilitating Organizational Learning, Allyn & Bacon, 1990. It places the ladder of inference in a wider account of how people and organisations learn."
     }
    ]
   }
