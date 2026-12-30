@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.svg?v=972ed35e" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32x32.png?v=972ed35e" type="image/png" sizes="32x32">
+  <link rel="icon" href="/favicon.ico?v=972ed35e" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=972ed35e">
+  <link rel="manifest" href="/site.webmanifest">
+  <title>Specs for Humans and Agents — Resource Library</title>
+  <meta name="description" content="What a colleague would ask and an agent would guess, the story template with constraints and non-goals, acceptance examples, the slice specification, a review checklist and a weak specification improved.">
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="Specs for Humans and Agents">
+  <meta property="og:description" content="What a colleague would ask and an agent would guess, the story template with constraints and non-goals, acceptance examples, the slice specification, a review checklist and a weak specification improved.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Resource Library">
+  <meta property="og:url" content="https://resources.simsab.net/product-discovery-ai/specs-for-humans-and-agents">
+  <meta property="og:image" content="https://resources.simsab.net/product-discovery-ai/og/specs-for-humans-and-agents.png?v=70da7594">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="resource:collection" content="product-discovery-ai">
+  <meta name="resource:collection-title" content="Product Discovery in the AI Era: From Cheap Code to Products Worth Building">
+  <meta name="resource:number" content="10">
+  <meta name="resource:module" content="4">
+  <meta name="resource:module-title" content="Write Specs a Coding Agent Cannot Get Wrong">
+  <meta name="resource:tags" content="Specification, AI">
+  <meta name="resource:reading-time" content="5">
+  <link rel="preconnect" href="https://courses.simsab.net">
+  <link rel="stylesheet" href="https://courses.simsab.net/css/styles.css">
+  <link rel="stylesheet" href="/css/resources.css">
+  <link rel="stylesheet" href="/css/templates.css">
+</head>
+<body class="resource-page">
+
+  <div class="page-shell">
+
+    <!-- HERO -->
+    <header class="hero">
+      <div class="container">
+        <div class="hero-bar">
+          <nav aria-label="Breadcrumb">
+            <ol class="breadcrumb">
+              <li><a href="/">Resource library</a></li>
+              <li><a href="/product-discovery-ai/">Product Discovery in the AI Era</a></li>
+              <li>Write Specs a Coding Agent Cannot Get Wrong</li>
+            </ol>
+          </nav>
+          <a class="btn btn-download" href="pdf/specs-for-humans-and-agents.pdf" download>Download PDF</a>
+        </div>
+
+        <p class="eyebrow">Write Specs a Coding Agent Cannot Get Wrong</p>
+
+        <h1>Specs for Humans and Agents</h1>
+
+        <p class="lead">What a colleague would ask and an agent would guess, the story template with constraints and non-goals, acceptance examples, the slice specification, a review checklist and a weak specification improved.</p>
+
+        <div class="badges">
+          <span class="badge">5 min read</span>
+          <span class="badge">Specification</span>
+          <span class="badge">AI</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="resource-layout">
+      <main class="main-content" id="content">
+
+        <section aria-labelledby="what-this-resource-is-for">
+          <div class="container prose">
+            <h2 id="what-this-resource-is-for">What this resource is for</h2>
+            <p>A team or a coding agent builds what the specification says, which is not always what its author meant. This resource describes what to write down so that others do not have to guess, and how to check a specification before work starts.</p>
+            <p>The example is the fictional scheduling tool for small physiotherapy clinics and its reminders on WhatsApp.</p>
+          </div>
+        </section>
+        <section aria-labelledby="colleagues-and-agents">
+          <div class="container prose">
+            <h2 id="colleagues-and-agents">What a colleague asks and an agent guesses</h2>
+            <figure>
+              <img src="img/specs-for-humans-and-agents.webp" alt="A colleague would ask which patients and which clinics, what happens if the patient does not reply, and whether something is in scope. An agent will guess the audience when you do not name it, edge cases you did not mention and anything you left out of scope. Write down context, examples, constraints and non-goals." width="1802" height="681" loading="lazy">
+            </figure>
+            <p>A colleague who reads a vague specification asks questions. Which patients and which clinics? What happens if the patient does not reply? Is this in scope? An agent usually does not ask. It chooses an audience when none is named, handles unmentioned cases in whatever way seems plausible and may build things that were meant to be left out.</p>
+            <p>A specification for both therefore needs four things in writing: <strong>context</strong>, which explains who it is for and why; <strong>examples</strong> of the expected behaviour; <strong>constraints</strong> that the solution must respect; and <strong>non-goals</strong>. Whatever is not written down becomes a guess.</p>
+          </div>
+        </section>
+        <section aria-labelledby="the-story-template">
+          <div class="container prose">
+            <h2 id="the-story-template" data-concept="User story">The story template</h2>
+            <p>A common template names who needs something, what they need and why it matters to them. Two additions make it far more precise.</p>
+            <ul>
+              <li>As a clinic admin</li>
+              <li>I want to switch on WhatsApp reminders for one location,</li>
+              <li>in order to reduce no-shows.</li>
+              <li><strong>Constraints:</strong> only approved templates, no treatment details in the message.</li>
+              <li><strong>Non-goals:</strong> rescheduling, waitlist.</li>
+            </ul>
+            <p>The first three lines give the context. The last two take a minute to write and remove a large part of the guessing.</p>
+            <p id="constraints" class="term" data-concept="Constraints"><strong>Constraints</strong> are rules that the solution must follow, for example legal, technical or content rules.</p>
+            <p id="non-goals" class="term" data-concept="Non-goals"><strong>Non-goals</strong> state what will not be done. They matter especially for agents, because an agent that is not told where to stop often keeps going.</p>
+          </div>
+        </section>
+        <section aria-labelledby="acceptance-examples">
+          <div class="container prose">
+            <h2 id="acceptance-examples" data-concept="Given, when, then">Acceptance examples</h2>
+            <p>Acceptance criteria can be written as examples with a starting point, an event and an expected result, usually introduced by the words given, when and then.</p>
+            <ul>
+              <li><strong>Given</strong> a patient with an appointment tomorrow at 10:00 who has opted in,</li>
+              <li><strong>when</strong> it is 10:00 today,</li>
+              <li><strong>then</strong> they receive the WhatsApp reminder with the clinic name and time.</li>
+            </ul>
+            <p>Each example can be checked, by a person or by an automated test, so that nobody has to interpret what "done" means. Write one for the normal case first and then one for each edge case you can think of.</p>
+          </div>
+        </section>
+        <section aria-labelledby="the-slice-specification">
+          <div class="container prose">
+            <h2 id="the-slice-specification">The slice specification</h2>
+            <p id="slice-spec" class="term" data-concept="Slice spec"><strong>A slice spec</strong> describes one release that runs from end to end. It has four parts: the slice, which is the thinnest complete version that tests the bet; the non-goals; the constraints; and the acceptance examples.</p>
+            <figure>
+              <img src="img/slice-spec-example.webp" alt="Slice spec for the clinic example. Slice: a clinic admin switches on WhatsApp reminders for one location and patients confirm by reply. Non-goals: rescheduling, waitlist, patient preference page, languages other than English and German. Constraints: only approved WhatsApp templates, no treatment details in the message, reminder goes out 24 hours before the appointment. Acceptance examples: an opted-in patient with an appointment tomorrow at 10:00 gets a reminder at 10:00 today with clinic name and time; reply 1 shows Confirmed within one minute; without opt-in or WhatsApp number an SMS reminder is sent; any other reply leaves the status unchanged and flags it to the front desk; a booking less than 24 hours ahead gets no reminder." width="1802" height="719" loading="lazy">
+            </figure>
+            <p>In the example, the slice covers one location and not all of them, so that it stays small. The non-goals rule out rescheduling, a waitlist, a page for patient preferences and languages other than English and German. Without them, an agent could easily build a way to reschedule, because it seems helpful. The five acceptance examples cover the normal case and four edge cases.</p>
+          </div>
+        </section>
+        <section aria-labelledby="the-review-checklist">
+          <div class="container prose">
+            <h2 id="the-review-checklist" data-concept="Spec review">The review checklist</h2>
+            <p>A specification is ready when the team can start work on it without further clarification. Check three things.</p>
+            <ul>
+              <li><strong>Clear:</strong> the examples cover the normal case and the edge cases, and the non-goals are named.</li>
+              <li><strong>Feasible:</strong> the constraints are stated, and the work is small enough for one slice.</li>
+              <li><strong>Testable:</strong> each example can be checked, and nobody has to guess.</li>
+            </ul>
+            <p>Then ask one further question: could someone build the wrong thing from this? If the answer is yes, the specification is not ready. Ask a person who did not write it, since authors read their own intention into the text.</p>
+          </div>
+        </section>
+        <section aria-labelledby="weak-and-improved">
+          <div class="container prose">
+            <h2 id="weak-and-improved" data-concept="Weak spec">A weak specification and an improved one</h2>
+            <p>Here is a weak specification: "As a clinic admin I want WhatsApp reminders so patients show up. Reminders should go out before appointments. It should be easy to use."</p>
+            <p>A team or an agent would have to guess how long before the appointment the message is sent, which patients receive it, what happens without WhatsApp or without consent, what the message says, what happens when the patient replies and what "easy to use" means. Each of these is a decision that someone will make. If the specification does not make it, whoever builds the feature will.</p>
+            <p>The improved version is the slice spec above. It names one location and a single way to confirm, fixes the time at 24 hours before the appointment, limits the content of the message, states what happens without opt-in and with an unexpected reply, and lists what is not part of this release. "Easy to use" has been replaced by behaviour that can be observed: a reply of 1 shows the appointment as confirmed within one minute.</p>
+          </div>
+        </section>
+        <section aria-labelledby="writing-context">
+          <div class="container prose">
+            <h2 id="writing-context">Writing context that helps</h2>
+            <p>Context is the part that authors most often leave out, because it is obvious to them. State who the users are, what they are trying to achieve and how the slice connects to the bet. A few sentences are enough. In the example, the reader should know that the clinics are small, that the front desk currently calls patients by hand and that the aim is to reduce missed appointments.</p>
+            <p>Context lets a colleague or an agent make better choices in cases that no example covers. It does not replace the examples and constraints. Where a choice matters, write it down as one of those, so that it does not depend on how the reader interprets the background.</p>
+          </div>
+        </section>
+        <section aria-labelledby="keeping-the-spec-current">
+          <div class="container prose">
+            <h2 id="keeping-the-spec-current">Keeping the specification current</h2>
+            <p>A specification is often wrong in some detail when work starts. When a question comes up during development, answer it and add the answer to the text, ideally as a further example. The next person, or the next run of an agent, then works from the same information. Keep the specification next to the code or the backlog item, so that there is one version and not several copies.</p>
+          </div>
+        </section>
+        <section aria-labelledby="try-it-with-your-own-initiative">
+          <div class="container prose">
+            <h2 id="try-it-with-your-own-initiative">Try it with your own initiative</h2>
+            <ol>
+              <li>Write your first slice in one or two sentences.</li>
+              <li>List what you will not do, especially what an agent might add because it seems useful.</li>
+              <li>State the constraints.</li>
+              <li>Write one acceptance example for the normal case and at least three for edge cases.</li>
+              <li>Ask a colleague how the text could be built wrongly, and close the gaps they find.</li>
+            </ol>
+          </div>
+        </section>
+        <section class="templates-section" aria-labelledby="templates">
+          <div class="container prose">
+            <h2 id="templates">Templates</h2>
+            <p>Printable A4 worksheets for applying this resource to your own initiative.</p>
+            <ul class="template-list">
+              <li>
+                <a class="template-name" href="templates/slice-spec">Slice Spec</a>
+                <span class="template-desc">Describe the slice, its non-goals, constraints and acceptance examples.</span>
+                <span class="template-links"><a href="templates/pdf/slice-spec.pdf" download>Download PDF</a></span>
+              </li>
+              <li>
+                <a class="template-name" href="templates/spec-review-checklist">Spec Review Checklist</a>
+                <span class="template-desc">Check that a specification is clear, feasible and testable.</span>
+                <span class="template-links"><a href="templates/pdf/spec-review-checklist.pdf" download>Download PDF</a></span>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section aria-labelledby="further-reading">
+          <div class="container prose">
+            <h2 id="further-reading">Further reading</h2>
+            <ul class="reading-list">
+              <li>Adzic, G. Specification by Example: How Successful Teams Deliver the Right Software, Manning, 2011. It shows how concrete examples become shared requirements and tests.</li>
+              <li>North, D. "Introducing BDD", 2006. The article presents behaviour-driven development, in which examples are written as given, when and then.</li>
+              <li>Fowler, M. "Given When Then", martinfowler.com. It is a short explanation of this style of writing examples.</li>
+              <li>Cohn, M. User Stories Applied: For Agile Software Development, 2004. It explains how stories and acceptance criteria work together.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- RELATED RESOURCES -->
+        <section class="related" aria-labelledby="related-resources">
+          <div class="container">
+            <p class="eyebrow">Keep reading</p>
+            <h2 id="related-resources">Related resources</h2>
+            <div class="related-list">
+              <a class="card" href="/product-discovery-ai/story-map-to-first-slice">
+                <span class="card-kicker">Write Specs a Coding Agent Cannot Get Wrong</span>
+                <h3>From Story Map to First Slice</h3>
+                <p>Choose the slice that you specify.</p>
+              </a>
+              <a class="card" href="/product-discovery-ai/the-product-bet">
+                <span class="card-kicker">Turn an Idea Into a Product Bet</span>
+                <h3>The Product Bet</h3>
+                <p>Keep the specification within the bet.</p>
+              </a>
+              <a class="card" href="/effective-meetings/running-an-efficient-meeting">
+                <span class="card-kicker">Designing and Facilitating Meetings</span>
+                <h3>Running an Efficient Meeting</h3>
+                <p>Keep a review of a specification focused.</p>
+              </a>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- PREVIOUS / NEXT -->
+        <section class="pager-section" aria-label="Previous and next resource">
+          <nav class="container pager">
+            <a class="prev" href="story-map-to-first-slice"><span class="card-kicker">Previous</span>From Story Map to First Slice</a>
+          </nav>
+        </section>
+
+      </main>
+
+      <aside class="toc-col" aria-label="On this page">
+        <details class="toc" open>
+          <summary>On this page</summary>
+          <nav>
+            <ol>
+              <li><a href="#what-this-resource-is-for">What this resource is for</a></li>
+              <li><a href="#colleagues-and-agents">What a colleague asks and an agent guesses</a></li>
+              <li><a href="#the-story-template">The story template</a></li>
+              <li><a href="#acceptance-examples">Acceptance examples</a></li>
+              <li><a href="#the-slice-specification">The slice specification</a></li>
+              <li><a href="#the-review-checklist">The review checklist</a></li>
+              <li><a href="#weak-and-improved">A weak specification and an improved one</a></li>
+              <li><a href="#writing-context">Writing context that helps</a></li>
+              <li><a href="#keeping-the-spec-current">Keeping the specification current</a></li>
+              <li><a href="#try-it-with-your-own-initiative">Try it with your own initiative</a></li>
+              <li><a href="#templates">Templates</a></li>
+              <li><a href="#further-reading">Further reading</a></li>
+            </ol>
+          </nav>
+          <div class="toc-actions">
+            <p><a href="pdf/specs-for-humans-and-agents.pdf" download>Download as PDF</a></p>
+            <p><a href="/product-discovery-ai/">All resources for this course</a></p>
+            <p><a href="/">Search the library</a></p>
+          </div>
+        </details>
+      </aside>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          © Simon Sablowski &amp; Giuseppe De Simone
+          <a href="https://courses.simsab.net/legal-notice">Legal notice</a>
+          <a href="https://courses.simsab.net/privacy-policy">Privacy policy</a>
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/js/resource.js" defer></script>
+</body>
+</html>

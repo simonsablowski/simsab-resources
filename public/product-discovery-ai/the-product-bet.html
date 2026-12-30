@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.svg?v=972ed35e" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32x32.png?v=972ed35e" type="image/png" sizes="32x32">
+  <link rel="icon" href="/favicon.ico?v=972ed35e" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=972ed35e">
+  <link rel="manifest" href="/site.webmanifest">
+  <title>The Product Bet — Resource Library</title>
+  <meta name="description" content="The five parts of a product bet, expected value and appetite, four kinds of business value, cost of delay, Weighted Shortest Job First, stop criteria and a worked example.">
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="The Product Bet">
+  <meta property="og:description" content="The five parts of a product bet, expected value and appetite, four kinds of business value, cost of delay, Weighted Shortest Job First, stop criteria and a worked example.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Resource Library">
+  <meta property="og:url" content="https://resources.simsab.net/product-discovery-ai/the-product-bet">
+  <meta property="og:image" content="https://resources.simsab.net/product-discovery-ai/og/the-product-bet.png?v=70da7594">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="resource:collection" content="product-discovery-ai">
+  <meta name="resource:collection-title" content="Product Discovery in the AI Era: From Cheap Code to Products Worth Building">
+  <meta name="resource:number" content="08">
+  <meta name="resource:module" content="3">
+  <meta name="resource:module-title" content="Turn an Idea Into a Product Bet">
+  <meta name="resource:tags" content="Product bet, Prioritisation">
+  <meta name="resource:reading-time" content="5">
+  <link rel="preconnect" href="https://courses.simsab.net">
+  <link rel="stylesheet" href="https://courses.simsab.net/css/styles.css">
+  <link rel="stylesheet" href="/css/resources.css">
+  <link rel="stylesheet" href="/css/templates.css">
+</head>
+<body class="resource-page">
+
+  <div class="page-shell">
+
+    <!-- HERO -->
+    <header class="hero">
+      <div class="container">
+        <div class="hero-bar">
+          <nav aria-label="Breadcrumb">
+            <ol class="breadcrumb">
+              <li><a href="/">Resource library</a></li>
+              <li><a href="/product-discovery-ai/">Product Discovery in the AI Era</a></li>
+              <li>Turn an Idea Into a Product Bet</li>
+            </ol>
+          </nav>
+          <a class="btn btn-download" href="pdf/the-product-bet.pdf" download>Download PDF</a>
+        </div>
+
+        <p class="eyebrow">Turn an Idea Into a Product Bet</p>
+
+        <h1>The Product Bet</h1>
+
+        <p class="lead">The five parts of a product bet, expected value and appetite, four kinds of business value, cost of delay, Weighted Shortest Job First, stop criteria and a worked example.</p>
+
+        <div class="badges">
+          <span class="badge">5 min read</span>
+          <span class="badge">Product bet</span>
+          <span class="badge">Prioritisation</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="resource-layout">
+      <main class="main-content" id="content">
+
+        <section aria-labelledby="what-this-resource-is-for">
+          <div class="container prose">
+            <h2 id="what-this-resource-is-for">What this resource is for</h2>
+            <p>A good idea is not yet a good decision. Before a team spends weeks on it, the people who decide need to see what the problem is, what is known about it, what success is worth, what it may cost and when to stop. A product bet puts this on one page. It is called a bet because the outcome is uncertain, and the page makes the stake and the conditions for stopping visible before the money is spent.</p>
+            <p>The example is the fictional scheduling tool for small physiotherapy clinics and its reminders on WhatsApp.</p>
+          </div>
+        </section>
+        <section aria-labelledby="the-five-parts">
+          <div class="container prose">
+            <h2 id="the-five-parts" data-concept="Product bet">The five parts of a product bet</h2>
+            <ol>
+              <li><strong>Problem and evidence:</strong> which problem are we solving, and what shows that it is real?</li>
+              <li><strong>Hypothesis:</strong> we believe that a certain action will lead to a certain result.</li>
+              <li><strong>Appetite and success metrics:</strong> how much will we spend, and how will we know that it worked?</li>
+              <li><strong>Expected value and cost of delay:</strong> what is it worth if it works, and what does waiting cost?</li>
+              <li><strong>Stop criteria and what we will not do:</strong> when do we stop, and what is out of scope?</li>
+            </ol>
+            <p>The first version of a bet contains the evidence that exists so far, for example from interviews and from existing data. It is updated when a test has run, so that the decision to continue rests on the newest results.</p>
+          </div>
+        </section>
+        <section aria-labelledby="expected-value-and-appetite">
+          <div class="container prose">
+            <h2 id="expected-value-and-appetite">Expected value and appetite</h2>
+            <p id="expected-value" class="term" data-concept="Expected value"><strong>Expected value</strong> is what the bet is worth if it works, together with how likely that is. In the example, keeping 20 more clinics is worth about 48,000 euros a year. The number is an estimate, so write down how you arrived at it and how confident you are.</p>
+            <p id="appetite" class="term" data-concept="Appetite"><strong>Appetite</strong> is how much you are willing to spend, set before you start. In the example it is six weeks and one team of four. The term comes from Ryan Singer's book Shape Up. An appetite is a limit and not an estimate. If the work does not fit, you reduce the scope or stop, instead of extending the budget.</p>
+          </div>
+        </section>
+        <section aria-labelledby="kinds-of-business-value">
+          <div class="container prose">
+            <h2 id="kinds-of-business-value" data-concept="Business value">Four kinds of business value</h2>
+            <p>To estimate what a bet is worth, it helps to name how it creates value.</p>
+            <ul>
+              <li><strong>New business:</strong> winning new customers.</li>
+              <li><strong>Up-selling:</strong> selling more to existing customers.</li>
+              <li><strong>Retention:</strong> keeping the customers you have.</li>
+              <li><strong>Operational efficiency:</strong> reducing cost and effort.</li>
+            </ul>
+            <p>The kind of value tells you what to measure. A bet on retention is measured by how many customers stay, not by the number of new registrations. The clinic example is mainly about retention, since the team expects clinics to stay when their administrative work becomes smaller.</p>
+          </div>
+        </section>
+        <section aria-labelledby="cost-of-delay">
+          <div class="container prose">
+            <h2 id="cost-of-delay" data-concept="Cost of delay">Cost of delay</h2>
+            <p>Cost of delay is what waiting costs. It grows in different ways for different kinds of work.</p>
+            <figure>
+              <img src="img/cost-of-delay.webp" alt="How the cost of delay grows with time for four kinds of work. Expedite: very urgent, cost rises at once. Fixed date: cost jumps after a deadline. Standard: cost rises steadily over time. Intangible: little cost now, more later." width="1802" height="707" loading="lazy">
+            </figure>
+            <p><strong>Expedite</strong> work is very urgent, and its cost rises at once. <strong>Fixed date</strong> work costs little until a deadline and then much more, as with a date set by a regulation. <strong>Standard</strong> work costs a steady amount for every week it waits. <strong>Intangible</strong> work costs little now and more later, as with technical debt. Knowing the kind helps to decide when a bet has to start, and not only whether it is worth doing.</p>
+            <p id="weighted-shortest-job-first" class="term" data-concept="Weighted Shortest Job First"><strong>Weighted Shortest Job First</strong> combines cost of delay with effort: the cost of delay of an item is divided by its size, and the items with the highest result are done first. If two items have the same cost of delay, doing the shorter one first reduces the total cost of waiting, because the other one waits for less time. The numbers are rough estimates, so use the result to start a discussion about order and not to replace it.</p>
+          </div>
+        </section>
+        <section aria-labelledby="stop-criteria">
+          <div class="container prose">
+            <h2 id="stop-criteria" data-concept="Stop criteria">Stop criteria</h2>
+            <p>Stop criteria state in advance when the team will end the work. They are agreed while nobody is attached to a result yet, which is much easier than deciding after weeks of effort. A useful criterion names a measure or an event and a point in time. It is also clear who checks it.</p>
+            <p>The list of what will not be done belongs to the same part. It protects the appetite, because work that is excluded cannot enter the scope unnoticed.</p>
+          </div>
+        </section>
+        <section aria-labelledby="worked-example">
+          <div class="container prose">
+            <h2 id="worked-example" data-concept="Bet example">Worked example</h2>
+            <figure>
+              <img src="img/product-bet-example.webp" alt="Product bet for WhatsApp reminders in small physiotherapy clinics. Problem and evidence: small clinics lose about 14 percent of appointments to no-shows; in the test, no-shows fell 4.1 points and 68 percent of patients replied; nine of 12 front-desk staff described calling patients by hand. Hypothesis: with WhatsApp reminders and reply to confirm, no-shows fall below 10 percent in pilot clinics. Appetite and success metrics: 6 weeks, one team of four; no-show rate down 3 or more points after 8 weeks. Expected value and cost of delay: each 5-point drop is worth about 1,200 euros a month per clinic; keeping 20 more clinics adds about 48,000 euros a year; each month of delay costs about one deal. Stop if the gain is under 1.5 points after 4 weeks or approval is missing by week 3. Not doing: two-way chat, payments, other languages." width="1802" height="735" loading="lazy">
+            </figure>
+            <p>This version of the bet was written after the test. The problem is that small clinics lose about 14 percent of their appointments to patients who do not come. In the test, no-shows fell by 4.1 points and 68 percent of patients replied, and nine of twelve front-desk staff described calling patients by hand. Both results meet the threshold set before the test.</p>
+            <p>The hypothesis is that reminders on WhatsApp with a reply to confirm will bring no-shows below 10 percent in pilot clinics. The appetite is six weeks and one team of four. The bet counts as successful if the rate of no-shows in pilot clinics is at least 3 points lower after eight weeks.</p>
+            <p>Each drop of 5 points is worth about 1,200 euros a month for each clinic. Keeping 20 more clinics adds about 48,000 euros a year, and each month of delay costs about one deal. The team stops if the gain is under 1.5 points after four weeks or if approval is missing by week three. It will not build a two-way chat, payments or other languages.</p>
+          </div>
+        </section>
+        <section aria-labelledby="using-the-bet">
+          <div class="container prose">
+            <h2 id="using-the-bet">Using the bet in a decision</h2>
+            <p>Share the page before the meeting in which the decision is taken, so that the time can be used for questions. Useful questions are: what evidence shows that this problem is real? What is it worth if it works? When would we stop? The person who decides can accept the bet, decline it or ask for a cheaper test first.</p>
+            <p>Record the decision and its date on the page. At the point named in the stop criteria, open it again and compare what happened with what was expected. This habit improves later estimates, and it makes stopping a planned outcome instead of a failure.</p>
+          </div>
+        </section>
+        <section aria-labelledby="try-it-with-your-own-initiative">
+          <div class="container prose">
+            <h2 id="try-it-with-your-own-initiative">Try it with your own initiative</h2>
+            <ol>
+              <li>Write the problem and list the evidence you have today, including what is missing.</li>
+              <li>Complete the sentence "We believe that ... will lead to ...".</li>
+              <li>Set the appetite before you estimate the work.</li>
+              <li>Name the kind of value, estimate it and note what a month of delay costs.</li>
+              <li>Write stop criteria with a measure and a date, and list what you will not do.</li>
+            </ol>
+          </div>
+        </section>
+        <section class="templates-section" aria-labelledby="templates">
+          <div class="container prose">
+            <h2 id="templates">Templates</h2>
+            <p>A printable A4 worksheet for applying this resource to your own initiative.</p>
+            <ul class="template-list">
+              <li>
+                <a class="template-name" href="templates/product-bet">Product Bet</a>
+                <span class="template-desc">Put the evidence, the value, the appetite and the stop criteria on one page.</span>
+                <span class="template-links"><a href="templates/pdf/product-bet.pdf" download>Download PDF</a></span>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section aria-labelledby="further-reading">
+          <div class="container prose">
+            <h2 id="further-reading">Further reading</h2>
+            <ul class="reading-list">
+              <li>Singer, R. Shape Up: Stop Running in Circles and Ship Work that Matters, Basecamp, 2019. It explains appetite and how to shape work before committing to it.</li>
+              <li>Reinertsen, D. G. The Principles of Product Development Flow, Celeritas, 2009. It gives the economic reasoning behind cost of delay.</li>
+              <li>Perri, M. Escaping the Build Trap: How Effective Product Management Creates Real Value, O'Reilly, 2018. It connects product decisions with the value they create.</li>
+              <li>Hubbard, D. W. How to Measure Anything: Finding the Value of Intangibles in Business, third edition, Wiley, 2014. It helps to estimate values that appear impossible to quantify.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- RELATED RESOURCES -->
+        <section class="related" aria-labelledby="related-resources">
+          <div class="container">
+            <p class="eyebrow">Keep reading</p>
+            <h2 id="related-resources">Related resources</h2>
+            <div class="related-list">
+              <a class="card" href="/product-discovery-ai/strategy-as-a-filter">
+                <span class="card-kicker">Turn an Idea Into a Product Bet</span>
+                <h3>Strategy as a Filter</h3>
+                <p>Check that the idea fits your strategy.</p>
+              </a>
+              <a class="card" href="/product-discovery-ai/assumptions-and-experiments">
+                <span class="card-kicker">Test the Riskiest Assumption First</span>
+                <h3>Assumptions and Experiments</h3>
+                <p>Produce the evidence that a bet needs.</p>
+              </a>
+              <a class="card" href="/product-discovery-ai/story-map-to-first-slice">
+                <span class="card-kicker">Write Specs a Coding Agent Cannot Get Wrong</span>
+                <h3>From Story Map to First Slice</h3>
+                <p>Turn an accepted bet into a first release.</p>
+              </a>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- PREVIOUS / NEXT -->
+        <section class="pager-section" aria-label="Previous and next resource">
+          <nav class="container pager">
+            <a class="prev" href="strategy-as-a-filter"><span class="card-kicker">Previous</span>Strategy as a Filter</a>
+            <a class="next" href="story-map-to-first-slice"><span class="card-kicker">Next</span>From Story Map to First Slice</a>
+          </nav>
+        </section>
+
+      </main>
+
+      <aside class="toc-col" aria-label="On this page">
+        <details class="toc" open>
+          <summary>On this page</summary>
+          <nav>
+            <ol>
+              <li><a href="#what-this-resource-is-for">What this resource is for</a></li>
+              <li><a href="#the-five-parts">The five parts of a product bet</a></li>
+              <li><a href="#expected-value-and-appetite">Expected value and appetite</a></li>
+              <li><a href="#kinds-of-business-value">Four kinds of business value</a></li>
+              <li><a href="#cost-of-delay">Cost of delay</a></li>
+              <li><a href="#stop-criteria">Stop criteria</a></li>
+              <li><a href="#worked-example">Worked example</a></li>
+              <li><a href="#using-the-bet">Using the bet in a decision</a></li>
+              <li><a href="#try-it-with-your-own-initiative">Try it with your own initiative</a></li>
+              <li><a href="#templates">Templates</a></li>
+              <li><a href="#further-reading">Further reading</a></li>
+            </ol>
+          </nav>
+          <div class="toc-actions">
+            <p><a href="pdf/the-product-bet.pdf" download>Download as PDF</a></p>
+            <p><a href="/product-discovery-ai/">All resources for this course</a></p>
+            <p><a href="/">Search the library</a></p>
+          </div>
+        </details>
+      </aside>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          © Simon Sablowski &amp; Giuseppe De Simone
+          <a href="https://courses.simsab.net/legal-notice">Legal notice</a>
+          <a href="https://courses.simsab.net/privacy-policy">Privacy policy</a>
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/js/resource.js" defer></script>
+</body>
+</html>

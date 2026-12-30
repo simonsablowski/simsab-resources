@@ -1249,6 +1249,91 @@
   {
    "collection": "product-discovery-ai",
    "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "number": "01",
+   "module": null,
+   "moduleTitle": "",
+   "title": "The Constraint Has Moved",
+   "url": "/product-discovery-ai/the-constraint-has-moved",
+   "pdf": "/product-discovery-ai/pdf/the-constraint-has-moved.pdf",
+   "summary": "Why delay and risk move to the work before development when building is fast, what a survey says about adoption and impact, the difference between output and outcome, and the loop from question to evidence to decision.",
+   "tags": [
+    "Discovery",
+    "AI"
+   ],
+   "readingTime": 4,
+   "concepts": [
+    {
+     "name": "Upstream work",
+     "id": "where-time-and-risk-are"
+    },
+    {
+     "name": "Output and outcome",
+     "id": "output-and-outcome"
+    },
+    {
+     "name": "Output",
+     "id": "output"
+    },
+    {
+     "name": "Learning loop",
+     "id": "the-learning-loop"
+    },
+    {
+     "name": "Clinic example",
+     "id": "the-example"
+    }
+   ],
+   "sections": [
+    {
+     "id": "what-this-resource-is-for",
+     "heading": "What this resource is for",
+     "text": "AI coding tools have shortened the time it takes to build software. Many teams expected everything else to speed up with it, and find that it has not. This resource describes where the delay and the risk have gone, and introduces the idea that connects the other resources in this collection."
+    },
+    {
+     "id": "where-time-and-risk-are",
+     "heading": "Where the time and the risk now are",
+     "text": "Before AI coding tools, development took most of the time between an idea and a delivered result. The work before it, which includes discovery, decisions and specifications, was the smaller part. Development now takes less time, while the work before it has not become shorter to the same degree. Its share of the time and of the risk has therefore grown. The costly mistakes are now building the wrong thing and deciding too slowly. When building is cheap, a team can build the wrong thing faster than ever."
+    },
+    {
+     "id": "adoption-and-impact",
+     "heading": "Adoption and impact",
+     "text": "A survey published in 2026 by Melissa Perri and Product Circle, together with Product Institute, collected 309 responses from product leaders. State of AI in Product 2026 reports that nearly nine in ten of their organisations use AI coding assistants in product work. Just over one in three of those who answered the question on the product operating model say that AI is strengthening it. The authors describe the sample as weighted towards senior product roles and as a snapshot and not a benchmark. The figures suggest that adopting the tools is not the main difficulty. The gap lies in how organisations decide what to build and how they learn."
+    },
+    {
+     "id": "output-and-outcome",
+     "heading": "Output and outcome",
+     "text": "Output is what a team delivers: tickets, features and releases. Outcome is what changes because of it, such as the behaviour of customers, their satisfaction or the results of the business. Many teams measure output because it is easy to count. When AI makes output cheap, counting it says even less than before. A team that asks which outcome it wants can decide which output is worth producing, and which is not."
+    },
+    {
+     "id": "the-learning-loop",
+     "heading": "The loop from question to evidence to decision",
+     "text": "John Cutler describes the constraint as the speed at which a system learns. A question leads to evidence, the evidence leads to a decision, and each decision raises the next question. The faster this loop runs, the less a team builds on guesses. The other resources follow this loop. A strategy tells you which questions matter. Conversations and experiments provide the evidence. Product bets and specifications turn it into decisions and into work that can be built."
+    },
+    {
+     "id": "waiting-before-development",
+     "heading": "Looking for waiting time before development",
+     "text": "If development is no longer the longest part, find out where the time goes now. Take one recent change and follow it backwards from the start of development. When was the idea first mentioned? When did someone talk to a user? Who decided that it would be built, and how long did the decision take? How long did it take to make the specification clear enough to start? You will often find that most of this time was spent waiting and not working: for a meeting, for a decision or for an answer. The method for measuring this is wait time analysis , which follows one piece of work and separates working time from waiting time. Apply it to the steps before development in particular."
+    },
+    {
+     "id": "the-example",
+     "heading": "The example used in this collection",
+     "text": "All resources in this collection use one fictional example: a scheduling tool for small physiotherapy clinics. The clinics lose appointments because patients do not come, and the team wants to find out whether reminders on WhatsApp would help. The example is invented for teaching and does not describe a real company or client. You will see the team talk to clinic staff, check a summary of its notes, compare solutions, test its riskiest assumption, write a product bet and specify a first release."
+    },
+    {
+     "id": "try-it-with-your-own-initiative",
+     "heading": "Try it with your own initiative",
+     "text": "Choose one change that your team delivered recently. Estimate how long the work before development took and how long development took. Name the question that the change was meant to answer and the evidence that existed. State the outcome it should have moved, and check whether it did. Note the longest wait before development, and what would shorten it."
+    },
+    {
+     "id": "further-reading",
+     "heading": "Further reading",
+     "text": "Perri, M. Escaping the Build Trap: How Effective Product Management Creates Real Value, O'Reilly, 2018. It explains why delivering more is not the same as creating value. Seiden, J. Outcomes Over Output, 2019. It is a short and practical account of the difference between the two. Reinertsen, D. G. The Principles of Product Development Flow, Celeritas, 2009. It shows the cost of queues and waiting in development work. Cagan, M. Inspired: How to Create Tech Products Customers Love, second edition, Wiley, 2017. It describes how strong product teams discover what to build."
+    }
+   ]
+  },
+  {
+   "collection": "product-discovery-ai",
+   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
    "number": "02",
    "module": 1,
    "moduleTitle": "Collect Evidence from Users",
@@ -1342,6 +1427,791 @@
      "id": "further-reading",
      "heading": "Further reading",
      "text": "Fitzpatrick, R. The Mom Test: How to talk to customers and learn if your business is a good idea when everyone is lying to you, 2013. It is a short and practical guide to questions that people cannot answer with politeness alone. Torres, T. Continuous Discovery Habits: Discover Products that Create Customer Value and Business Value, Product Talk, 2021. It shows how interviews and snapshots become a weekly routine of a product team. Christensen, C. M., Hall, T., Dillon, K. & Duncan, D. S. \"Know Your Customers' 'Jobs to Be Done'\", Harvard Business Review, September 2016. It introduces the idea of jobs to be done with examples. Portigal, S. Interviewing Users: How to Uncover Compelling Insights, second edition, Rosenfeld Media, 2023. It covers the craft of preparing and conducting interviews in detail. Argyris, C. Overcoming Organizational Defenses: Facilitating Organizational Learning, Allyn & Bacon, 1990. It places the ladder of inference in a wider account of how people and organisations learn."
+    }
+   ]
+  },
+  {
+   "collection": "product-discovery-ai",
+   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "number": "03",
+   "module": 1,
+   "moduleTitle": "Collect Evidence from Users",
+   "title": "Checking an AI Synthesis",
+   "url": "/product-discovery-ai/checking-an-ai-synthesis",
+   "pdf": "/product-discovery-ai/pdf/checking-an-ai-synthesis.pdf",
+   "summary": "What AI does well with research notes, four ways in which a summary can go wrong, a procedure for checking the evidence trail, and why personas and empathy maps need real research.",
+   "tags": [
+    "User research",
+    "AI"
+   ],
+   "readingTime": 5,
+   "concepts": [
+    {
+     "name": "Invented quotes",
+     "id": "invented-quotes"
+    },
+    {
+     "name": "Smoothed contradictions",
+     "id": "smoothed-contradictions"
+    },
+    {
+     "name": "Synthetic users",
+     "id": "synthetic-users"
+    },
+    {
+     "name": "Lost evidence trail",
+     "id": "lost-evidence-trail"
+    },
+    {
+     "name": "Evidence trail check",
+     "id": "evidence-trail-check"
+    },
+    {
+     "name": "Personas",
+     "id": "personas-and-empathy-maps"
+    }
+   ],
+   "sections": [
+    {
+     "id": "what-this-resource-is-for",
+     "heading": "What this resource is for",
+     "text": "After a few conversations, a team has pages of notes, and reading them again takes time. An AI assistant can summarise them in seconds. The summary reads well, and this is the difficulty, because a fluent text is easy to accept without checking. This resource describes where AI helps with research notes, how a summary can go wrong, and how to check it before anything is decided on the basis of it. The example is the fictional scheduling tool for small physiotherapy clinics. Its team has talked to clinic staff about patients who miss appointments and has written an interview snapshot after each conversation."
+    },
+    {
+     "id": "what-ai-does-well",
+     "heading": "What AI does well with research notes",
+     "text": "AI is useful for work that is tedious and that a person can verify. It can sort statements from several conversations into themes, find every place where a topic is mentioned, list the questions that only one person answered, and draft a first summary that the team then corrects. It can also point out statements that seem to disagree, if you ask it to look for them. It works best when it is given the notes themselves, in a form that keeps each conversation separate and labelled. Ask it to name the source note for every statement it makes. This request does not guarantee a correct answer, but it gives you something to check. AI cannot know what was not written down. It was not in the room, and it cannot tell a hesitant answer from a firm one unless the notes say so. The judgement about what a finding means for the product remains with the team."
+    },
+    {
+     "id": "four-failure-modes",
+     "heading": "Four ways a summary goes wrong",
+     "text": "Invented quotes are sentences in quotation marks that nobody said. They often sound typical, which makes them convincing. A quote that appears in a summary and in no note has to be removed. Smoothed contradictions occur when disagreement is turned into a tidy consensus. If two clinics say that patients forget and one says that patients know the date but cannot come, a summary may report that \"clinics see forgetfulness as the main cause\". The third answer is the more interesting one, and it has disappeared. Synthetic users are made-up people who stand in for real ones. A model can be asked to answer as a receptionist would, and it will do so readily. The answers reflect what has been written about receptionists, not what happens in the clinics you serve. They can help to prepare questions, but they are not evidence. A lost evidence trail means that a claim can no longer be traced to a source note. It may be correct, but nobody can tell. The practical rule is that every claim in a summary should point to a note from a real conversation."
+    },
+    {
+     "id": "evidence-trail-check",
+     "heading": "The evidence trail check",
+     "text": "The evidence trail check is a short procedure that applies this rule. Work through the summary claim by claim. Take one claim. Split sentences that contain several claims, because each may have a different source or none. Find the source note. Open the note that is said to support the claim and find the passage. Compare the wording. Ask whether the note says the same thing, something weaker or something else. \"One receptionist said\" must not have become \"clinics say\". Mark contradictions. Look for notes that say the opposite or describe an exception, and add them to the claim. Remove or flag. A claim without a source is removed, or kept and clearly marked as an assumption to be tested. Record the result for each claim as supported, partly supported or not supported, together with the action you take. For a short summary this takes less than half an hour, which is little compared with the cost of building on a claim that nobody can support. The person who held the conversations should take part, because they will recognise wording that does not sound like the people they met."
+    },
+    {
+     "id": "an-example-from-the-clinic-case",
+     "heading": "An example from the clinic case",
+     "text": "Suppose the team asks for a summary of its notes and receives three statements. The statements and notes below are invented to illustrate the check. \"Patients mainly miss appointments because they forget them.\" One note supports this. A second note says that a patient remembered the appointment but could not change it in time. The claim is partly supported, and the contradiction is added. \"A receptionist said: reminders on WhatsApp would solve this for us.\" No note contains this sentence. The quote is removed. \"Front-desk staff call patients by hand.\" The notes describe such calls. The claim is supported, with the notes named. After the check, the summary is shorter and less smooth. It also shows something that the first version hid: forgetting and being unable to reschedule are different problems, which may need different solutions. Both belong in the opportunity solution tree ."
+    },
+    {
+     "id": "personas-and-empathy-maps",
+     "heading": "Personas and empathy maps need real research",
+     "text": "A persona describes a typical user. An empathy map collects what a user thinks and feels, what they hear and see, and what they say and do. Both are useful for building a shared picture in a team, and AI can produce either of them in seconds. This speed is the reason for caution. A persona built from assumptions gives the assumptions a name and a face, and they become harder to question. Base every field on real research. Fill in an empathy map from your interview snapshots, and leave a field empty when no note says anything about it. An empty field shows a gap in the research, which is worth knowing. A generated answer in the same place hides it. You can still use AI here, for example to collect from the notes everything that concerns one field. Check the result in the same way as any other summary."
+    },
+    {
+     "id": "try-it-with-your-own-initiative",
+     "heading": "Try it with your own initiative",
+     "text": "Take the notes from two or three conversations or from existing research. Ask an AI assistant for a summary of the main problems, with the source note named for each statement. Run the evidence trail check on every claim. Count how many claims were supported, partly supported and not supported. Turn each unsupported claim that still seems important into a question for your next conversation."
+    },
+    {
+     "id": "templates",
+     "heading": "Templates",
+     "text": "A printable A4 worksheet for applying this resource to your own initiative. Evidence Trail Check Check each claim of a summary against its source note. Download PDF"
+    },
+    {
+     "id": "further-reading",
+     "heading": "Further reading",
+     "text": "Torres, T. Continuous Discovery Habits: Discover Products that Create Customer Value and Business Value, Product Talk, 2021. It shows how to keep opportunities connected to the conversations they came from. Portigal, S. Interviewing Users: How to Uncover Compelling Insights, second edition, Rosenfeld Media, 2023. Its treatment of analysis and synthesis shows what careful work with notes involves. Gibbons, S. \"Empathy Mapping: The First Step in Design Thinking\", Nielsen Norman Group, 2018. It explains how to build empathy maps and how they reveal gaps in research. Pruitt, J. & Adlin, T. The Persona Lifecycle: Keeping People in Mind Throughout Product Design, Morgan Kaufmann, 2006. It describes in detail how to base personas on data."
+    }
+   ]
+  },
+  {
+   "collection": "product-discovery-ai",
+   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "number": "04",
+   "module": 1,
+   "moduleTitle": "Collect Evidence from Users",
+   "title": "The Opportunity Solution Tree",
+   "url": "/product-discovery-ai/opportunity-solution-tree",
+   "pdf": "/product-discovery-ai/pdf/opportunity-solution-tree.pdf",
+   "summary": "Connect the outcome you want with the opportunities and solutions that could get you there, build the tree step by step, compare several solutions for one opportunity and avoid typical mistakes.",
+   "tags": [
+    "Discovery",
+    "Outcomes"
+   ],
+   "readingTime": 5,
+   "concepts": [
+    {
+     "name": "Opportunity solution tree",
+     "id": "outcome-opportunities-and-solutions"
+    },
+    {
+     "name": "Outcome",
+     "id": "outcome"
+    },
+    {
+     "name": "Opportunity",
+     "id": "opportunity"
+    },
+    {
+     "name": "Solution",
+     "id": "solution"
+    },
+    {
+     "name": "Comparing solutions",
+     "id": "comparing-solutions"
+    }
+   ],
+   "sections": [
+    {
+     "id": "what-this-resource-is-for",
+     "heading": "What this resource is for",
+     "text": "Teams often move from a goal straight to the first idea for a feature. The idea may be good, but nobody has compared it with anything. The opportunity solution tree, described by Teresa Torres, puts a step in between. It connects the outcome you want with the opportunities that could move it and with the solutions that could address each opportunity. This resource explains the parts of the tree, how to build it and which mistakes are common. It uses the fictional scheduling tool for small physiotherapy clinics as its example."
+    },
+    {
+     "id": "outcome-opportunities-and-solutions",
+     "heading": "Outcome, opportunities and solutions",
+     "text": "The outcome is the change you want to see, stated so that you can tell whether it happened. In the example it is to cut no-shows from 14 percent to 9 percent in six months. A release or a finished feature is output. The outcome is what changes because of it, such as the behaviour of patients. An opportunity is a need, difficulty or wish of the people you serve which, if addressed, could move the outcome. The three opportunities in the example are that patients forget their appointments, that patients cannot easily reschedule and that clinics cannot refill cancelled slots. A solution is something you could offer to address one opportunity. For forgotten appointments, the team considers reminders on WhatsApp and an SMS reminder that the patient answers to confirm. For rescheduling it considers a link in the reminder, and for empty slots a notification to people on a waitlist."
+    },
+    {
+     "id": "opportunities-from-conversations",
+     "heading": "Opportunities come from real conversations",
+     "text": "The tree is only as good as its middle level. Opportunities come from conversations with real people about what they did, and not from a workshop in which the team imagines what users might need. Each opportunity should lead back to at least one interview snapshot , and it helps to write the source next to it. This rule also protects against a tidy but wrong picture. If a summary was produced with AI, run the evidence trail check first. An idea that no conversation supports can be noted, but it should be marked as an assumption."
+    },
+    {
+     "id": "how-to-build-the-tree",
+     "heading": "How to build the tree",
+     "text": "Start with one outcome. Choose a change in behaviour or results that the team can influence. State the starting value, the target and the period. Collect opportunities. Go through your snapshots and write each need or difficulty in the words of the people who have it. \"Patients cannot easily reschedule\" is an opportunity. \"Add a reschedule button\" is a solution. Group and arrange. Merge duplicates. If one opportunity is clearly part of another, place it below. Choose where to start. Compare the opportunities by how many people they affect, how much they matter and how strongly they are connected to the outcome. Add several solutions. For the chosen opportunity, write down more than one way to address it. Keep the tree current. Add what new conversations reveal, and remove what turned out to be wrong. The tree does not need special software. A wall with notes or a shared board is enough, as long as the team returns to it."
+    },
+    {
+     "id": "comparing-solutions",
+     "heading": "Comparing solutions for one opportunity",
+     "text": "When there is only one idea, the question is whether to build it. When there are several ideas for the same opportunity, the question is which of them serves it best, and this is a much better discussion. In the example, a message on WhatsApp and an SMS both remind the patient. They differ in who can be reached, what it costs and how easily the patient can answer. An opportunity with only one solution has usually not been explored enough. Ask what else could work, including options that need little or no software, such as a change in how the front desk confirms appointments. Then list what must be true for each solution to work and test the riskiest of these assumptions ."
+    },
+    {
+     "id": "no-baseline-number",
+     "heading": "When there is no baseline number yet",
+     "text": "The clinic team knows its current rate of no-shows. A team that builds a new product often has no number to improve. In this case, count first cases instead of improving a rate, for example the number of clinics that send their first reminder through the tool, or the number of patients who confirm for the first time. Choose a count that only rises when someone gets real value. As soon as there are enough cases to form a rate, replace the count with the rate."
+    },
+    {
+     "id": "typical-mistakes",
+     "heading": "Typical mistakes",
+     "text": "The outcome is an output. \"Launch reminders\" says what will be delivered and not what should change. Solutions are written as opportunities. \"Patients need an app\" leaves only one answer. Ask what the person is trying to do. Opportunities have no source. The tree then shows the team's opinions in a structured form. One solution per opportunity. There is nothing to compare. The tree is drawn once. It should change as the team learns. Everything is pursued at once. The tree is meant to help you choose one opportunity and leave the others for later."
+    },
+    {
+     "id": "using-the-tree",
+     "heading": "Using the tree in the team",
+     "text": "The tree is useful in conversations as much as in planning. When someone proposes a new feature, ask where it belongs: which opportunity it addresses and which outcome that opportunity serves. A proposal that has no place in the tree may still be a good idea, but it is then clear that it serves another goal or rests on an opportunity that nobody has observed yet. It also helps to explain decisions to stakeholders. The tree shows which opportunities were considered, which one was chosen and which solutions were compared. This makes it easier to discuss the choice itself instead of defending a single feature. Keep the tree small enough to be read at a glance, and move branches that are not being worked on to the side instead of deleting them."
+    },
+    {
+     "id": "try-it-with-your-own-initiative",
+     "heading": "Try it with your own initiative",
+     "text": "Write your outcome with its current value, target and period. If there is no value yet, name the first cases you will count. Add three opportunities you heard in conversations and note the source of each. Write at least two solutions for the opportunity that matters most. Mark every item that has no source. Show the tree to someone outside the team and ask which opportunity they would question."
+    },
+    {
+     "id": "templates",
+     "heading": "Templates",
+     "text": "A printable A4 worksheet for applying this resource to your own initiative. Opportunity Solution Tree Draw one outcome, three opportunities with their sources and solutions for each. Download PDF"
+    },
+    {
+     "id": "further-reading",
+     "heading": "Further reading",
+     "text": "Torres, T. Continuous Discovery Habits: Discover Products that Create Customer Value and Business Value, Product Talk, 2021. It describes the tree and the habits that keep it up to date. Torres, T. \"Opportunity Solution Trees: Visualize Your Discovery to Stay Aligned and Drive Outcomes\", Product Talk. It is a free introduction to the method by its author. Adzic, G. Impact Mapping: Making a Big Impact with Software Products and Projects, 2012. It offers a related way to connect a goal with behaviour and deliverables. Seiden, J. Outcomes Over Output, 2019. It is a short explanation of what an outcome is and why it matters."
+    }
+   ]
+  },
+  {
+   "collection": "product-discovery-ai",
+   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "number": "05",
+   "module": 2,
+   "moduleTitle": "Test the Riskiest Assumption First",
+   "title": "Assumptions and Experiments",
+   "url": "/product-discovery-ai/assumptions-and-experiments",
+   "pdf": "/product-discovery-ai/pdf/assumptions-and-experiments.pdf",
+   "summary": "Five types of assumptions, how to list and map them, ways to test the riskiest one, how to set a decision threshold before the test and how to write an experiment card.",
+   "tags": [
+    "Assumptions",
+    "Experiments"
+   ],
+   "readingTime": 6,
+   "concepts": [
+    {
+     "name": "Assumption types",
+     "id": "five-types-of-assumptions"
+    },
+    {
+     "name": "Assumption map",
+     "id": "the-assumption-map"
+    },
+    {
+     "name": "Riskiest assumption",
+     "id": "riskiest-assumption"
+    },
+    {
+     "name": "Pretotyping",
+     "id": "pretotyping"
+    },
+    {
+     "name": "Decision threshold",
+     "id": "set-the-decision-threshold"
+    },
+    {
+     "name": "Experiment card",
+     "id": "the-experiment-card"
+    }
+   ],
+   "sections": [
+    {
+     "id": "what-this-resource-is-for",
+     "heading": "What this resource is for",
+     "text": "Every product idea rests on things that are believed to be true. Patients will read a message, clinics will want to send it, the technical connection will work and the result will be worth the cost. Some of these beliefs are well founded, and a few of them can sink the idea. This resource describes how to make them visible, how to choose the one to test first and how to design a test whose result can change your mind. The example is the fictional scheduling tool for small physiotherapy clinics, whose team considers reminders on WhatsApp to reduce no-shows."
+    },
+    {
+     "id": "five-types-of-assumptions",
+     "heading": "Five types of assumptions",
+     "text": "An assumption is something that must be true for an idea to work and that you have not yet established. It helps to look for five types. Desirability: do people want it? Do patients want reminders on WhatsApp, and do clinics want to send them? Viability: does it work for the business? Will clinics that use reminders stay, and does this cover the cost of sending messages? Feasibility: can we build it? Can the tool connect to the messaging service and receive replies? Usability: can people use it? Can a clinic administrator switch it on without help, and can a patient answer in one step? Should we: is it right for us and for our users? Is it acceptable, ethically and legally, to send a message about a medical appointment to a patient's telephone? Teams tend to concentrate on feasibility, because it is what engineers know best, and AI makes it look even less risky. The assumptions that make ideas fail more often concern desirability and viability."
+    },
+    {
+     "id": "listing-assumptions",
+     "heading": "How to list assumptions",
+     "text": "Start from one solution in your opportunity solution tree and tell its story step by step: who does what, and what happens next. At every step, ask what has to be true. Then go through the five types and add what is still missing. Write each assumption as a positive statement that could be false, such as \"Most patients answer a reminder\". A statement such as \"Reminders might not work\" is a worry and cannot be tested. For each assumption, note what you already know. An opinion within the team is not evidence."
+    },
+    {
+     "id": "the-assumption-map",
+     "heading": "The assumption map",
+     "text": "Place each assumption on two axes: how important it is for the idea to work, and how much evidence you already have. Assumptions of high importance with much evidence can be relied on for now. Those of low importance with little evidence can be tested later, and those of low importance with much evidence can be set aside. The riskiest assumption is one that matters a great deal and for which there is little evidence. If it is false, the idea does not work, and you do not yet know whether it is false. Usually only one or two assumptions fall into this area, and the first experiment belongs there."
+    },
+    {
+     "id": "ways-to-test-an-assumption",
+     "heading": "Ways to test an assumption",
+     "text": "Choose the cheapest test that gives you real evidence. An interview asks about past behaviour, because what people did is more reliable than what they say they would do. A fake door or landing page offers something before it exists and counts who signs up. A manual service delivers the solution by hand to a few people, so that you learn whether they use it before you automate it. A prototype test lets you watch people try a simulated version. Pretotyping is the term Alberto Savoia uses for testing an idea before building it, as with a fake door or a manual service. The clinic team could send reminders by hand from a telephone to the patients of a few clinics before it writes any code. When a test offers something that does not exist yet, tell people so as soon as they respond, and do not collect more data than you need."
+    },
+    {
+     "id": "set-the-decision-threshold",
+     "heading": "Set the decision threshold first",
+     "text": "The most important step happens before the experiment runs. Decide which result would change your mind, and write it down. In the example, the team continues if no-shows drop by at least 3 points and more than 60 percent of patients reply. It rethinks the idea if the drop is under 1.5 points. Without such a rule, a drop of one point becomes a promising start, and the team keeps building. A result can also fall between the two limits, for example a drop of 2 points. Decide before the test what you will do then, such as running the experiment for longer, testing with more clinics or changing one thing and testing again. The clinic example does not define a rule for this range, so your own card should."
+    },
+    {
+     "id": "the-experiment-card",
+     "heading": "The experiment card",
+     "text": "An experiment card records on one page what you are testing and how you will decide. It names the riskiest assumption, the hypothesis, the experiment, what you measure and the decision threshold. Write the hypothesis in the form \"We believe that ... will lead to ...\". In the example: we believe that reminders on WhatsApp with a request to reply will lead to fewer missed appointments. Before running the experiment, ask a colleague one question: could the result surprise you? If every possible result would lead to the same next step, the test is not worth running. A card that is hard to fill in usually shows that the assumption is still too vague to test."
+    },
+    {
+     "id": "after-the-experiment",
+     "heading": "After the experiment",
+     "text": "When the experiment ends, write down the result next to the rule that was set, before anyone discusses what it means. Then decide: continue, rethink or apply what you agreed for results in between. Note what surprised you, even if the rule was met, because it often points to the next assumption. Move the tested assumption on the map and look at it again. Another assumption may now be the riskiest one. In the clinic example, a reply from most patients would say something about desirability, but little about whether clinics will pay for the feature."
+    },
+    {
+     "id": "try-it-with-your-own-initiative",
+     "heading": "Try it with your own initiative",
+     "text": "Choose one solution and list at least one assumption of each type. Place them on the map and pick the riskiest one. Choose the cheapest test that would give real evidence. Write the experiment card, including what you will do with a result between your two limits. Ask a colleague whether the result could surprise you, and run the test."
+    },
+    {
+     "id": "templates",
+     "heading": "Templates",
+     "text": "Printable A4 worksheets for applying this resource to your own initiative. Assumption List List one assumption of each of the five types with its importance and evidence. Download PDF Assumption Map Place your assumptions by importance and evidence. Download PDF Experiment Card Turn the riskiest assumption into an experiment with a decision rule. Download PDF"
+    },
+    {
+     "id": "further-reading",
+     "heading": "Further reading",
+     "text": "Bland, D. J. & Osterwalder, A. Testing Business Ideas: A Field Guide for Rapid Experimentation, Wiley, 2019. It offers a broad collection of experiments with their strengths and costs. Savoia, A. The Right It: Why So Many Ideas Fail and How to Make Sure Yours Succeed, 2019. It explains pretotyping and why it helps to test demand early. Ries, E. The Lean Startup, Crown Business, 2011. It describes the loop of building, measuring and learning. Hubbard, D. W. How to Measure Anything: Finding the Value of Intangibles in Business, third edition, Wiley, 2014. It helps with questions that seem impossible to measure."
+    }
+   ]
+  },
+  {
+   "collection": "product-discovery-ai",
+   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "number": "06",
+   "module": 2,
+   "moduleTitle": "Test the Riskiest Assumption First",
+   "title": "Prototypes as Questions",
+   "url": "/product-discovery-ai/prototypes-as-questions",
+   "pdf": "/product-discovery-ai/pdf/prototypes-as-questions.pdf",
+   "summary": "Build to learn and build to earn, the fidelity ladder, what a prototype built with AI can and cannot show, spikes, and why the question is written down before anything is built.",
+   "tags": [
+    "Prototyping",
+    "AI"
+   ],
+   "readingTime": 5,
+   "concepts": [
+    {
+     "name": "Build to learn and build to earn",
+     "id": "build-to-learn-and-build-to-earn"
+    },
+    {
+     "name": "Fidelity ladder",
+     "id": "the-fidelity-ladder"
+    },
+    {
+     "name": "False confidence",
+     "id": "false-confidence"
+    },
+    {
+     "name": "Spike",
+     "id": "spikes"
+    }
+   ],
+   "sections": [
+    {
+     "id": "what-this-resource-is-for",
+     "heading": "What this resource is for",
+     "text": "AI tools can turn a description into a working screen in minutes. This makes prototypes cheap, and it also makes it easy to build one without knowing what it is for. This resource treats a prototype as a question. It explains how to decide what to ask, how much to build in order to get an answer and what the answer does not tell you. The example is the fictional scheduling tool for small physiotherapy clinics, whose team wants to know whether reminders on WhatsApp will reduce no-shows."
+    },
+    {
+     "id": "build-to-learn-and-build-to-earn",
+     "heading": "Build to learn and build to earn",
+     "text": "Marty Cagan distinguishes two reasons for building something. Build to learn answers a specific question, is thrown away once the question is answered and comes before the decision to build the product. Build to earn delivers value to customers, comes after that decision and meets the quality standards that real use requires. Problems start when the two are confused. A prototype built to learn is released because it already looks finished, and the team then maintains something that was never designed to last. Or a team builds to earn before it has learned enough, and spends weeks on a feature that answers no open question. Say which of the two you are doing before you start."
+    },
+    {
+     "id": "the-fidelity-ladder",
+     "heading": "The fidelity ladder",
+     "text": "Fidelity is how close a prototype comes to the finished product. Pick the lowest level that answers your question. A sketch tests the idea and the flow. The clinic team can draw the steps from booking to reminder to reply and ask a receptionist where this does not match their day. A clickable mockup tests the task and the layout. Can an administrator find where to switch reminders on? A prototype built with AI tests whether the experience holds together, for example whether a patient receives a message, replies and sees a sensible response. A working feature tests real behaviour at scale, such as whether no-shows actually fall. Each step costs more than the one before, although AI has made the third much cheaper. A cheaper price does not make it the right choice. The more finished a prototype looks, the more the feedback concerns details such as colours and wording, and the less it concerns the idea itself."
+    },
+    {
+     "id": "what-a-prototype-can-show",
+     "heading": "What an AI-built prototype can show",
+     "text": "A prototype can show whether users can complete a task, which of two options they choose and where they get stuck. Watch what people do with it, and ask them to try a concrete task instead of asking whether they like it. False confidence arises when a prototype looks finished and people conclude that the problem is solved. It does not show what the feature will cost to run, how it behaves when something unusual happens or whether it is safe. In the clinic example, a demo may send a message correctly to one test telephone. It says nothing about patients without WhatsApp, about a reply that the system does not understand or about the approval that message templates may need. Enthusiasm in a meeting is a further trap. When stakeholders like a demo, this shows interest in a demo and not demand for the product. Demand shows itself when people give something in return, such as their time, their data or money."
+    },
+    {
+     "id": "spikes",
+     "heading": "Spikes",
+     "text": "A spike is a short piece of work with a fixed time limit that answers a question before the team commits to a solution. It reduces uncertainty about the technology, the design or the size of the work. The limit is set in advance, for example one or two days, and the result is knowledge instead of a feature: a decision, a prototype or an estimate. A technical spike explores a technical approach, for instance whether replies can be received reliably and matched to the right appointment. A functional spike explores how users will work with a feature. A spike is build to learn applied inside the team, and its code should be treated accordingly."
+    },
+    {
+     "id": "write-down-the-question",
+     "heading": "Write down the question before you build",
+     "text": "Before anyone opens a tool, write down three things: what you want to learn, the fidelity you need and the decision rule, which says what you will do depending on the result. In the example, the question could be whether a patient understands that they should reply to confirm. A clickable mockup of the message and a handful of people are enough. The rule states how many of them have to reply correctly without help, and what the team changes if they do not. Written down in advance, the question also limits what is built. Everything that does not help to answer it can be left out, however quickly an AI tool could add it. When the answer is in, record it and discard the prototype, or decide explicitly to rebuild it to the standard that real use requires."
+    },
+    {
+     "id": "choosing-who-tests",
+     "heading": "Choosing who tests it",
+     "text": "The answer depends on who gives it. Test with people who have the problem and would use the result, and not only with colleagues, who already know what the screen is meant to do. In the clinic example, this means administrators of small clinics for the setting that switches reminders on, and patients, or people in a similar situation, for the message itself. Give each person a concrete task and then say as little as possible. Note where they hesitate, what they try first and what they expect to happen next. Explaining the screen while they use it removes exactly the difficulties that the test was meant to find. Tell them that the prototype is not the finished product, and do not use real patient data in it."
+    },
+    {
+     "id": "try-it-with-your-own-initiative",
+     "heading": "Try it with your own initiative",
+     "text": "Take your riskiest assumption and write it as a question. Choose the lowest step on the fidelity ladder that can answer it. Write the decision rule. Set a time limit for building, and build nothing that the question does not need. Test it with a few people, note what they did and record the decision."
+    },
+    {
+     "id": "templates",
+     "heading": "Templates",
+     "text": "A printable A4 worksheet for applying this resource to your own initiative. Prototype Question Card Write down what you want to learn before you build. Download PDF"
+    },
+    {
+     "id": "further-reading",
+     "heading": "Further reading",
+     "text": "Cagan, M. Inspired: How to Create Tech Products Customers Love, second edition, Wiley, 2017. It explains how product teams use prototypes to reduce risk before they build. Houde, S. & Hill, C. \"What Do Prototypes Prototype?\", in Handbook of Human-Computer Interaction, second edition, Elsevier, 1997. It shows that the purpose of a prototype should determine its form. Warfel, T. Z. Prototyping: A Practitioner's Guide, Rosenfeld Media, 2009. It compares methods and levels of fidelity in practice. Knapp, J., Zeratsky, J. & Kowitz, B. Sprint: How to Solve Big Problems and Test New Ideas in Just Five Days, Simon & Schuster. It describes a structured week that ends with a prototype tested by users."
+    }
+   ]
+  },
+  {
+   "collection": "product-discovery-ai",
+   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "number": "07",
+   "module": 3,
+   "moduleTitle": "Turn an Idea Into a Product Bet",
+   "title": "Strategy as a Filter",
+   "url": "/product-discovery-ai/strategy-as-a-filter",
+   "pdf": "/product-discovery-ai/pdf/strategy-as-a-filter.pdf",
+   "summary": "The strategy kernel of diagnosis, guiding policy and coherent actions, two patterns of bad strategy, a worked example, naming what you will not build and testing the result with three questions.",
+   "tags": [
+    "Strategy",
+    "Prioritisation"
+   ],
+   "readingTime": 5,
+   "concepts": [
+    {
+     "name": "Strategy kernel",
+     "id": "the-strategy-kernel"
+    },
+    {
+     "name": "Diagnosis",
+     "id": "diagnosis"
+    },
+    {
+     "name": "Guiding policy",
+     "id": "guiding-policy"
+    },
+    {
+     "name": "Coherent actions",
+     "id": "coherent-actions"
+    },
+    {
+     "name": "Bad strategy",
+     "id": "two-patterns-of-bad-strategy"
+    },
+    {
+     "name": "Kernel example",
+     "id": "worked-example"
+    },
+    {
+     "name": "Non-goals of a strategy",
+     "id": "what-you-will-not-build"
+    },
+    {
+     "name": "Peer stress-test",
+     "id": "stress-test-the-strategy"
+    }
+   ],
+   "sections": [
+    {
+     "id": "what-this-resource-is-for",
+     "heading": "What this resource is for",
+     "text": "When building is cheap, a team receives more ideas than it can sensibly pursue, and each of them looks affordable. A strategy helps only if it says which of these ideas to leave. This resource describes how to write a short strategy that works as a filter, and how to test whether yours does. The strategy connects the product vision with the daily work. The vision says why the product exists and what change it should create. The strategy names the people it serves, their needs and how the product will succeed. Product goals, the roadmap and the Product backlog follow from it. When the strategy is missing, teams fill the gap with their own assumptions."
+    },
+    {
+     "id": "the-strategy-kernel",
+     "heading": "The strategy kernel",
+     "text": "Richard Rumelt describes the core of a good strategy as a kernel of three parts that fit together. The diagnosis names the critical challenge. It explains what is really going on and simplifies a confusing situation to the few facts that matter. It should rest on evidence, such as conversations and data. The guiding policy chooses the overall approach to that challenge. It says what the team focuses on, and by doing so what it does not focus on. Coherent actions are steps that support each other and carry out the policy. The parts depend on one another. A diagnosis without a policy is an analysis, and actions without a diagnosis are a list of tasks."
+    },
+    {
+     "id": "two-patterns-of-bad-strategy",
+     "heading": "Two patterns of bad strategy",
+     "text": "The first pattern presents a goal as if it were a strategy. \"Grow revenue by 20 percent\" says what is wanted and nothing about how to get there or what stands in the way. The second presents a list of features as a strategy. \"Add WhatsApp reminders, a waitlist and reporting\" says what will be built and not which problem these features solve together. Both avoid the difficult part, which is deciding what to concentrate on and what to leave out. It is worth reading your own planning documents with these two patterns in mind."
+    },
+    {
+     "id": "worked-example",
+     "heading": "Worked example",
+     "text": "The example is the fictional scheduling tool for small physiotherapy clinics. The diagnosis is that small clinics lose revenue to no-shows and front-desk time to telephone calls. The product wins clinics with its scheduling and loses them when the administrative work does not become smaller. The guiding policy is to focus on reducing front-desk administration for clinics with one to five therapists. It names a problem and a group of customers. A team reading it knows that a request from a large practice comes second, and that a feature which adds administrative work does not fit. The coherent actions follow. The team builds around the path from booking to attendance, measures the administrative minutes per appointment and declines requests from clinics with more than ten therapists. Each action supports the policy, and the measurement shows whether it is working."
+    },
+    {
+     "id": "what-you-will-not-build",
+     "heading": "Name what you will not build",
+     "text": "A strategy that rules out nothing does not guide anyone. Name three things that yours rules out. In the example, these are custom reporting, insurance billing and clinical notes. Clinics might well ask for each of them, and the team will decline. Useful exclusions are tempting ones. Excluding something that nobody would propose costs nothing and guides nobody. For each item, ask whether a customer or a colleague has asked for it, or is likely to. If you cannot name three, the strategy is still too vague. Return to the diagnosis and the guiding policy and make them more specific."
+    },
+    {
+     "id": "stress-test-the-strategy",
+     "heading": "Test the strategy with three questions",
+     "text": "Ask colleagues to challenge your kernel. Their task is to ask and listen, not to repair it for you. What does it rule out? Name what a team would stop building. If nothing would stop, the policy does not choose. What is the evidence for the diagnosis? Which facts, data or conversations support it? A diagnosis that rests on a single opinion may lead every later decision in the wrong direction. How would we know it works? Which outcome would change? If no outcome is named, nobody can tell later whether the strategy was right. Take notes during the questions and decide afterwards what to change. Defending the text while the questions are asked usually hides the weak points."
+    },
+    {
+     "id": "using-the-strategy-as-a-filter",
+     "heading": "Using the strategy as a filter",
+     "text": "When a new request arrives, hold it against the three parts. Does it address the challenge in the diagnosis? Does it fit the guiding policy? Does it support the other actions or compete with them? A request that fails these questions can be declined with a reason that others can understand, which is easier than declining it case by case. In the example, a clinic with fifteen therapists asks for reporting across several locations. The request falls outside the group of customers and appears on the list of things the team will not build. The answer can be given quickly. A request for a reminder that a patient can answer falls on the path from booking to attendance, and it moves on to be tested as an idea. Review the strategy when the diagnosis changes, for example when new evidence shows that the critical challenge is a different one."
+    },
+    {
+     "id": "evidence-for-the-diagnosis",
+     "heading": "Evidence for the diagnosis",
+     "text": "A diagnosis is a claim about the world, and it can be wrong. Collect what supports it before you build on it: conversations with customers, data about how the product is used, reasons for lost sales and questions that reach support. Note also what speaks against it. In the clinic example, the diagnosis names two losses, missed appointments and time spent on telephone calls. Interviews with front-desk staff can show how much time the calls take, and the clinics' calendars can show how often patients do not come. Where the evidence is thin, mark the statement as an assumption and test it."
+    },
+    {
+     "id": "try-it-with-your-own-initiative",
+     "heading": "Try it with your own initiative",
+     "text": "Write the diagnosis in two sentences and name your evidence. Write one guiding policy that states what you focus on. List three actions that support each other. Name three tempting things you will not build. Ask a colleague the three questions, then revise the weakest part."
+    },
+    {
+     "id": "templates",
+     "heading": "Templates",
+     "text": "A printable A4 worksheet for applying this resource to your own initiative. Strategy Kernel Write the diagnosis, the guiding policy, the coherent actions and three things you will not build. Download PDF"
+    },
+    {
+     "id": "further-reading",
+     "heading": "Further reading",
+     "text": "Rumelt, R. Good Strategy Bad Strategy, 2011. It is the source of the kernel and describes the signs of bad strategy in detail. Rumelt, R. \"The perils of bad strategy\", McKinsey Quarterly, 2011. It is a short article on the same ideas. Lafley, A. G. & Martin, R. L. Playing to Win: How Strategy Really Works, 2013. It presents strategy as a set of connected choices about where to play and how to win."
+    }
+   ]
+  },
+  {
+   "collection": "product-discovery-ai",
+   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "number": "08",
+   "module": 3,
+   "moduleTitle": "Turn an Idea Into a Product Bet",
+   "title": "The Product Bet",
+   "url": "/product-discovery-ai/the-product-bet",
+   "pdf": "/product-discovery-ai/pdf/the-product-bet.pdf",
+   "summary": "The five parts of a product bet, expected value and appetite, four kinds of business value, cost of delay, Weighted Shortest Job First, stop criteria and a worked example.",
+   "tags": [
+    "Product bet",
+    "Prioritisation"
+   ],
+   "readingTime": 5,
+   "concepts": [
+    {
+     "name": "Product bet",
+     "id": "the-five-parts"
+    },
+    {
+     "name": "Expected value",
+     "id": "expected-value"
+    },
+    {
+     "name": "Appetite",
+     "id": "appetite"
+    },
+    {
+     "name": "Business value",
+     "id": "kinds-of-business-value"
+    },
+    {
+     "name": "Cost of delay",
+     "id": "cost-of-delay"
+    },
+    {
+     "name": "Weighted Shortest Job First",
+     "id": "weighted-shortest-job-first"
+    },
+    {
+     "name": "Stop criteria",
+     "id": "stop-criteria"
+    },
+    {
+     "name": "Bet example",
+     "id": "worked-example"
+    }
+   ],
+   "sections": [
+    {
+     "id": "what-this-resource-is-for",
+     "heading": "What this resource is for",
+     "text": "A good idea is not yet a good decision. Before a team spends weeks on it, the people who decide need to see what the problem is, what is known about it, what success is worth, what it may cost and when to stop. A product bet puts this on one page. It is called a bet because the outcome is uncertain, and the page makes the stake and the conditions for stopping visible before the money is spent. The example is the fictional scheduling tool for small physiotherapy clinics and its reminders on WhatsApp."
+    },
+    {
+     "id": "the-five-parts",
+     "heading": "The five parts of a product bet",
+     "text": "Problem and evidence: which problem are we solving, and what shows that it is real? Hypothesis: we believe that a certain action will lead to a certain result. Appetite and success metrics: how much will we spend, and how will we know that it worked? Expected value and cost of delay: what is it worth if it works, and what does waiting cost? Stop criteria and what we will not do: when do we stop, and what is out of scope? The first version of a bet contains the evidence that exists so far, for example from interviews and from existing data. It is updated when a test has run, so that the decision to continue rests on the newest results."
+    },
+    {
+     "id": "expected-value-and-appetite",
+     "heading": "Expected value and appetite",
+     "text": "Expected value is what the bet is worth if it works, together with how likely that is. In the example, keeping 20 more clinics is worth about 48,000 euros a year. The number is an estimate, so write down how you arrived at it and how confident you are. Appetite is how much you are willing to spend, set before you start. In the example it is six weeks and one team of four. The term comes from Ryan Singer's book Shape Up. An appetite is a limit and not an estimate. If the work does not fit, you reduce the scope or stop, instead of extending the budget."
+    },
+    {
+     "id": "kinds-of-business-value",
+     "heading": "Four kinds of business value",
+     "text": "To estimate what a bet is worth, it helps to name how it creates value. New business: winning new customers. Up-selling: selling more to existing customers. Retention: keeping the customers you have. Operational efficiency: reducing cost and effort. The kind of value tells you what to measure. A bet on retention is measured by how many customers stay, not by the number of new registrations. The clinic example is mainly about retention, since the team expects clinics to stay when their administrative work becomes smaller."
+    },
+    {
+     "id": "cost-of-delay",
+     "heading": "Cost of delay",
+     "text": "Cost of delay is what waiting costs. It grows in different ways for different kinds of work. Expedite work is very urgent, and its cost rises at once. Fixed date work costs little until a deadline and then much more, as with a date set by a regulation. Standard work costs a steady amount for every week it waits. Intangible work costs little now and more later, as with technical debt. Knowing the kind helps to decide when a bet has to start, and not only whether it is worth doing. Weighted Shortest Job First combines cost of delay with effort: the cost of delay of an item is divided by its size, and the items with the highest result are done first. If two items have the same cost of delay, doing the shorter one first reduces the total cost of waiting, because the other one waits for less time. The numbers are rough estimates, so use the result to start a discussion about order and not to replace it."
+    },
+    {
+     "id": "stop-criteria",
+     "heading": "Stop criteria",
+     "text": "Stop criteria state in advance when the team will end the work. They are agreed while nobody is attached to a result yet, which is much easier than deciding after weeks of effort. A useful criterion names a measure or an event and a point in time. It is also clear who checks it. The list of what will not be done belongs to the same part. It protects the appetite, because work that is excluded cannot enter the scope unnoticed."
+    },
+    {
+     "id": "worked-example",
+     "heading": "Worked example",
+     "text": "This version of the bet was written after the test. The problem is that small clinics lose about 14 percent of their appointments to patients who do not come. In the test, no-shows fell by 4.1 points and 68 percent of patients replied, and nine of twelve front-desk staff described calling patients by hand. Both results meet the threshold set before the test. The hypothesis is that reminders on WhatsApp with a reply to confirm will bring no-shows below 10 percent in pilot clinics. The appetite is six weeks and one team of four. The bet counts as successful if the rate of no-shows in pilot clinics is at least 3 points lower after eight weeks. Each drop of 5 points is worth about 1,200 euros a month for each clinic. Keeping 20 more clinics adds about 48,000 euros a year, and each month of delay costs about one deal. The team stops if the gain is under 1.5 points after four weeks or if approval is missing by week three. It will not build a two-way chat, payments or other languages."
+    },
+    {
+     "id": "using-the-bet",
+     "heading": "Using the bet in a decision",
+     "text": "Share the page before the meeting in which the decision is taken, so that the time can be used for questions. Useful questions are: what evidence shows that this problem is real? What is it worth if it works? When would we stop? The person who decides can accept the bet, decline it or ask for a cheaper test first. Record the decision and its date on the page. At the point named in the stop criteria, open it again and compare what happened with what was expected. This habit improves later estimates, and it makes stopping a planned outcome instead of a failure."
+    },
+    {
+     "id": "try-it-with-your-own-initiative",
+     "heading": "Try it with your own initiative",
+     "text": "Write the problem and list the evidence you have today, including what is missing. Complete the sentence \"We believe that ... will lead to ...\". Set the appetite before you estimate the work. Name the kind of value, estimate it and note what a month of delay costs. Write stop criteria with a measure and a date, and list what you will not do."
+    },
+    {
+     "id": "templates",
+     "heading": "Templates",
+     "text": "A printable A4 worksheet for applying this resource to your own initiative. Product Bet Put the evidence, the value, the appetite and the stop criteria on one page. Download PDF"
+    },
+    {
+     "id": "further-reading",
+     "heading": "Further reading",
+     "text": "Singer, R. Shape Up: Stop Running in Circles and Ship Work that Matters, Basecamp, 2019. It explains appetite and how to shape work before committing to it. Reinertsen, D. G. The Principles of Product Development Flow, Celeritas, 2009. It gives the economic reasoning behind cost of delay. Perri, M. Escaping the Build Trap: How Effective Product Management Creates Real Value, O'Reilly, 2018. It connects product decisions with the value they create. Hubbard, D. W. How to Measure Anything: Finding the Value of Intangibles in Business, third edition, Wiley, 2014. It helps to estimate values that appear impossible to quantify."
+    }
+   ]
+  },
+  {
+   "collection": "product-discovery-ai",
+   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "number": "09",
+   "module": 4,
+   "moduleTitle": "Write Specs a Coding Agent Cannot Get Wrong",
+   "title": "From Story Map to First Slice",
+   "url": "/product-discovery-ai/story-map-to-first-slice",
+   "pdf": "/product-discovery-ai/pdf/story-map-to-first-slice.pdf",
+   "summary": "Arrange user stories along the user journey, slice the map into releases with outcomes and success metrics, split large stories with SPIDR and find a first slice that is thin but complete.",
+   "tags": [
+    "Story mapping",
+    "Planning"
+   ],
+   "readingTime": 5,
+   "concepts": [
+    {
+     "name": "Story map",
+     "id": "the-structure-of-a-story-map"
+    },
+    {
+     "name": "User activities",
+     "id": "user-activities"
+    },
+    {
+     "name": "User tasks",
+     "id": "user-tasks"
+    },
+    {
+     "name": "Release slice",
+     "id": "slice-the-map"
+    },
+    {
+     "name": "SPIDR",
+     "id": "splitting-with-spidr"
+    },
+    {
+     "name": "First slice",
+     "id": "thin-but-complete"
+    }
+   ],
+   "sections": [
+    {
+     "id": "what-this-resource-is-for",
+     "heading": "What this resource is for",
+     "text": "An accepted bet says what a team wants to achieve and how much it will spend. It does not yet say what to build first. This resource describes how to move from the whole journey of a user to a first release that is small and still usable. The example is the fictional scheduling tool for small physiotherapy clinics and its reminders on WhatsApp."
+    },
+    {
+     "id": "the-structure-of-a-story-map",
+     "heading": "The structure of a story map",
+     "text": "Jeff Patton's story map arranges user stories along the user journey, from left to right. User activities form the top row. They are the large things people do, such as booking an appointment or preparing the day. User tasks form the row below. They are the steps within an activity, for example choosing a time or confirming. Sub-tasks and variations are placed beneath each task: the details, the alternatives and the exceptions, such as a patient who does not reply. A flat list of backlog items hides the journey. The map keeps it visible, so that the team can see which items belong together and whether a part of the journey is missing."
+    },
+    {
+     "id": "how-to-build-the-map",
+     "heading": "How to build the map",
+     "text": "Start by telling the story of one user from beginning to end. In the example: a clinic administrator switches on reminders, the system sends a message before an appointment, the patient replies, and the front desk sees who has confirmed. Write the main steps in a row. Group them into activities above, and add details and exceptions below. Do this together with people who know different parts of the journey, because each of them will see gaps that the others miss. Stay with what the user does. Technical components such as a database or an interface to the messaging service do not belong in the upper rows, since no user performs them."
+    },
+    {
+     "id": "slice-the-map",
+     "heading": "Slice the map into releases",
+     "text": "Draw horizontal lines across the map. Everything above the first line forms the first release, the next band the second, and so on. Each slice should be a minimal viable release: the smallest version that is useful to someone. For each release, name the change in user behaviour it aims for, and decide what you will measure to know that it worked. In the example, the first release aims for patients to confirm their appointments by replying, so the team measures the share of patients who reply and the rate of no-shows. A release without an outcome is only a portion of the work."
+    },
+    {
+     "id": "splitting-with-spidr",
+     "heading": "Split large stories with SPIDR",
+     "text": "Some items are still too large for one release. Splitting them brings faster feedback, clearer priorities and less risk. The difficulty is that each part must still deliver value to a user. Splitting by technical layer, for example the database first and the screen later, does not meet this requirement. Mike Cohn's SPIDR offers five ways. Spikes: research or a prototype first provides the insight needed to split the story. Paths: split by the different ways a user can do something, for example reply by message or confirm by telephone. Interfaces: split by browser or device, or deliver interfaces step by step. Data: separate a story that concentrates on one kind of data, for example one language. Rules: split by business rules or technical standards, for example leaving appointments booked at short notice for later. Try at least two of the five on a large item and compare the results. The better split is usually the one that lets a real user try something sooner."
+    },
+    {
+     "id": "thin-but-complete",
+     "heading": "Thin but complete",
+     "text": "The first slice should run through the whole journey and be narrow at each step. A version that only lets an administrator configure reminders is thin and incomplete, because no patient receives anything. A version with every option for one step is wide and still incomplete. In the example, the first slice lets a clinic administrator switch on reminders for one location, sends the message, records the reply and shows the front desk the result. It leaves out rescheduling, a waitlist and further locations. It is complete because a real patient can use it, and it is thin because it serves only the case that tests the bet. Check a proposed slice with three questions. Can a real user reach their goal with it? Does it produce evidence for the hypothesis of the bet? Can anything be removed without losing either of the two? When the slice is chosen, describe it in a slice specification ."
+    },
+    {
+     "id": "signs-a-slice-is-too-large",
+     "heading": "Signs that a slice is too large",
+     "text": "Some signs suggest that the first slice still contains too much. It serves several kinds of users at once. It needs more than one new connection to another system. It cannot be shown to a real user until several weeks have passed, or its outcome cannot be measured until a later release. If one of these applies, return to the map and look for a narrower path through the journey. Cutting a slice also means saying what happens with the rest. The items below the line are not rejected. They stay on the map, where the team can see them and reorder them when the first release has shown what users actually do. In the example, the result of the first release may show that patients mainly want to reschedule, which would move that item up, or that they hardly reply at all, which would call the approach into question."
+    },
+    {
+     "id": "keep-the-map-alive",
+     "heading": "Keep the map alive",
+     "text": "The map is useful after the first release. Mark what has been released, add what you learned and remove what is no longer needed. A map that shows the current product and the next slices gives developers, stakeholders and new team members one shared picture, and it shows at a glance whether the next release serves the outcome or only adds more."
+    },
+    {
+     "id": "try-it-with-your-own-initiative",
+     "heading": "Try it with your own initiative",
+     "text": "Tell the journey of one user and write the main steps from left to right. Add activities above the steps and variations below them. Draw a line under the smallest set that works from end to end. Name the outcome and the success metric for this first release. Split the largest remaining item in two different ways and compare them."
+    },
+    {
+     "id": "further-reading",
+     "heading": "Further reading",
+     "text": "Patton, J. User Story Mapping, 2014. It is the author's full account of the method, with many examples. Cohn, M. User Stories Applied: For Agile Software Development, 2004. It remains a clear introduction to writing and splitting user stories. Cohn, M. \"SPIDR: Five Simple but Powerful Ways to Split User Stories\", Mountain Goat Software. It explains each of the five ways with examples."
+    }
+   ]
+  },
+  {
+   "collection": "product-discovery-ai",
+   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "number": "10",
+   "module": 4,
+   "moduleTitle": "Write Specs a Coding Agent Cannot Get Wrong",
+   "title": "Specs for Humans and Agents",
+   "url": "/product-discovery-ai/specs-for-humans-and-agents",
+   "pdf": "/product-discovery-ai/pdf/specs-for-humans-and-agents.pdf",
+   "summary": "What a colleague would ask and an agent would guess, the story template with constraints and non-goals, acceptance examples, the slice specification, a review checklist and a weak specification improved.",
+   "tags": [
+    "Specification",
+    "AI"
+   ],
+   "readingTime": 5,
+   "concepts": [
+    {
+     "name": "User story",
+     "id": "the-story-template"
+    },
+    {
+     "name": "Constraints",
+     "id": "constraints"
+    },
+    {
+     "name": "Non-goals",
+     "id": "non-goals"
+    },
+    {
+     "name": "Given, when, then",
+     "id": "acceptance-examples"
+    },
+    {
+     "name": "Slice spec",
+     "id": "slice-spec"
+    },
+    {
+     "name": "Spec review",
+     "id": "the-review-checklist"
+    },
+    {
+     "name": "Weak spec",
+     "id": "weak-and-improved"
+    }
+   ],
+   "sections": [
+    {
+     "id": "what-this-resource-is-for",
+     "heading": "What this resource is for",
+     "text": "A team or a coding agent builds what the specification says, which is not always what its author meant. This resource describes what to write down so that others do not have to guess, and how to check a specification before work starts. The example is the fictional scheduling tool for small physiotherapy clinics and its reminders on WhatsApp."
+    },
+    {
+     "id": "colleagues-and-agents",
+     "heading": "What a colleague asks and an agent guesses",
+     "text": "A colleague who reads a vague specification asks questions. Which patients and which clinics? What happens if the patient does not reply? Is this in scope? An agent usually does not ask. It chooses an audience when none is named, handles unmentioned cases in whatever way seems plausible and may build things that were meant to be left out. A specification for both therefore needs four things in writing: context , which explains who it is for and why; examples of the expected behaviour; constraints that the solution must respect; and non-goals . Whatever is not written down becomes a guess."
+    },
+    {
+     "id": "the-story-template",
+     "heading": "The story template",
+     "text": "A common template names who needs something, what they need and why it matters to them. Two additions make it far more precise. As a clinic admin I want to switch on WhatsApp reminders for one location, in order to reduce no-shows. Constraints: only approved templates, no treatment details in the message. Non-goals: rescheduling, waitlist. The first three lines give the context. The last two take a minute to write and remove a large part of the guessing. Constraints are rules that the solution must follow, for example legal, technical or content rules. Non-goals state what will not be done. They matter especially for agents, because an agent that is not told where to stop often keeps going."
+    },
+    {
+     "id": "acceptance-examples",
+     "heading": "Acceptance examples",
+     "text": "Acceptance criteria can be written as examples with a starting point, an event and an expected result, usually introduced by the words given, when and then. Given a patient with an appointment tomorrow at 10:00 who has opted in, when it is 10:00 today, then they receive the WhatsApp reminder with the clinic name and time. Each example can be checked, by a person or by an automated test, so that nobody has to interpret what \"done\" means. Write one for the normal case first and then one for each edge case you can think of."
+    },
+    {
+     "id": "the-slice-specification",
+     "heading": "The slice specification",
+     "text": "A slice spec describes one release that runs from end to end. It has four parts: the slice, which is the thinnest complete version that tests the bet; the non-goals; the constraints; and the acceptance examples. In the example, the slice covers one location and not all of them, so that it stays small. The non-goals rule out rescheduling, a waitlist, a page for patient preferences and languages other than English and German. Without them, an agent could easily build a way to reschedule, because it seems helpful. The five acceptance examples cover the normal case and four edge cases."
+    },
+    {
+     "id": "the-review-checklist",
+     "heading": "The review checklist",
+     "text": "A specification is ready when the team can start work on it without further clarification. Check three things. Clear: the examples cover the normal case and the edge cases, and the non-goals are named. Feasible: the constraints are stated, and the work is small enough for one slice. Testable: each example can be checked, and nobody has to guess. Then ask one further question: could someone build the wrong thing from this? If the answer is yes, the specification is not ready. Ask a person who did not write it, since authors read their own intention into the text."
+    },
+    {
+     "id": "weak-and-improved",
+     "heading": "A weak specification and an improved one",
+     "text": "Here is a weak specification: \"As a clinic admin I want WhatsApp reminders so patients show up. Reminders should go out before appointments. It should be easy to use.\" A team or an agent would have to guess how long before the appointment the message is sent, which patients receive it, what happens without WhatsApp or without consent, what the message says, what happens when the patient replies and what \"easy to use\" means. Each of these is a decision that someone will make. If the specification does not make it, whoever builds the feature will. The improved version is the slice spec above. It names one location and a single way to confirm, fixes the time at 24 hours before the appointment, limits the content of the message, states what happens without opt-in and with an unexpected reply, and lists what is not part of this release. \"Easy to use\" has been replaced by behaviour that can be observed: a reply of 1 shows the appointment as confirmed within one minute."
+    },
+    {
+     "id": "writing-context",
+     "heading": "Writing context that helps",
+     "text": "Context is the part that authors most often leave out, because it is obvious to them. State who the users are, what they are trying to achieve and how the slice connects to the bet. A few sentences are enough. In the example, the reader should know that the clinics are small, that the front desk currently calls patients by hand and that the aim is to reduce missed appointments. Context lets a colleague or an agent make better choices in cases that no example covers. It does not replace the examples and constraints. Where a choice matters, write it down as one of those, so that it does not depend on how the reader interprets the background."
+    },
+    {
+     "id": "keeping-the-spec-current",
+     "heading": "Keeping the specification current",
+     "text": "A specification is often wrong in some detail when work starts. When a question comes up during development, answer it and add the answer to the text, ideally as a further example. The next person, or the next run of an agent, then works from the same information. Keep the specification next to the code or the backlog item, so that there is one version and not several copies."
+    },
+    {
+     "id": "try-it-with-your-own-initiative",
+     "heading": "Try it with your own initiative",
+     "text": "Write your first slice in one or two sentences. List what you will not do, especially what an agent might add because it seems useful. State the constraints. Write one acceptance example for the normal case and at least three for edge cases. Ask a colleague how the text could be built wrongly, and close the gaps they find."
+    },
+    {
+     "id": "templates",
+     "heading": "Templates",
+     "text": "Printable A4 worksheets for applying this resource to your own initiative. Slice Spec Describe the slice, its non-goals, constraints and acceptance examples. Download PDF Spec Review Checklist Check that a specification is clear, feasible and testable. Download PDF"
+    },
+    {
+     "id": "further-reading",
+     "heading": "Further reading",
+     "text": "Adzic, G. Specification by Example: How Successful Teams Deliver the Right Software, Manning, 2011. It shows how concrete examples become shared requirements and tests. North, D. \"Introducing BDD\", 2006. The article presents behaviour-driven development, in which examples are written as given, when and then. Fowler, M. \"Given When Then\", martinfowler.com. It is a short explanation of this style of writing examples. Cohn, M. User Stories Applied: For Agile Software Development, 2004. It explains how stories and acceptance criteria work together."
     }
    ]
   }

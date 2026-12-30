@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.svg?v=972ed35e" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32x32.png?v=972ed35e" type="image/png" sizes="32x32">
+  <link rel="icon" href="/favicon.ico?v=972ed35e" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=972ed35e">
+  <link rel="manifest" href="/site.webmanifest">
+  <title>From Story Map to First Slice — Resource Library</title>
+  <meta name="description" content="Arrange user stories along the user journey, slice the map into releases with outcomes and success metrics, split large stories with SPIDR and find a first slice that is thin but complete.">
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="From Story Map to First Slice">
+  <meta property="og:description" content="Arrange user stories along the user journey, slice the map into releases with outcomes and success metrics, split large stories with SPIDR and find a first slice that is thin but complete.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Resource Library">
+  <meta property="og:url" content="https://resources.simsab.net/product-discovery-ai/story-map-to-first-slice">
+  <meta property="og:image" content="https://resources.simsab.net/product-discovery-ai/og/story-map-to-first-slice.png?v=70da7594">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="resource:collection" content="product-discovery-ai">
+  <meta name="resource:collection-title" content="Product Discovery in the AI Era: From Cheap Code to Products Worth Building">
+  <meta name="resource:number" content="09">
+  <meta name="resource:module" content="4">
+  <meta name="resource:module-title" content="Write Specs a Coding Agent Cannot Get Wrong">
+  <meta name="resource:tags" content="Story mapping, Planning">
+  <meta name="resource:reading-time" content="5">
+  <link rel="preconnect" href="https://courses.simsab.net">
+  <link rel="stylesheet" href="https://courses.simsab.net/css/styles.css">
+  <link rel="stylesheet" href="/css/resources.css">
+  <link rel="stylesheet" href="/css/templates.css">
+</head>
+<body class="resource-page">
+
+  <div class="page-shell">
+
+    <!-- HERO -->
+    <header class="hero">
+      <div class="container">
+        <div class="hero-bar">
+          <nav aria-label="Breadcrumb">
+            <ol class="breadcrumb">
+              <li><a href="/">Resource library</a></li>
+              <li><a href="/product-discovery-ai/">Product Discovery in the AI Era</a></li>
+              <li>Write Specs a Coding Agent Cannot Get Wrong</li>
+            </ol>
+          </nav>
+          <a class="btn btn-download" href="pdf/story-map-to-first-slice.pdf" download>Download PDF</a>
+        </div>
+
+        <p class="eyebrow">Write Specs a Coding Agent Cannot Get Wrong</p>
+
+        <h1>From Story Map to First Slice</h1>
+
+        <p class="lead">Arrange user stories along the user journey, slice the map into releases with outcomes and success metrics, split large stories with SPIDR and find a first slice that is thin but complete.</p>
+
+        <div class="badges">
+          <span class="badge">5 min read</span>
+          <span class="badge">Story mapping</span>
+          <span class="badge">Planning</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="resource-layout">
+      <main class="main-content" id="content">
+
+        <section aria-labelledby="what-this-resource-is-for">
+          <div class="container prose">
+            <h2 id="what-this-resource-is-for">What this resource is for</h2>
+            <p>An accepted bet says what a team wants to achieve and how much it will spend. It does not yet say what to build first. This resource describes how to move from the whole journey of a user to a first release that is small and still usable.</p>
+            <p>The example is the fictional scheduling tool for small physiotherapy clinics and its reminders on WhatsApp.</p>
+          </div>
+        </section>
+        <section aria-labelledby="the-structure-of-a-story-map">
+          <div class="container prose">
+            <h2 id="the-structure-of-a-story-map" data-concept="Story map">The structure of a story map</h2>
+            <figure>
+              <img src="img/story-map.webp" alt="Structure of a story map. User activities form the top row, user tasks the row below, and sub-tasks and variations are stacked beneath the tasks. The columns follow the user journey from left to right." width="1730" height="635" loading="lazy">
+            </figure>
+            <p>Jeff Patton's story map arranges user stories along the user journey, from left to right.</p>
+            <p id="user-activities" class="term" data-concept="User activities"><strong>User activities</strong> form the top row. They are the large things people do, such as booking an appointment or preparing the day.</p>
+            <p id="user-tasks" class="term" data-concept="User tasks"><strong>User tasks</strong> form the row below. They are the steps within an activity, for example choosing a time or confirming.</p>
+            <p><strong>Sub-tasks and variations</strong> are placed beneath each task: the details, the alternatives and the exceptions, such as a patient who does not reply.</p>
+            <p>A flat list of backlog items hides the journey. The map keeps it visible, so that the team can see which items belong together and whether a part of the journey is missing.</p>
+          </div>
+        </section>
+        <section aria-labelledby="how-to-build-the-map">
+          <div class="container prose">
+            <h2 id="how-to-build-the-map">How to build the map</h2>
+            <p>Start by telling the story of one user from beginning to end. In the example: a clinic administrator switches on reminders, the system sends a message before an appointment, the patient replies, and the front desk sees who has confirmed. Write the main steps in a row. Group them into activities above, and add details and exceptions below. Do this together with people who know different parts of the journey, because each of them will see gaps that the others miss.</p>
+            <p>Stay with what the user does. Technical components such as a database or an interface to the messaging service do not belong in the upper rows, since no user performs them.</p>
+          </div>
+        </section>
+        <section aria-labelledby="slice-the-map">
+          <div class="container prose">
+            <h2 id="slice-the-map" data-concept="Release slice">Slice the map into releases</h2>
+            <figure>
+              <img src="img/viable-releases.webp" alt="Three steps for viable releases. Slice the map: each slice is a minimal viable release on your roadmap. Define outcomes: name the change in user behaviour that each release aims for. Set success metrics: decide what you will measure to know that the release worked." width="1802" height="541" loading="lazy">
+            </figure>
+            <p>Draw horizontal lines across the map. Everything above the first line forms the first release, the next band the second, and so on. Each slice should be a minimal viable release: the smallest version that is useful to someone.</p>
+            <p>For each release, name the change in user behaviour it aims for, and decide what you will measure to know that it worked. In the example, the first release aims for patients to confirm their appointments by replying, so the team measures the share of patients who reply and the rate of no-shows. A release without an outcome is only a portion of the work.</p>
+          </div>
+        </section>
+        <section aria-labelledby="splitting-with-spidr">
+          <div class="container prose">
+            <h2 id="splitting-with-spidr" data-concept="SPIDR">Split large stories with SPIDR</h2>
+            <p>Some items are still too large for one release. Splitting them brings faster feedback, clearer priorities and less risk. The difficulty is that each part must still deliver value to a user. Splitting by technical layer, for example the database first and the screen later, does not meet this requirement. Mike Cohn's SPIDR offers five ways.</p>
+            <ul>
+              <li><strong>Spikes:</strong> research or a prototype first provides the insight needed to split the story.</li>
+              <li><strong>Paths:</strong> split by the different ways a user can do something, for example reply by message or confirm by telephone.</li>
+              <li><strong>Interfaces:</strong> split by browser or device, or deliver interfaces step by step.</li>
+              <li><strong>Data:</strong> separate a story that concentrates on one kind of data, for example one language.</li>
+              <li><strong>Rules:</strong> split by business rules or technical standards, for example leaving appointments booked at short notice for later.</li>
+            </ul>
+            <p>Try at least two of the five on a large item and compare the results. The better split is usually the one that lets a real user try something sooner.</p>
+          </div>
+        </section>
+        <section aria-labelledby="thin-but-complete">
+          <div class="container prose">
+            <h2 id="thin-but-complete" data-concept="First slice">Thin but complete</h2>
+            <p>The first slice should run through the whole journey and be narrow at each step. A version that only lets an administrator configure reminders is thin and incomplete, because no patient receives anything. A version with every option for one step is wide and still incomplete.</p>
+            <p>In the example, the first slice lets a clinic administrator switch on reminders for one location, sends the message, records the reply and shows the front desk the result. It leaves out rescheduling, a waitlist and further locations. It is complete because a real patient can use it, and it is thin because it serves only the case that tests the bet.</p>
+            <p>Check a proposed slice with three questions. Can a real user reach their goal with it? Does it produce evidence for the hypothesis of the bet? Can anything be removed without losing either of the two? When the slice is chosen, describe it in a <a href="/product-discovery-ai/specs-for-humans-and-agents#slice-spec">slice specification</a>.</p>
+          </div>
+        </section>
+        <section aria-labelledby="signs-a-slice-is-too-large">
+          <div class="container prose">
+            <h2 id="signs-a-slice-is-too-large">Signs that a slice is too large</h2>
+            <p>Some signs suggest that the first slice still contains too much. It serves several kinds of users at once. It needs more than one new connection to another system. It cannot be shown to a real user until several weeks have passed, or its outcome cannot be measured until a later release. If one of these applies, return to the map and look for a narrower path through the journey.</p>
+            <p>Cutting a slice also means saying what happens with the rest. The items below the line are not rejected. They stay on the map, where the team can see them and reorder them when the first release has shown what users actually do. In the example, the result of the first release may show that patients mainly want to reschedule, which would move that item up, or that they hardly reply at all, which would call the approach into question.</p>
+          </div>
+        </section>
+        <section aria-labelledby="keep-the-map-alive">
+          <div class="container prose">
+            <h2 id="keep-the-map-alive">Keep the map alive</h2>
+            <p>The map is useful after the first release. Mark what has been released, add what you learned and remove what is no longer needed. A map that shows the current product and the next slices gives developers, stakeholders and new team members one shared picture, and it shows at a glance whether the next release serves the outcome or only adds more.</p>
+          </div>
+        </section>
+        <section aria-labelledby="try-it-with-your-own-initiative">
+          <div class="container prose">
+            <h2 id="try-it-with-your-own-initiative">Try it with your own initiative</h2>
+            <ol>
+              <li>Tell the journey of one user and write the main steps from left to right.</li>
+              <li>Add activities above the steps and variations below them.</li>
+              <li>Draw a line under the smallest set that works from end to end.</li>
+              <li>Name the outcome and the success metric for this first release.</li>
+              <li>Split the largest remaining item in two different ways and compare them.</li>
+            </ol>
+          </div>
+        </section>
+        <section aria-labelledby="further-reading">
+          <div class="container prose">
+            <h2 id="further-reading">Further reading</h2>
+            <ul class="reading-list">
+              <li>Patton, J. User Story Mapping, 2014. It is the author's full account of the method, with many examples.</li>
+              <li>Cohn, M. User Stories Applied: For Agile Software Development, 2004. It remains a clear introduction to writing and splitting user stories.</li>
+              <li>Cohn, M. "SPIDR: Five Simple but Powerful Ways to Split User Stories", Mountain Goat Software. It explains each of the five ways with examples.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- RELATED RESOURCES -->
+        <section class="related" aria-labelledby="related-resources">
+          <div class="container">
+            <p class="eyebrow">Keep reading</p>
+            <h2 id="related-resources">Related resources</h2>
+            <div class="related-list">
+              <a class="card" href="/product-discovery-ai/the-product-bet">
+                <span class="card-kicker">Turn an Idea Into a Product Bet</span>
+                <h3>The Product Bet</h3>
+                <p>Plan releases within the appetite of a bet.</p>
+              </a>
+              <a class="card" href="/product-discovery-ai/specs-for-humans-and-agents">
+                <span class="card-kicker">Write Specs a Coding Agent Cannot Get Wrong</span>
+                <h3>Specs for Humans and Agents</h3>
+                <p>Describe the first slice so that nobody has to guess.</p>
+              </a>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- PREVIOUS / NEXT -->
+        <section class="pager-section" aria-label="Previous and next resource">
+          <nav class="container pager">
+            <a class="prev" href="the-product-bet"><span class="card-kicker">Previous</span>The Product Bet</a>
+            <a class="next" href="specs-for-humans-and-agents"><span class="card-kicker">Next</span>Specs for Humans and Agents</a>
+          </nav>
+        </section>
+
+      </main>
+
+      <aside class="toc-col" aria-label="On this page">
+        <details class="toc" open>
+          <summary>On this page</summary>
+          <nav>
+            <ol>
+              <li><a href="#what-this-resource-is-for">What this resource is for</a></li>
+              <li><a href="#the-structure-of-a-story-map">The structure of a story map</a></li>
+              <li><a href="#how-to-build-the-map">How to build the map</a></li>
+              <li><a href="#slice-the-map">Slice the map into releases</a></li>
+              <li><a href="#splitting-with-spidr">Split large stories with SPIDR</a></li>
+              <li><a href="#thin-but-complete">Thin but complete</a></li>
+              <li><a href="#signs-a-slice-is-too-large">Signs that a slice is too large</a></li>
+              <li><a href="#keep-the-map-alive">Keep the map alive</a></li>
+              <li><a href="#try-it-with-your-own-initiative">Try it with your own initiative</a></li>
+              <li><a href="#further-reading">Further reading</a></li>
+            </ol>
+          </nav>
+          <div class="toc-actions">
+            <p><a href="pdf/story-map-to-first-slice.pdf" download>Download as PDF</a></p>
+            <p><a href="/product-discovery-ai/">All resources for this course</a></p>
+            <p><a href="/">Search the library</a></p>
+          </div>
+        </details>
+      </aside>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          © Simon Sablowski &amp; Giuseppe De Simone
+          <a href="https://courses.simsab.net/legal-notice">Legal notice</a>
+          <a href="https://courses.simsab.net/privacy-policy">Privacy policy</a>
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/js/resource.js" defer></script>
+</body>
+</html>

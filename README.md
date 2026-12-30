@@ -41,6 +41,9 @@ Current collections:
   grouped by module.
 - `conflict-and-feedback`: two resources in a topic collection that does not
   belong to a course.
+- `product-discovery-ai`: ten resources and eleven printable templates for
+  *Product Discovery in the AI Era: From Cheap Code to Products Worth
+  Building*, grouped by module.
 - `effective-meetings`: three resources for *Designing and Facilitating
   Meetings That Move Work Forward*, grouped by module.
 - `product-ownership`: ten resources and twelve printable templates for
