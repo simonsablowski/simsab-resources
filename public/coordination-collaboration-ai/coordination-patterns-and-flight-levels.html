@@ -90,6 +90,9 @@
             <p id="embedded-roles" class="term"><strong>Embedded roles</strong> are individuals who work across team boundaries — either permanently assigned to span two teams, or temporarily embedded in a team that needs specialised capability. Embedding is a high-bandwidth pattern — it puts direct communication in the same physical or virtual space as the work. It is appropriate when a dependency is intensive, urgent, or involves knowledge that is difficult to transfer through documentation alone. The risk is that embedded roles create invisible dependencies — when the embedded person moves on, the coordination breaks down.</p>
             <p id="joint-planning-sessions" class="term"><strong>Joint planning sessions</strong> bring teams together at a planning boundary (beginning of a quarter, PI planning, etc.) to align on their interdependencies before work begins. This is a proactive pattern — it addresses dependencies at design time rather than discovering them at execution time. The investment in joint planning is typically recovered many times over in reduced mid-cycle surprises.</p>
             <p id="community-of-practice" class="term"><strong>Community of practice</strong> is a voluntary forum for people across team boundaries who share a discipline — engineering, design, data science — to share knowledge, develop standards, and build relationships that make cross-team coordination easier. Communities of practice do not coordinate specific work items; they build the shared language and relationships that make coordination easier when it is needed.</p>
+            <p id="cross-team-kanban-board" class="term" data-concept="Cross-team Kanban board"><strong>Cross-team Kanban board</strong> shows the work items on which two or more teams depend, together with their state, on one board. It suits hard dependencies between two to four teams with a continuous flow of work. It needs an owner, otherwise it soon stops reflecting reality.</p>
+            <p id="coordination-cadence" class="term" data-concept="Coordination cadence"><strong>Coordination cadence</strong> is a fixed rhythm in which teams align on soft dependencies. It is closely related to the synchronisation forum described above, and it needs good facilitation so that it does not turn into a status meeting.</p>
+            <p id="programme-board" class="term" data-concept="Programme board"><strong>Programme board</strong> shows the work of several teams towards a shared release or goal, with the dependencies between them and their target dates. It causes considerable overhead and is only worth it at scale.</p>
           </div>
         </section>
         <section aria-labelledby="flight-levels">
@@ -116,6 +119,28 @@
         <section aria-labelledby="selecting-coordination-patterns-for-your-context">
           <div class="container prose">
             <h2 id="selecting-coordination-patterns-for-your-context">Selecting coordination patterns for your context</h2>
+            <div class="table-wrap">
+              <table class="prose-table">
+                <caption>Five coordination patterns</caption>
+                <thead>
+                  <tr><th scope="col">Pattern</th><th scope="col">Best for</th><th scope="col">Watch out for</th></tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row">Cross-team Kanban board</th><td>Hard dependencies between 2–4 teams with ongoing flow</td><td>The board goes stale without an owner</td></tr>
+                  <tr><th scope="row">Coordination cadence</th><td>Soft dependencies that need regular alignment</td><td>It turns into a status meeting without good facilitation</td></tr>
+                  <tr><th scope="row">Interface agreement</th><td>Shared services with predictable requests</td><td>It hides overload, so review it regularly</td></tr>
+                  <tr><th scope="row">Programme board</th><td>Several teams working towards a shared release or goal</td><td>High overhead, only worth it at scale</td></tr>
+                  <tr><th scope="row">Community of practice</th><td>Fragile informal networks that need formalising</td><td>Low accountability without an active steward</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p id="rule-of-thumb-for-choosing-a-pattern" class="term" data-concept="Choosing a coordination pattern">As a rule of thumb, choose the pattern by the type of dependency.</p>
+            <ul>
+              <li>Hard and recurring dependencies: a cross-team Kanban board.</li>
+              <li>Soft and irregular dependencies: an interface agreement.</li>
+              <li>Knowledge dependencies: a community of practice.</li>
+              <li>Several hard dependencies that converge: a coordination cadence as a backstop.</li>
+            </ul>
             <p>Choosing coordination patterns is not a one-size-fits-all exercise. The right pattern depends on the nature of the dependencies, the maturity of the teams involved, the pace of change in the work, and the organisation's current coordination capabilities.</p>
             <p>As a starting point, use team API agreements for stable, well-understood dependencies — they are low-overhead once established. Use cross-team synchronisation forums for dependencies that require ongoing coordination but do not need daily contact. Use embedded roles or joint planning for dependencies that are novel, high-risk, or rapidly evolving. Use community of practice to build the shared language and relationships that make all other coordination mechanisms work better.</p>
             <p><a href="/coordination-collaboration-ai/team-design-and-dependency-discovery#dependency-discovery">The dependency map you build in the course</a> is the input to this selection process. For each significant dependency identified in the map, the question is: what is the right pattern for managing this dependency at this moment, given the nature of the dependency and the current state of the teams involved?</p>

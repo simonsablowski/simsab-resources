@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.svg?v=972ed35e" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32x32.png?v=972ed35e" type="image/png" sizes="32x32">
+  <link rel="icon" href="/favicon.ico?v=972ed35e" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=972ed35e">
+  <link rel="manifest" href="/site.webmanifest">
+  <title>Decision Protocols — Resource Library</title>
+  <meta name="description" content="Why decisions stall without a protocol, the four parts of a decision protocol (trigger and owner, input, process and time limit), how to write one, how the Cynefin domain influences the process, ways to close a decision, and a worked example.">
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="Decision Protocols">
+  <meta property="og:description" content="Why decisions stall without a protocol, the four parts of a decision protocol (trigger and owner, input, process and time limit), how to write one, how the Cynefin domain influences the process, ways to close a decision, and a worked example.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Resource Library">
+  <meta property="og:url" content="https://resources.simsab.net/coordination-collaboration-ai/decision-protocols">
+  <meta property="og:image" content="https://resources.simsab.net/coordination-collaboration-ai/og/decision-protocols.png?v=70da7594">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="resource:collection" content="coordination-collaboration-ai">
+  <meta name="resource:collection-title" content="Close the AI Performance Gap: From Faster Individuals to Effective Organisations">
+  <meta name="resource:number" content="03">
+  <meta name="resource:module" content="2">
+  <meta name="resource:module-title" content="Decisions">
+  <meta name="resource:tags" content="Decision-making">
+  <meta name="resource:reading-time" content="7">
+  <link rel="preconnect" href="https://courses.simsab.net">
+  <link rel="stylesheet" href="https://courses.simsab.net/css/styles.css">
+  <link rel="stylesheet" href="/css/resources.css">
+</head>
+<body class="resource-page">
+
+  <div class="page-shell">
+
+    <!-- HERO -->
+    <header class="hero">
+      <div class="container">
+        <div class="hero-bar">
+          <nav aria-label="Breadcrumb">
+            <ol class="breadcrumb">
+              <li><a href="/">Resource library</a></li>
+              <li><a href="/coordination-collaboration-ai/">Close the AI Performance Gap</a></li>
+              <li>Decisions</li>
+            </ol>
+          </nav>
+          <a class="btn btn-download" href="pdf/decision-protocols.pdf" download>Download PDF</a>
+        </div>
+
+        <p class="eyebrow">Decisions</p>
+
+        <h1>Decision Protocols</h1>
+
+        <p class="lead">Why decisions stall without a protocol, the four parts of a decision protocol (trigger and owner, input, process and time limit), how to write one, how the Cynefin domain influences the process, ways to close a decision, and a worked example.</p>
+
+        <div class="badges">
+          <span class="badge">7 min read</span>
+          <span class="badge">Decision-making</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="resource-layout">
+      <main class="main-content" id="content">
+
+        <section aria-labelledby="what-this-resource-is-for">
+          <div class="container prose">
+            <h2 id="what-this-resource-is-for">What this resource is for</h2>
+            <p>Work often waits longer for a decision than it takes to do the work itself. A decision protocol is a short written agreement about how one kind of decision is made. This resource explains why decisions stall without one, what a protocol contains, how to write it, and how to check where it is likely to get stuck.</p>
+            <p>It follows on from <a href="/coordination-collaboration-ai/decision-latency-and-flow-diagnosis#wait-time-analysis">wait time analysis</a>, which shows at which decision gates your work waits, and from <a href="/coordination-collaboration-ai/cynefin-framework#why-this-matters-for-decision-protocol-design">the Cynefin framework</a>, which helps you to see what kind of decision you are dealing with.</p>
+          </div>
+        </section>
+        <section aria-labelledby="why-decisions-without-a-protocol-stall">
+          <div class="container prose">
+            <h2 id="why-decisions-without-a-protocol-stall">Why decisions without a protocol stall</h2>
+            <p>Without an agreement, every decision is treated as a special case. People first have to work out who may decide, what they need to know and by when an answer is required, and they usually do this while the work is already waiting. The same matter goes to whichever meeting comes next, reviews have no clear end, and questions that seemed to be settled are opened again.</p>
+            <p>The three <a href="/coordination-collaboration-ai/decision-latency-and-flow-diagnosis#missing-protocol">causes of decision latency</a> are connected here. A protocol names the right decision-maker, it is itself the missing rule, and by listing the information the decider needs, it ensures that context arrives before the decision is due.</p>
+          </div>
+        </section>
+        <section aria-labelledby="the-four-parts-of-a-decision-protocol">
+          <div class="container prose">
+            <h2 id="the-four-parts-of-a-decision-protocol" data-concept="Decision protocol">The four parts of a decision protocol</h2>
+            <p>A decision protocol makes four things explicit. It should fit on half a page, so that people read it and use it.</p>
+            <figure>
+              <img src="img/decision-protocol.webp" alt="The four parts of a decision protocol. Trigger and owner: what starts the decision, and who makes the call. Input: the information the owner needs before deciding. Process: how the decision closes, by consent, a decider or fist of five. Time limit: the maximum time before the decision is escalated." width="1792" height="632" loading="lazy">
+            </figure>
+            <p id="trigger-and-owner" class="term" data-concept="Trigger and decision owner"><strong>Trigger and owner.</strong> The trigger is the event that starts the decision, such as an incoming request of a certain kind or a test result. The owner is the one person who makes the call. Others can advise, but if two people own a decision, each of them can wait for the other.</p>
+            <p id="input" class="term"><strong>Input.</strong> This is the information the owner needs before deciding, and who provides it. A short and fixed list is more useful than a general request for background, because the person who raises the matter can prepare it in advance.</p>
+            <p id="process" class="term"><strong>Process.</strong> This describes how the decision closes: whether the owner decides alone after hearing advice, or whether a group closes it by consent or with a vote of confidence such as fist of five.</p>
+            <p id="time-limit" class="term" data-concept="Time limit and escalation"><strong>Time limit.</strong> This is the maximum time the decision may take before it is escalated. The protocol should name the person it is escalated to, so that a delay leads to an action and not only to a reminder.</p>
+          </div>
+        </section>
+        <section aria-labelledby="how-to-write-a-protocol">
+          <div class="container prose">
+            <h2 id="how-to-write-a-protocol">How to write a protocol</h2>
+            <p>Start with one decision that recurs and that delays work, not with a general rulebook. The decision gate at which your work waits longest is usually a good choice.</p>
+            <ol>
+              <li><strong>Name the decision.</strong> Describe it in one sentence, including what is outside its scope.</li>
+              <li><strong>Look at what happens today.</strong> Take two or three recent cases. Note who was involved, what they needed and where the time went.</li>
+              <li><strong>Choose the owner.</strong> Ask who currently decides and who should. The answer is often someone closer to the work.</li>
+              <li><strong>List the input.</strong> Keep only the information that could change the decision.</li>
+              <li><strong>Choose how it closes.</strong> Match the process to the kind of situation and to the number of people whose support is needed.</li>
+              <li><strong>Set the time limit.</strong> State it in working days and name the person to whom the decision is escalated.</li>
+              <li><strong>Try it and revise it.</strong> Use the protocol for a few cases and then change what did not work.</li>
+            </ol>
+            <p>Write the protocol together with the people it affects. Those who have to follow it, or live with its results, can tell you where it will not work.</p>
+          </div>
+        </section>
+        <section aria-labelledby="matching-the-process-to-the-situation">
+          <div class="container prose">
+            <h2 id="matching-the-process-to-the-situation">Matching the process to the situation</h2>
+            <p>The <a href="/coordination-collaboration-ai/cynefin-framework#the-five-domains">Cynefin domain</a> of a decision influences who should own it and how it should be made.</p>
+            <p>In a <strong>clear</strong> situation, the answer is known. The protocol can be a rule that the person doing the work applies directly, so that no meeting and no approval are needed. In a <strong>complicated</strong> situation, expert knowledge is required. The owner names the experts, gives them a set time to analyse the question and then decides.</p>
+            <p>In a <strong>complex</strong> situation, analysis cannot settle the question in advance. The decision is then which experiment to run, what would count as success and when to look at the result. In a <strong>chaotic</strong> situation, one person needs the authority to act at once, and the decision is reviewed after the situation is stable.</p>
+            <p>If you cannot tell which domain applies, make that the first step of the protocol: agree what you need to find out, and by when.</p>
+          </div>
+        </section>
+        <section aria-labelledby="ways-to-close-a-decision">
+          <div class="container prose">
+            <h2 id="ways-to-close-a-decision">Ways to close a decision</h2>
+            <p>A protocol is only useful if the decision visibly ends. Three ways of closing are common. With <a href="/effective-meetings/facilitation-toolkit#consent">consent</a>, the proposal goes ahead unless someone raises a reasoned objection. With a <a href="/effective-meetings/facilitation-toolkit#decider-protocol">decider</a>, one named person makes the decision after hearing the others. With <a href="/effective-meetings/facilitation-toolkit#fist-to-five">fist of five</a>, each person shows their level of support with their fingers, and low scores are discussed before the group proceeds.</p>
+            <p>The differences between these options, and the difference between consent and consensus, are explained under <a href="/coordination-collaboration-ai/facilitating-convergence#closure-reaching-a-decision">closure in facilitating convergence</a>.</p>
+            <p id="daci-and-raci" class="term" data-concept="DACI and RACI"><strong>DACI and RACI</strong> are two common models for describing the roles around a decision or a task. In DACI, the driver moves the decision forward, the approver makes it, the contributors give advice and the informed are told the result. In RACI, the responsible person does the work, the accountable person answers for the result, those consulted give advice and those informed are kept up to date. DACI is designed around a decision, while RACI is designed around tasks. In a decision protocol, the owner corresponds to the approver in DACI.</p>
+          </div>
+        </section>
+        <section aria-labelledby="worked-example-the-sign-off-for-invoice-changes">
+          <div class="container prose">
+            <h2 id="worked-example-the-sign-off-for-invoice-changes">Worked example: the sign-off for invoice changes</h2>
+            <p>The <a href="/coordination-collaboration-ai/decision-latency-and-flow-diagnosis#worked-example-a-two-day-change-takes-44-days">wait time analysis example</a> follows a B2B software company whose key customer asks for the purchase order number on every invoice. The work takes about two days, the contract is up for renewal in 30 working days, and the change waits six days for a sign-off from Finance. No rule says which invoice changes need a sign-off, so every change needs one, and Finance sees the change for the first time at the end.</p>
+            <p>The team and its stakeholders agree that layout changes which do not touch amounts need no sign-off. Written as a protocol, this agreement could look as follows. The parts marked as illustration are added here to complete the example.</p>
+            <div class="table-wrap" style="break-inside: avoid">
+              <table class="prose-table">
+                <caption>Protocol for changes to invoices</caption>
+                <thead>
+                  <tr><th scope="col">Part</th><th scope="col">Agreement</th></tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row">Trigger and owner</th><td>A change to the invoice is requested. Layout changes that do not touch amounts need no sign-off from Finance. For these, the product owner of the Invoicing team decides (illustration). For changes that touch amounts, a named person in Finance decides (illustration).</td></tr>
+                  <tr><th scope="row">Input</th><td>A sample invoice before and after the change, and a note on whether any amount is affected (illustration).</td></tr>
+                  <tr><th scope="row">Process</th><td>A decider closes the decision. Finance is asked when the change is first prioritised, not when it is finished (illustration).</td></tr>
+                  <tr><th scope="row">Time limit</th><td>Two working days, after which the decision goes to the Head of Finance (illustration).</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>The customer's change adds a number to the layout and leaves all amounts as they are, so under this protocol it needs no sign-off.</p>
+          </div>
+        </section>
+        <section aria-labelledby="typical-weak-spots">
+          <div class="container prose">
+            <h2 id="typical-weak-spots">Typical weak spots</h2>
+            <p>Before using a protocol, ask a colleague where it is most likely to get stuck. The following weak spots are common.</p>
+            <ul>
+              <li><strong>The owner is a group.</strong> A committee can advise, but it helps if one person is named who makes the call.</li>
+              <li><strong>The trigger is vague.</strong> "Important changes" leaves room for argument. A trigger should be something people can recognise without discussion.</li>
+              <li><strong>The input is never complete.</strong> State what is enough, and let the owner decide when the time limit is reached.</li>
+              <li><strong>There is no room for disagreement.</strong> People who were not heard are likely to reopen the decision later.</li>
+              <li><strong>The decision does not close explicitly.</strong> Write down what was decided, by whom and on which date.</li>
+              <li><strong>The protocol is not known.</strong> Keep it where the work is visible, and point to it when the decision comes up.</li>
+            </ul>
+          </div>
+        </section>
+        <section aria-labelledby="try-it-with-your-own-team">
+          <div class="container prose">
+            <h2 id="try-it-with-your-own-team">Try it with your own team</h2>
+            <p>Choose the decision gate that delays your work most. Note which Cynefin domain it is in, who owns it now and who should. Then draft the four parts and ask a colleague to name the part that is most likely to get stuck. Revise that part, and try the protocol on the next case. After a month, check whether the wait at this gate has become shorter.</p>
+          </div>
+        </section>
+        <section aria-labelledby="further-reading">
+          <div class="container prose">
+            <h2 id="further-reading">Further reading</h2>
+            <ul class="reading-list">
+              <li>Rogers, P. &amp; Blenko, M. "Who Has the D? How Clear Decision Roles Enhance Organizational Performance", Harvard Business Review, January 2006. It shows why a decision needs one named decider.</li>
+              <li>Snowden, D. J. &amp; Boone, M. E. "A Leader's Framework for Decision Making", Harvard Business Review, November 2007. It explains how the way of deciding should follow the kind of situation.</li>
+              <li>Kaner, S. et al. Facilitator's Guide to Participatory Decision-Making, third edition, Jossey-Bass, 2014. It describes how groups move from many views to a decision they can support.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- RELATED RESOURCES -->
+        <section class="related" aria-labelledby="related-resources">
+          <div class="container">
+            <p class="eyebrow">Keep reading</p>
+            <h2 id="related-resources">Related resources</h2>
+            <div class="related-list">
+              <a class="card" href="/coordination-collaboration-ai/cynefin-framework">
+                <span class="card-kicker">Decisions</span>
+                <h3>The Cynefin Framework</h3>
+                <p>Match the decision process to the kind of situation.</p>
+              </a>
+              <a class="card" href="/coordination-collaboration-ai/facilitating-convergence">
+                <span class="card-kicker">Decisions</span>
+                <h3>Facilitating Convergence</h3>
+                <p>Move a group from options to a durable decision.</p>
+              </a>
+              <a class="card" href="/coordination-collaboration-ai/decision-latency-and-flow-diagnosis">
+                <span class="card-kicker">Wait Time Analysis</span>
+                <h3>Decision Latency and Flow Diagnosis</h3>
+                <p>Find the decision gates at which your work waits.</p>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- PREVIOUS / NEXT -->
+        <section class="pager-section" aria-label="Previous and next resource">
+          <nav class="container pager">
+            <a class="prev" href="cynefin-framework"><span class="card-kicker">Previous</span>The Cynefin Framework</a>
+            <a class="next" href="facilitating-convergence"><span class="card-kicker">Next</span>Facilitating Convergence</a>
+          </nav>
+        </section>
+
+      </main>
+
+      <aside class="toc-col" aria-label="On this page">
+        <details class="toc" open>
+          <summary>On this page</summary>
+          <nav>
+            <ol>
+              <li><a href="#what-this-resource-is-for">What this resource is for</a></li>
+              <li><a href="#why-decisions-without-a-protocol-stall">Why decisions without a protocol stall</a></li>
+              <li><a href="#the-four-parts-of-a-decision-protocol">The four parts of a decision protocol</a></li>
+              <li><a href="#how-to-write-a-protocol">How to write a protocol</a></li>
+              <li><a href="#matching-the-process-to-the-situation">Matching the process to the situation</a></li>
+              <li><a href="#ways-to-close-a-decision">Ways to close a decision</a></li>
+              <li><a href="#worked-example-the-sign-off-for-invoice-changes">Worked example: the sign-off for invoice changes</a></li>
+              <li><a href="#typical-weak-spots">Typical weak spots</a></li>
+              <li><a href="#try-it-with-your-own-team">Try it with your own team</a></li>
+              <li><a href="#further-reading">Further reading</a></li>
+            </ol>
+          </nav>
+          <div class="toc-actions">
+            <p><a href="pdf/decision-protocols.pdf" download>Download as PDF</a></p>
+            <p><a href="/coordination-collaboration-ai/">All resources for this course</a></p>
+            <p><a href="/">Search the library</a></p>
+          </div>
+        </details>
+      </aside>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          © Simon Sablowski &amp; Giuseppe De Simone
+          <a href="https://courses.simsab.net/legal-notice">Legal notice</a>
+          <a href="https://courses.simsab.net/privacy-policy">Privacy policy</a>
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/js/resource.js" defer></script>
+</body>
+</html>

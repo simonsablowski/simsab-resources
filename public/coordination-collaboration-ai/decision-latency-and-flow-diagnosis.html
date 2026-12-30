@@ -26,7 +26,7 @@
   <meta name="resource:module" content="1">
   <meta name="resource:module-title" content="Wait Time Analysis">
   <meta name="resource:tags" content="Decision-making, Flow">
-  <meta name="resource:reading-time" content="10">
+  <meta name="resource:reading-time" content="11">
   <link rel="preconnect" href="https://courses.simsab.net">
   <link rel="stylesheet" href="https://courses.simsab.net/css/styles.css">
   <link rel="stylesheet" href="/css/resources.css">
@@ -56,7 +56,7 @@
         <p class="lead">What decision latency is, why it matters, and the three causes behind it: the wrong decision-maker, a missing protocol and missing context. Wait time analysis as a diagnostic tool: follow one piece of work, separate working time from waiting time, and find out whether each wait is a cadence, a decision gate or a queue.</p>
 
         <div class="badges">
-          <span class="badge">10 min read</span>
+          <span class="badge">11 min read</span>
           <span class="badge">Decision-making</span>
           <span class="badge">Flow</span>
         </div>
@@ -116,6 +116,13 @@
             <p id="decision-gate" class="term" data-concept="Decision gate"><strong>Decision gate</strong>: the work waits for someone to decide. A prioritisation forum or a sign-off is a decision gate. This is where decision latency shows up in the analysis, and where the three causes described above apply.</p>
             <p id="queue" class="term" data-concept="Queue (type of waiting)"><strong>Queue</strong>: the work waits for busy people. A review queue is the typical case. A queue grows when more work arrives than the same people can handle.</p>
             <p>Each type has its own fix. A cadence is shortened by changing the rhythm or by pulling work when there is capacity, a decision gate by removing its cause, and a queue by freeing up capacity. Once the analysis is done, the diagnostic questions are: where is most of the elapsed time spent? Which type of wait is the largest? Which decision gates wait longest, and what is the cause of each? What would it take to remove the longest wait?</p>
+          </div>
+        </section>
+        <section aria-labelledby="what-reduces-each-kind-of-wait">
+          <div class="container prose">
+            <h2 id="what-reduces-each-kind-of-wait">What reduces each kind of wait</h2>
+            <p>The change depends on the kind of wait. For a cadence, shorten the interval, or decouple the work from it so that it no longer has to wait for the next meeting, sprint or release. For a queue, work in smaller batches and limit the amount of work in progress. For a decision gate, agree a <a href="/coordination-collaboration-ai/decision-protocols">decision protocol</a>.</p>
+            <p>When there are several waits at one step, start with the longest wait that you can influence.</p>
           </div>
         </section>
         <section aria-labelledby="worked-example-a-two-day-change-takes-44-days">
@@ -228,6 +235,7 @@
               <li><a href="#diagnosing-decision-latency">Diagnosing decision latency</a></li>
               <li><a href="#wait-time-analysis">Wait time analysis</a></li>
               <li><a href="#how-to-run-a-wait-time-analysis">How to run a wait time analysis</a></li>
+              <li><a href="#what-reduces-each-kind-of-wait">What reduces each kind of wait</a></li>
               <li><a href="#worked-example-a-two-day-change-takes-44-days">Worked example: a two-day change takes 44 days</a></li>
               <li><a href="#connecting-wait-time-analysis-to-decision-protocol-design">Connecting wait time analysis to decision protocol design</a></li>
               <li><a href="#try-it-with-your-own-team">Try it with your own team</a></li>

@@ -116,9 +116,9 @@
         </section>
         <section aria-labelledby="dependency-discovery">
           <div class="container prose">
-            <h2 id="dependency-discovery" data-concept="Dependency discovery">Dependency discovery</h2>
+            <h2 id="dependency-discovery" data-concept="Dependency analysis">Dependency analysis</h2>
             <p>Dependencies between teams are one of the most significant and most underexamined sources of delivery slowdown. A dependency exists whenever one team cannot complete meaningful work without something from another team. Dependencies are not inherently bad — in any organisation where teams specialise, some dependencies are inevitable. But unexamined dependencies create invisible bottlenecks, unpredictable delivery timelines, and recurring friction between teams that each believe the other is the problem.</p>
-            <p>Dependency discovery is the practice of making these dependencies visible before they become crises. It is most valuable at the start of a delivery cycle or planning period, when there is still time to act on what is found.</p>
+            <p>Dependency analysis is the practice of making these dependencies visible before they become crises. It is most valuable at the start of a delivery cycle or planning period, when there is still time to act on what is found.</p>
             <figure>
               <img src="img/dependency-types.webp" alt="Three kinds of dependency between teams: a hard dependency (two people joined by a chain; work cannot continue without input from another team), a soft dependency (a dotted line; work is slower or lower quality without coordination) and a shared resource (several teams rely on the same person, tool or platform). Four levers loosen dependencies: add a skill to the team, delegate the decision, create a shared service, change the interface." width="1780" height="835" loading="lazy">
             </figure>
@@ -129,10 +129,26 @@
             <p id="acting-on-what-you-find" class="term" data-concept="Loosen, formalise or eliminate a dependency"><strong>Acting on what you find.</strong> There are three structural responses to a problematic dependency. You can loosen it by <a href="/coordination-collaboration-ai/competency-and-skills-analysis#skills-mapping-as-input-to-dependency-management">building the needed capability into the dependent team</a>, so they no longer need to wait. You can formalise it by putting a clear interface, agreement, or service commitment in place — converting an ad-hoc coordination need into a predictable relationship. Or you can eliminate it by redesigning team ownership so that the things that need to go together are owned by the same team. In practice this comes down to four levers: add a skill to the team, delegate the decision, create a shared service, or change the interface. The right response depends on the nature of the dependency, the frequency and criticality of the need, and what is feasible given the current structure and skills.</p>
           </div>
         </section>
+        <section aria-labelledby="calculating-the-coordination-cost">
+          <div class="container prose">
+            <h2 id="calculating-the-coordination-cost">Calculating the coordination cost</h2>
+            <p id="coordination-cost" class="term" data-concept="Coordination cost">Dependency analysis can also give a rough figure for what coordination costs. For each dependency, rate how often the teams have to interact (frequency) and how much can go wrong (risk), each from 1 to 3. Multiply the two to get the cost of the dependency, and add up the costs of all dependencies.</p>
+            <p>Consider one feature request: customers on paying plans should be able to schedule a recurring export of their usage report as CSV or PDF, delivered by email. Five component teams are involved: Storefront, Auth and Permissions, Billing, Data and Reporting, and Notifications. Each owns a technical domain, and none of them owns the outcome. There are seven dependencies between them.</p>
+            <figure>
+              <img src="img/dependency-analysis-before.webp" alt="Dependency analysis before the redesign, with five teams and seven dependencies, each costed as frequency times risk. Storefront on Auth and Permissions: an approval, 2 times 3 equals 6, and a technical dependency, 2 times 3 equals 6. Storefront on Billing: technical, 2 times 2 equals 4. Notifications on Data and Reporting: technical, 2 times 2 equals 4. Notifications on Billing: approval, 1 times 3 equals 3. Data and Reporting on Storefront: knowledge, 3 times 3 equals 9. Data and Reporting to Notifications: knowledge, 2 times 3 equals 6. The total coordination cost is 38." width="1795" height="753" loading="lazy">
+            </figure>
+            <p>The most expensive dependency, with a cost of 9, is knowledge held by one person: an engineer in the Storefront team is the only one who understands the old report engine on which Data and Reporting depends. The seven costs are 6, 6, 4, 4, 3, 9 and 6, which gives a total of 38.</p>
+            <p>The redesign merges Storefront, Data and Reporting, and Notifications into one team, Reporting and Insights, which owns the feature from end to end. The three dependencies between these teams disappear. Auth and Billing stay separate, because many other features use them. The four dependencies on these two become two, and the new team gets what it needs through a published self-service interface. Frequency and risk drop to 1 each, so the total cost falls from 38 to 2 for the same scope.</p>
+            <figure>
+              <img src="img/dependency-analysis-after.webp" alt="Dependency analysis after the redesign. The Reporting and Insights team has one technical dependency on Auth and Permissions and one on Billing, each costing 1 times 1 equals 1. The total coordination cost is 2." width="1795" height="658" loading="lazy">
+            </figure>
+            <p>These numbers are rough estimates. They are useful for comparing options and for showing where coordination is concentrated, but not as a measurement of effort or time.</p>
+          </div>
+        </section>
         <section aria-labelledby="the-connection-to-coordination-patterns">
           <div class="container prose">
             <h2 id="the-connection-to-coordination-patterns">The connection to coordination patterns</h2>
-            <p>Dependency discovery is not an end in itself — it is the input to coordination design. Once you know what your dependencies are, the question becomes: what is the right mechanism for managing each one? That question is covered in <a href="/coordination-collaboration-ai/coordination-patterns-and-flight-levels">Coordination Patterns and Flight Levels</a>, which maps specific coordination approaches to specific dependency types and organisational contexts.</p>
+            <p>Dependency analysis is not an end in itself — it is the input to coordination design. Once you know what your dependencies are, the question becomes: what is the right mechanism for managing each one? That question is covered in <a href="/coordination-collaboration-ai/coordination-patterns-and-flight-levels">Coordination Patterns and Flight Levels</a>, which maps specific coordination approaches to specific dependency types and organisational contexts.</p>
           </div>
         </section>
         <section aria-labelledby="further-reading">
@@ -193,7 +209,8 @@
               <li><a href="#what-makes-a-team-boundary-good-or-bad">What makes a team boundary good or bad</a></li>
               <li><a href="#principles-for-designing-team-structures">Principles for designing team structures</a></li>
               <li><a href="#team-types-and-their-trade-offs">Team types and their trade-offs</a></li>
-              <li><a href="#dependency-discovery">Dependency discovery</a></li>
+              <li><a href="#dependency-discovery">Dependency analysis</a></li>
+              <li><a href="#calculating-the-coordination-cost">Calculating the coordination cost</a></li>
               <li><a href="#the-connection-to-coordination-patterns">The connection to coordination patterns</a></li>
               <li><a href="#further-reading">Further reading</a></li>
             </ol>
