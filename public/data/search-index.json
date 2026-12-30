@@ -7,17 +7,17 @@
   },
   {
    "slug": "coordination-collaboration-ai",
-   "title": "Close the AI Performance Gap: From Faster Individuals to Effective Organisations",
+   "title": "Close the AI Performance Gap",
    "url": "/coordination-collaboration-ai/"
   },
   {
    "slug": "effective-meetings",
-   "title": "Designing and Facilitating Meetings That Move Work Forward",
+   "title": "Designing and Facilitating Meetings",
    "url": "/effective-meetings/"
   },
   {
    "slug": "product-discovery-ai",
-   "title": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "title": "Product Discovery in the AI Era",
    "url": "/product-discovery-ai/"
   }
  ],
@@ -195,7 +195,7 @@
   },
   {
    "collection": "coordination-collaboration-ai",
-   "collectionTitle": "Close the AI Performance Gap: From Faster Individuals to Effective Organisations",
+   "collectionTitle": "Close the AI Performance Gap",
    "number": "01",
    "module": 1,
    "moduleTitle": "Wait Time Analysis",
@@ -305,7 +305,7 @@
   },
   {
    "collection": "coordination-collaboration-ai",
-   "collectionTitle": "Close the AI Performance Gap: From Faster Individuals to Effective Organisations",
+   "collectionTitle": "Close the AI Performance Gap",
    "number": "02",
    "module": 2,
    "moduleTitle": "Decisions",
@@ -368,7 +368,7 @@
   },
   {
    "collection": "coordination-collaboration-ai",
-   "collectionTitle": "Close the AI Performance Gap: From Faster Individuals to Effective Organisations",
+   "collectionTitle": "Close the AI Performance Gap",
    "number": "03",
    "module": 2,
    "moduleTitle": "Decisions",
@@ -453,7 +453,7 @@
   },
   {
    "collection": "coordination-collaboration-ai",
-   "collectionTitle": "Close the AI Performance Gap: From Faster Individuals to Effective Organisations",
+   "collectionTitle": "Close the AI Performance Gap",
    "number": "04",
    "module": 2,
    "moduleTitle": "Decisions",
@@ -543,7 +543,7 @@
   },
   {
    "collection": "coordination-collaboration-ai",
-   "collectionTitle": "Close the AI Performance Gap: From Faster Individuals to Effective Organisations",
+   "collectionTitle": "Close the AI Performance Gap",
    "number": "05",
    "module": 3,
    "moduleTitle": "Dependencies",
@@ -636,7 +636,7 @@
   },
   {
    "collection": "coordination-collaboration-ai",
-   "collectionTitle": "Close the AI Performance Gap: From Faster Individuals to Effective Organisations",
+   "collectionTitle": "Close the AI Performance Gap",
    "number": "06",
    "module": 3,
    "moduleTitle": "Dependencies",
@@ -712,7 +712,7 @@
   },
   {
    "collection": "coordination-collaboration-ai",
-   "collectionTitle": "Close the AI Performance Gap: From Faster Individuals to Effective Organisations",
+   "collectionTitle": "Close the AI Performance Gap",
    "number": "07",
    "module": 3,
    "moduleTitle": "Dependencies",
@@ -800,7 +800,7 @@
   },
   {
    "collection": "coordination-collaboration-ai",
-   "collectionTitle": "Close the AI Performance Gap: From Faster Individuals to Effective Organisations",
+   "collectionTitle": "Close the AI Performance Gap",
    "number": "08",
    "module": 4,
    "moduleTitle": "Stakeholders and Meetings",
@@ -879,7 +879,7 @@
   },
   {
    "collection": "coordination-collaboration-ai",
-   "collectionTitle": "Close the AI Performance Gap: From Faster Individuals to Effective Organisations",
+   "collectionTitle": "Close the AI Performance Gap",
    "number": "09",
    "module": 4,
    "moduleTitle": "Stakeholders and Meetings",
@@ -964,7 +964,7 @@
   },
   {
    "collection": "effective-meetings",
-   "collectionTitle": "Designing and Facilitating Meetings That Move Work Forward",
+   "collectionTitle": "Designing and Facilitating Meetings",
    "number": "01",
    "module": 1,
    "moduleTitle": "Designing Meetings",
@@ -1039,7 +1039,7 @@
   },
   {
    "collection": "effective-meetings",
-   "collectionTitle": "Designing and Facilitating Meetings That Move Work Forward",
+   "collectionTitle": "Designing and Facilitating Meetings",
    "number": "02",
    "module": 2,
    "moduleTitle": "Facilitating Meetings",
@@ -1210,7 +1210,7 @@
   },
   {
    "collection": "effective-meetings",
-   "collectionTitle": "Designing and Facilitating Meetings That Move Work Forward",
+   "collectionTitle": "Designing and Facilitating Meetings",
    "number": "03",
    "module": 2,
    "moduleTitle": "Facilitating Meetings",
@@ -1248,7 +1248,7 @@
   },
   {
    "collection": "product-discovery-ai",
-   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "collectionTitle": "Product Discovery in the AI Era",
    "number": "01",
    "module": null,
    "moduleTitle": "",
@@ -1333,7 +1333,7 @@
   },
   {
    "collection": "product-discovery-ai",
-   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "collectionTitle": "Product Discovery in the AI Era",
    "number": "02",
    "module": 1,
    "moduleTitle": "Collect Evidence from Users",
@@ -1432,7 +1432,7 @@
   },
   {
    "collection": "product-discovery-ai",
-   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "collectionTitle": "Product Discovery in the AI Era",
    "number": "03",
    "module": 1,
    "moduleTitle": "Collect Evidence from Users",
@@ -1521,7 +1521,7 @@
   },
   {
    "collection": "product-discovery-ai",
-   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "collectionTitle": "Product Discovery in the AI Era",
    "number": "04",
    "module": 1,
    "moduleTitle": "Collect Evidence from Users",
@@ -1616,7 +1616,7 @@
   },
   {
    "collection": "product-discovery-ai",
-   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "collectionTitle": "Product Discovery in the AI Era",
    "number": "05",
    "module": 2,
    "moduleTitle": "Test the Riskiest Assumption First",
@@ -1715,7 +1715,7 @@
   },
   {
    "collection": "product-discovery-ai",
-   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "collectionTitle": "Product Discovery in the AI Era",
    "number": "06",
    "module": 2,
    "moduleTitle": "Test the Riskiest Assumption First",
@@ -1801,7 +1801,7 @@
   },
   {
    "collection": "product-discovery-ai",
-   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "collectionTitle": "Product Discovery in the AI Era",
    "number": "07",
    "module": 3,
    "moduleTitle": "Turn an Idea Into a Product Bet",
@@ -1908,7 +1908,7 @@
   },
   {
    "collection": "product-discovery-ai",
-   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "collectionTitle": "Product Discovery in the AI Era",
    "number": "08",
    "module": 3,
    "moduleTitle": "Turn an Idea Into a Product Bet",
@@ -2015,7 +2015,7 @@
   },
   {
    "collection": "product-discovery-ai",
-   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "collectionTitle": "Product Discovery in the AI Era",
    "number": "09",
    "module": 4,
    "moduleTitle": "Write Specs a Coding Agent Cannot Get Wrong",
@@ -2109,7 +2109,7 @@
   },
   {
    "collection": "product-discovery-ai",
-   "collectionTitle": "Product Discovery in the AI Era: From Cheap Code to Products Worth Building",
+   "collectionTitle": "Product Discovery in the AI Era",
    "number": "10",
    "module": 4,
    "moduleTitle": "Write Specs a Coding Agent Cannot Get Wrong",

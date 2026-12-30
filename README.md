@@ -37,15 +37,14 @@ templates/resource.html          Starting point for a new resource page
 Current collections:
 
 - `coordination-collaboration-ai`: the nine resources for *Close the AI
-  Performance Gap: From Faster Individuals to Effective Organisations*,
+  Performance Gap*,
   grouped by module.
 - `conflict-and-feedback`: two resources in a topic collection that does not
   belong to a course.
 - `product-discovery-ai`: ten resources and eleven printable templates for
-  *Product Discovery in the AI Era: From Cheap Code to Products Worth
-  Building*, grouped by module.
+  *Product Discovery in the AI Era*, grouped by module.
 - `effective-meetings`: three resources for *Designing and Facilitating
-  Meetings That Move Work Forward*, grouped by module.
+  Meetings*, grouped by module.
 - `product-ownership`: ten resources and twelve printable templates for
   *Product Ownership: Deciding What to Build and Why*, grouped by module.
 - `coaching-skills`: ten resources for *From Telling to Asking: Coaching
