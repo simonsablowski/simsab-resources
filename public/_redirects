@@ -1,3 +1,9 @@
 # The Facilitation and Meetings collection was renamed to match its course.
 /facilitation-and-meetings/* /effective-meetings/:splat 301
 /facilitation-and-meetings /effective-meetings/ 301
+
+# The conflict resources moved to their own collection.
+/coordination-collaboration-ai/understanding-conflict /conflict-and-feedback/understanding-conflict 301
+/coordination-collaboration-ai/pdf/understanding-conflict.pdf /conflict-and-feedback/pdf/understanding-conflict.pdf 301
+/coordination-collaboration-ai/constructive-disagreement-and-feedback /conflict-and-feedback/constructive-disagreement-and-feedback 301
+/coordination-collaboration-ai/pdf/constructive-disagreement-and-feedback.pdf /conflict-and-feedback/pdf/constructive-disagreement-and-feedback.pdf 301

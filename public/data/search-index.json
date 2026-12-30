@@ -1,6 +1,11 @@
 {
  "collections": [
   {
+   "slug": "conflict-and-feedback",
+   "title": "Conflict and Feedback",
+   "url": "/conflict-and-feedback/"
+  },
+  {
    "slug": "coordination-collaboration-ai",
    "title": "Leading Coordination and Collaboration in AI-Accelerated Organisations",
    "url": "/coordination-collaboration-ai/"
@@ -13,14 +18,14 @@
  ],
  "resources": [
   {
-   "collection": "coordination-collaboration-ai",
-   "collectionTitle": "Leading Coordination and Collaboration in AI-Accelerated Organisations",
+   "collection": "conflict-and-feedback",
+   "collectionTitle": "Conflict and Feedback",
    "number": "01",
-   "module": 1,
-   "moduleTitle": "Conflict Navigation",
+   "module": null,
+   "moduleTitle": "",
    "title": "Understanding Conflict",
-   "url": "/coordination-collaboration-ai/understanding-conflict",
-   "pdf": "/coordination-collaboration-ai/pdf/understanding-conflict.pdf",
+   "url": "/conflict-and-feedback/understanding-conflict",
+   "pdf": "/conflict-and-feedback/pdf/understanding-conflict.pdf",
    "summary": "How to distinguish productive tension from relationship breakdown, understand conflict escalation levels, identify structural sources of friction, and build a conflict map that diagnoses what is actually happening.",
    "tags": [
     "Conflict",
@@ -102,14 +107,14 @@
    ]
   },
   {
-   "collection": "coordination-collaboration-ai",
-   "collectionTitle": "Leading Coordination and Collaboration in AI-Accelerated Organisations",
+   "collection": "conflict-and-feedback",
+   "collectionTitle": "Conflict and Feedback",
    "number": "02",
-   "module": 1,
-   "moduleTitle": "Conflict Navigation",
+   "module": null,
+   "moduleTitle": "",
    "title": "Constructive Disagreement and Feedback",
-   "url": "/coordination-collaboration-ai/constructive-disagreement-and-feedback",
-   "pdf": "/coordination-collaboration-ai/pdf/constructive-disagreement-and-feedback.pdf",
+   "url": "/conflict-and-feedback/constructive-disagreement-and-feedback",
+   "pdf": "/conflict-and-feedback/pdf/constructive-disagreement-and-feedback.pdf",
    "summary": "Why feedback conversations fail and how to avoid the common failure modes. The SARA model: understanding the emotional arc of receiving difficult feedback. Non-violent communication: observations, feelings, needs, and requests. A practical structure for delivering and receiving feedback.",
    "tags": [
     "Feedback",
