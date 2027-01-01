@@ -1,6 +1,6 @@
 /* ==========================================================================
    The visual language of the organisational assessment app (assess.simsab.net):
-   warm paper, teal headings, outlined boxes and a sidebar.
+   warm paper, teal headings and outlined boxes.
 
    Screen only, so that the printed PDFs stay as they are. Applies to pages with
    <body class="app">, and is loaded after resources.css.
@@ -34,109 +34,6 @@
 
     background: var(--paper);
     color: var(--ink);
-  }
-
-  /* ------------------------------------------------------------- shell */
-
-  body.app .page-shell {
-    width: auto;
-    margin: 0;
-    padding-left: 250px;
-  }
-
-  .sidebar {
-    position: fixed;
-    inset: 0 auto 0 0;
-    z-index: 20;
-    width: 250px;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    padding: 24px 16px;
-    overflow-y: auto;
-    background: var(--panel);
-    border-right: 1px solid var(--line);
-    font-size: 0.95rem;
-  }
-
-  .sidebar-title {
-    margin: 0 8px 16px;
-    font-family: var(--font-family-heading);
-    font-size: 1.6rem;
-    font-weight: 700;
-    line-height: 1.2;
-    color: var(--teal);
-    text-decoration: none;
-  }
-
-  .sidebar-menu {
-    display: none;
-  }
-
-  .sidebar-nav {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-  }
-
-  .sidebar-nav h2 {
-    margin: 16px 8px 4px;
-    font-family: var(--font-family-body);
-    font-size: 0.85rem;
-    font-weight: 700;
-    color: var(--muted);
-  }
-
-  .nav-item {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    width: 100%;
-    padding: 10px 12px;
-    border: 0;
-    border-radius: 8px;
-    background: none;
-    font: inherit;
-    line-height: 1.3;
-    text-align: left;
-    text-decoration: none;
-    color: var(--teal);
-    cursor: pointer;
-  }
-
-  .nav-item:hover {
-    background: var(--hover);
-  }
-
-  .nav-item[aria-current="true"],
-  .nav-item[aria-current="page"],
-  .nav-item[aria-current="true"]:hover,
-  .nav-item[aria-current="page"]:hover {
-    background: var(--teal);
-    color: #ffffff;
-  }
-
-  .nav-item svg {
-    flex: none;
-    width: 20px;
-    height: 20px;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 1.8;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-  }
-
-  .nav-item.sub {
-    padding-block: 7px;
-    font-size: 0.9rem;
-  }
-
-  .sidebar-foot {
-    margin: auto 8px 0;
-    padding-top: 24px;
-    font-size: 0.85rem;
-    color: var(--muted);
   }
 
   /* ---------------------------------------------------------- heading */
@@ -286,11 +183,6 @@
     color: #ffffff;
   }
 
-  /* The sidebar replaces the collection filter. */
-  body.app .filter-group[data-group="collection"] {
-    display: none;
-  }
-
   /* Modules of the chosen collection as a segmented control. */
   body.app .filter-group[data-group="module"] legend {
     position: absolute;
@@ -377,49 +269,35 @@
     color: var(--muted);
   }
 
+  /* The copyright line stays in one piece; the links move below it if needed. */
+  body.app .site-footer p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+  }
+
+  body.app .site-footer .copyright {
+    white-space: nowrap;
+  }
+
+  body.app .site-footer p a {
+    margin: 0;
+  }
+
   /* ------------------------------------------------------------ narrow */
 
-  @media (max-width: 900px) {
-    body.app .page-shell {
-      padding-left: 0;
+  @media (max-width: 700px) {
+    body.app .site-footer .copyright {
+      font-size: 0.8rem;
     }
 
-    .sidebar {
-      position: static;
-      width: auto;
-      flex-direction: row;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      padding: 12px 16px;
-      border-right: 0;
-      border-bottom: 1px solid var(--line);
+    body.app .filter-group[data-group="module"] .chips {
+      gap: 8px;
     }
 
-    .sidebar-title {
+    body.app .filter-group[data-group="module"] .chip {
       margin: 0;
-      font-size: 1.3rem;
-    }
-
-    .sidebar-menu {
-      display: inline-block;
-      padding: 6px 14px;
-      border: 1px solid var(--line-strong);
       border-radius: 8px;
-      background: #ffffff;
-      font: inherit;
-      color: var(--teal);
-    }
-
-    .sidebar-nav,
-    .sidebar-foot {
-      display: none;
-    }
-
-    .sidebar.open .sidebar-nav {
-      display: flex;
-      width: 100%;
-      margin-top: 12px;
     }
 
     body.app .toc-col {
