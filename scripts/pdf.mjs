@@ -13,20 +13,13 @@
  *   npm run pdf                         generate new or changed PDFs
  *   npm run pdf -- --force              regenerate all PDFs
  *   npm run pdf -- --only <slug>        regenerate one resource
- *   npm run pdf -- --shared-dir <path>  where to find the course site's public/
- *                                       folder (default: ../simsab-courses/public)
- *
- * The pages load the shared stylesheet and fonts from https://courses.simsab.net.
- * If the course site folder exists next to this project, those files are read
- * from disk instead, so the PDFs match your local version of the design and
- * no network access is needed. Otherwise they are loaded from the live site.
  *
  * Requires Playwright's Chromium: npx playwright install chromium
  */
 
 import { createServer } from 'node:http';
 import { readFileSync, writeFileSync, existsSync, mkdirSync, statSync, readdirSync } from 'node:fs';
-import { join, dirname, extname, relative, basename, resolve as resolvePath } from 'node:path';
+import { join, dirname, extname, relative, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { isHidden, hiddenCollections } from './config.mjs';
@@ -36,7 +29,6 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PUBLIC = join(ROOT, 'public');
 const MANIFEST = join(ROOT, 'pdf-manifest.json');
 const SITE = 'https://resources.simsab.net';
-const SHARED_ORIGIN = 'https://courses.simsab.net';
 
 const args = process.argv.slice(2);
 const arg = (name) => {
@@ -45,12 +37,6 @@ const arg = (name) => {
 };
 const FORCE = args.includes('--force');
 const ONLY = arg('--only');
-const sharedArg = arg('--shared-dir');
-const SHARED_DIR = sharedArg
-  ? resolvePath(process.cwd(), sharedArg)
-  : join(ROOT, '..', 'simsab-courses', 'public');
-const useLocalShared = existsSync(join(SHARED_DIR, 'css', 'styles.css'));
-
 const TYPES = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript',
   '.json': 'application/json', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg',
@@ -106,8 +92,7 @@ if (!pages.length) {
 }
 
 const manifest = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, 'utf8')) : {};
-const styleInputs = ['resources.css', 'templates.css'].map((f) => readFileSync(join(PUBLIC, 'css', f), 'utf8'));
-if (useLocalShared) styleInputs.push(readFileSync(join(SHARED_DIR, 'css', 'styles.css'), 'utf8'));
+const styleInputs = ['fonts.css', 'resources.css', 'templates.css'].map((f) => readFileSync(join(PUBLIC, 'css', f), 'utf8'));
 
 const todo = pages.filter((p) => {
   p.hash = hash(readFileSync(p.file, 'utf8'), ...styleInputs);
@@ -133,23 +118,8 @@ const origin = `http://127.0.0.1:${server.address().port}`;
 
 /* -------------------------------------------------------------- printing */
 
-console.log(`Shared styles: ${useLocalShared ? SHARED_DIR : SHARED_ORIGIN + ' (live site)'}`);
-
 const browser = await chromium.launch();
 const context = await browser.newContext();
-
-if (useLocalShared) {
-  await context.route(`${SHARED_ORIGIN}/**`, (route) => {
-    const path = new URL(route.request().url()).pathname;
-    const file = resolve(SHARED_DIR, path);
-    if (!file) return route.fulfill({ status: 404, body: 'Not found' });
-    return route.fulfill({
-      status: 200,
-      body: readFileSync(file),
-      headers: { 'Content-Type': TYPES[extname(file)] || 'application/octet-stream', 'Access-Control-Allow-Origin': '*' },
-    });
-  });
-}
 
 const footer = `
   <div style="width:100%; padding:0 18mm 14mm; font-family: Nunito, Helvetica, Arial, sans-serif; font-size:7.5pt; color:#5c5c5c; display:flex; justify-content:space-between;">

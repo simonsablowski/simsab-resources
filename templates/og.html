@@ -4,15 +4,23 @@
   the image as a 4:3 card and cut off the sides, so everything sits in the centre
   840 px, with a margin inside it (padding 215 px on both sides). scripts/og.mjs fills
   the label, title and description placeholders in the body and renders the page
-  with Playwright. Fonts and colours come from the course site's stylesheet,
-  like the pages.
+  with Playwright. Fonts come from the library's fonts.css.
 -->
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
-  <link rel="stylesheet" href="https://courses.simsab.net/css/styles.css">
+  <link rel="stylesheet" href="https://resources.simsab.net/css/fonts.css">
   <style>
+    :root {
+      --color-primary: #0f5e6e;
+      --color-primary-contrast: #ffffff;
+      --color-primary-subtle: rgba(255, 255, 255, 0.82);
+      --font-family-body: "Nunito", sans-serif;
+      --font-family-heading: "Alegreya", serif;
+    }
     * { box-sizing: border-box; }
+    body { line-height: 1.5; -webkit-font-smoothing: antialiased; }
+    h1 { max-width: 760px; }
     html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
     body {
       display: flex;

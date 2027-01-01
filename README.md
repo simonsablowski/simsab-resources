@@ -97,24 +97,17 @@ The favicon is `public/favicon.svg`. `npm run icons` renders `favicon.ico`,
 another folder instead). `npm run build` keeps the icon links in all pages
 consistent.
 
-## Shared styling with the course site
+## Styling
 
-Every page loads the course site's stylesheet first, then this site's own:
+The library has its own stylesheet and fonts, independent of the course site:
 
-```html
-<link rel="stylesheet" href="https://courses.simsab.net/css/styles.css">
-<link rel="stylesheet" href="/css/resources.css">
-```
+- `public/css/resources.css`: base styles, components, print rules and the screen
+  look. The screen look is inside `@media screen`, so it does not change PDFs.
+- `public/css/templates.css`: printable worksheets and canvases.
+- `public/css/fonts.css` and `public/fonts/`: Alegreya and Nunito.
 
-So fonts, colours, typography, hero, cards, buttons and footer come from one
-place: `simsab-courses/public/css/styles.css`. A change there shows up here on
-the next page load. `resources.css` only adds components the course site does
-not have (search, filters, table of contents, reading layout, print rules) and
-only uses the course site's CSS variables.
-
-The fonts are loaded from courses.simsab.net too. This works because the course
-site already sends `Access-Control-Allow-Origin: *`. If that header is ever
-removed from the course site, the fonts here fall back to the system fonts.
+A change to the design of courses.simsab.net does not carry over. Apply it here
+as well if both sites should change.
 
 ## Everyday tasks
 
@@ -182,14 +175,9 @@ numbers, links pointing to resources.simsab.net). Output goes to
 `public/<collection>/pdf/<slug>.pdf`, and `pdf-manifest.json` records a hash of
 each page and the stylesheets, so unchanged PDFs are skipped.
 
-- Regenerate everything, for example after a design change on the course site:
+- Regenerate everything, for example after a design change:
   `npm run pdf -- --force`
 - One resource only: `npm run pdf -- --only facilitation-toolkit`
-
-If the course site folder sits next to this one (`../simsab-courses/public`),
-the script reads the shared stylesheet and fonts from disk, so the PDFs match
-your local design and no network access is needed. Otherwise it loads them from
-courses.simsab.net. Use `--shared-dir <path>` to point somewhere else.
 
 ## Git
 

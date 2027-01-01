@@ -3,7 +3,7 @@
 
    A template page shows the worksheet on screen as a preview and prints it
    as a single A4 page. scripts/pdf.mjs turns each template page into a PDF.
-   Loaded after resources.css, and uses only the course site's CSS variables.
+   Loaded after resources.css, and uses its CSS variables.
    ========================================================================== */
 
 .template-main {

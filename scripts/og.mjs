@@ -8,13 +8,10 @@
  *   public/<collection>/og/index.png      collection page
  *   public/og/index.png                   library index
  *
- * They are rendered from templates/og.html, which loads the course site's
- * stylesheet (fonts and colours) like the pages do. og-manifest.json records a
+ * They are rendered from templates/og.html, which loads the fonts of the
+ * library (public/css/fonts.css). og-manifest.json records a
  * hash of label, title, description and template for each image, so an image
  * is only rendered again when one of them changes.
- *
- * If the course site folder sits next to this one (../simsab-courses/public),
- * fonts and styles are read from disk. Otherwise they load from courses.simsab.net.
  *
  * Usage: node scripts/og.mjs                      new or changed images
  *        node scripts/og.mjs --force              all images
@@ -34,7 +31,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PUBLIC = join(ROOT, 'public');
 const MANIFEST = join(ROOT, 'og-manifest.json');
 const TEMPLATE = join(ROOT, 'templates', 'og.html');
-const SHARED_ORIGIN = 'https://courses.simsab.net';
+const SITE = 'https://resources.simsab.net';
 
 const args = process.argv.slice(2);
 const arg = (name) => {
@@ -45,12 +42,6 @@ const FORCE = args.includes('--force');
 const ONLY = arg('--only') ? arg('--only').split(',') : null;
 const outArg = arg('--out');
 const OUT = outArg ? resolvePath(process.cwd(), outArg) : PUBLIC;
-const sharedArg = arg('--shared-dir');
-const SHARED_DIR = sharedArg
-  ? resolvePath(process.cwd(), sharedArg)
-  : join(ROOT, '..', 'simsab-courses', 'public');
-const useLocalShared = existsSync(join(SHARED_DIR, 'css', 'styles.css'));
-
 const TYPES = {
   '.css': 'text/css', '.woff2': 'font/woff2', '.js': 'text/javascript', '.svg': 'image/svg+xml',
 };
@@ -139,23 +130,19 @@ if (!todo.length) {
   process.exit(0);
 }
 
-console.log(`Shared styles: ${useLocalShared ? SHARED_DIR : SHARED_ORIGIN + ' (live site)'}`);
-
 const browser = await chromium.launch();
 const context = await browser.newContext({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
 
-if (useLocalShared) {
-  await context.route(`${SHARED_ORIGIN}/**`, (route) => {
-    const path = new URL(route.request().url()).pathname;
-    const file = resolvePath(SHARED_DIR, '.' + path);
-    if (!existsSync(file) || !statSync(file).isFile()) return route.fulfill({ status: 404, body: 'Not found' });
-    return route.fulfill({
-      status: 200,
-      body: readFileSync(file),
-      headers: { 'Content-Type': TYPES[extname(file)] || 'application/octet-stream', 'Access-Control-Allow-Origin': '*' },
-    });
+// The template asks the live site for the fonts; serve them from public/.
+await context.route(`${SITE}/**`, (route) => {
+  const file = join(PUBLIC, new URL(route.request().url()).pathname);
+  if (!existsSync(file) || !statSync(file).isFile()) return route.fulfill({ status: 404, body: 'Not found' });
+  return route.fulfill({
+    status: 200,
+    body: readFileSync(file),
+    headers: { 'Content-Type': TYPES[extname(file)] || 'application/octet-stream', 'Access-Control-Allow-Origin': '*' },
   });
-}
+});
 
 let failed = 0;
 for (const item of todo) {

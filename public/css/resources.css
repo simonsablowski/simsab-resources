@@ -1,16 +1,371 @@
 /* ==========================================================================
-   simsab-resources: styles specific to the resource library.
+   The stylesheet of the resource library. Fonts are in fonts.css, the printable
+   worksheets add templates.css.
 
-   The shared design system (fonts, colour tokens, typography, hero, cards,
-   buttons, footer) comes from the course site's stylesheet, which every page
-   loads first:
-
-     <link rel="stylesheet" href="https://courses.simsab.net/css/styles.css">
-
-   This file only adds components the course site does not have, and it only
-   uses the custom properties defined there (var(--color-primary), etc.), so a
-   change to the course site's design system carries over automatically.
+   1. Base: tokens, typography, header, cards, buttons and footer.
+   2. Components of the library.
+   3. Print and PDF rules are inside part 2 (scripts/pdf.mjs uses them).
+   4. The screen look, shared in spirit with the organisational assessment app:
+      warm paper, teal headings and outlined boxes. It is screen only, so the
+      PDFs keep their own colours.
    ========================================================================== */
+
+@import url("fonts.css");
+
+:root {
+  /* Brand & Core Palette */
+  --color-primary: #0f5e6e;
+  --color-primary-contrast: #ffffff;
+  --color-primary-subtle: rgba(255, 255, 255, 0.82);
+  --color-primary-muted: rgba(255, 255, 255, 0.7);
+
+  /* Backgrounds & Surfaces */
+  --color-bg: #272727;
+  --color-surface: #ececec;
+  --color-surface-alt-bg: #e2e2e2;
+  --color-surface-alt: rgba(255, 255, 255, 0.55);
+  --color-surface-alt-strong: rgba(255, 255, 255, 0.8);
+
+  /* Typography Colors */
+  --color-text: #272727;
+  --color-text-light: #5c5c5c;
+  --color-eyebrow: #555555;
+  --color-border: rgba(0, 0, 0, 0.12);
+
+  /* Status Notices */
+  --color-success: #1c8a52;
+  --color-error: #c0392b;
+
+  /* Badges */
+  --color-badge-bg: rgba(255, 255, 255, 0.15);
+  --color-badge-border: rgba(255, 255, 255, 0.25);
+
+  /* Typography System */
+  --font-family-body: "Nunito", sans-serif;
+  --font-family-heading: "Alegreya", serif;
+
+  --font-size-xs: 0.8rem;
+  --font-size-sm: 0.85rem;
+  --font-size-base: 1rem;
+  --font-size-md: 1.05rem;
+  --font-size-lg: 1.1rem;
+  --font-size-xl: 1.4rem;
+  --font-size-h2: clamp(1.75rem, 3vw, 2.25rem);
+  --font-size-h1: clamp(2.5rem, 4vw, 2.75rem);
+
+  --line-height-tight: 1.25;
+  --line-height-body: 1.5;
+
+  /* Spacing Scale */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 0.75rem;
+  --space-base: 1rem;
+  --space-lg: 1.25rem;
+  --space-xl: 1.5rem;
+  --space-2xl: 2rem;
+  --space-3xl: 2.5rem;
+  --space-4xl: 3rem;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-pill: 999px;
+  --radius-circle: 50%;
+
+  /* Layout & Grid Boundaries */
+  --max-width: 1200px;
+  --sidebar-width: 340px;
+  --box-padding: clamp(2rem, 4vw, 3rem);
+
+  /* Animations & Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.2s ease;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-body);
+  -webkit-font-smoothing: antialiased;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.muted { color: var(--color-text-light); }
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--box-padding);
+}
+
+.page-shell {
+  width: min(var(--max-width), calc(100% - 4rem));
+  margin: 0 auto;
+}
+
+.main-content > section {
+  background: var(--color-surface);
+  padding: var(--box-padding);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.main-content > section:nth-child(even) {
+  background: var(--color-surface-alt-bg);
+}
+
+.main-content > section:last-child {
+  border-bottom: none;
+}
+
+.main-content > section .container {
+  padding: 0;
+  margin: 0;
+  max-width: none;
+}
+
+h1, h2 {
+  font-family: var(--font-family-heading);
+}
+
+h1, h2, h3, h4 {
+  color: var(--color-text);
+  margin-top: 0;
+  margin-bottom: 1rem;
+  max-width: 760px;
+}
+
+h1, h2 {
+  line-height: var(--line-height-tight);
+}
+
+h3, h4 {
+  line-height: var(--line-height-body);
+}
+
+h1 { font-size: var(--font-size-h1); }
+h2 { font-size: var(--font-size-h2); }
+h3 { font-size: var(--font-size-lg); }
+
+a {
+  color: var(--color-text)
+}
+
+p, ul, ol {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.lead {
+  margin-bottom: var(--space-2xl);
+  color: var(--color-text-light);
+}
+
+.eyebrow {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  margin-bottom: var(--space-base);
+  color: var(--color-eyebrow);
+}
+
+.hero {
+  background: var(--color-primary);
+  color: var(--color-primary-contrast);
+  padding: var(--box-padding);
+}
+
+.hero h1, .hero h2, .hero h3, .hero p {
+  color: var(--color-primary-contrast);
+}
+
+.hero .eyebrow {
+  color: var(--color-primary-muted);
+}
+
+.hero .lead {
+  color: var(--color-primary-subtle);
+}
+
+.hero .container {
+  padding: 0;
+  margin: 0;
+  max-width: none;
+}
+
+.btn, button.btn {
+  display: inline-block;
+  background: var(--color-primary);
+  color: var(--color-primary-contrast);
+  border: none;
+  border-radius: var(--radius-md);
+  padding: var(--space-md) var(--space-xl);
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-base);
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity var(--transition-base);
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.hero .btn {
+  background: var(--color-primary-contrast);
+  color: var(--color-primary);
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  margin: var(--space-2xl) 0 0;
+}
+
+.badge {
+  background: var(--color-badge-bg);
+  border: 1px solid var(--color-badge-border);
+  border-radius: var(--radius-pill);
+  padding: 0.55rem var(--space-base);
+  color: var(--color-primary-contrast);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.card {
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.75rem var(--space-2xl);
+}
+
+.card h3:last-child,
+.card p:last-child {
+  margin-bottom: 0;
+}
+
+.course-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-xl);
+}
+
+.course-card,
+.course-list article,
+.course-list .card {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-2xl);
+}
+
+.course-card h2,
+.course-card h3,
+.course-list article h2,
+.course-list article h3 {
+  margin-bottom: var(--space-base);
+}
+
+.course-card p,
+.course-list article p {
+  color: var(--color-text-light);
+  margin-bottom: var(--space-xl);
+}
+
+.course-card ul,
+.course-list article ul {
+  padding-left: var(--space-lg);
+  margin: 0 0 var(--space-2xl);
+}
+
+.course-card .btn,
+.course-list article .btn {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.course-tag {
+  align-self: flex-start;
+  margin-bottom: var(--space-base);
+  padding: 0.35rem var(--space-md);
+  background: var(--color-primary);
+  color: var(--color-primary-contrast);
+  border-radius: var(--radius-pill);
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+footer, .site-footer {
+  margin: 0 auto var(--space-3xl);
+  background: var(--color-bg);
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text-light);
+  padding: var(--space-4xl) 0 0;
+}
+
+.site-footer p, .site-footer p a {
+  color: var(--color-text-light);
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+}
+
+.site-footer p a {
+  margin-left: var(--space-lg);
+}
+
+@media (max-width: 960px) {
+  .page-shell,
+  .site-footer {
+    width: 100%;
+  }
+
+  .page-shell {
+    padding: 0;
+  }
+
+  .site-footer {
+    padding: var(--space-2xl) 0 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 var(--space-lg);
+  }
+
+  .badges {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .course-list {
+    grid-template-columns: 1fr;
+  }
+}
 
 [hidden] {
   display: none !important;
@@ -308,7 +663,16 @@
 }
 
 /* --------------------------------------------------------------------------
-   Related resources and previous / next navigation
+   Legal pages
+   -------------------------------------------------------------------------- */
+
+.legal p,
+.legal .card {
+  margin-bottom: var(--space-base);
+}
+
+/* --------------------------------------------------------------------------
+   Related resources
    -------------------------------------------------------------------------- */
 
 .related-list {
@@ -326,8 +690,7 @@
   transition: border-color var(--transition-base);
 }
 
-.related-list .card:hover,
-.pager a:hover {
+.related-list .card:hover {
   border-color: var(--color-primary);
 }
 
@@ -348,29 +711,6 @@
   text-transform: uppercase;
   color: var(--color-eyebrow);
   margin-bottom: var(--space-xs);
-}
-
-.pager {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--space-base);
-}
-
-.pager a {
-  display: block;
-  background: var(--color-surface-alt);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-  padding: var(--space-lg) var(--space-xl);
-  color: var(--color-text);
-  text-decoration: none;
-  font-weight: 700;
-  transition: border-color var(--transition-base);
-}
-
-.pager .next {
-  text-align: right;
-  grid-column: 2;
 }
 
 /* --------------------------------------------------------------------------
@@ -653,14 +993,6 @@ mark {
     flex-direction: column;
   }
 
-  .pager {
-    grid-template-columns: 1fr;
-  }
-
-  .pager .next {
-    grid-column: 1;
-  }
-
   .prose {
     font-size: var(--font-size-base);
   }
@@ -718,7 +1050,6 @@ mark {
 
   .hero-bar,
   .toc-col,
-  .pager-section,
   .related,
   .site-footer {
     display: none;
@@ -793,4 +1124,325 @@ mark {
 /* On course pages the cards are already grouped under the module heading */
 .module-group .resource-card .course-tag {
   display: none;
+}
+
+/* --------------------------------------------------------------------------
+   The screen look
+   -------------------------------------------------------------------------- */
+
+@media screen {
+  :root body {
+    --paper: #fbfaf7;
+    --panel: #f5f2eb;
+    --hover: #ece7dc;
+    --line: #e3ddd0;
+    --line-strong: #cfc8b8;
+    --teal: #0f5f6e;
+    --teal-soft: #e6f1f3;
+    --card-fill: #e3f0f2;
+    --card-line: #a9cfd6;
+    --ink: #22302f;
+    --muted: #65706d;
+
+    --color-bg: var(--paper);
+    --color-surface: var(--paper);
+    --color-surface-alt-bg: var(--paper);
+    --color-surface-alt: #ffffff;
+    --color-surface-alt-strong: #ffffff;
+    --color-text: var(--ink);
+    --color-text-light: var(--muted);
+    --color-eyebrow: var(--muted);
+    --color-border: var(--line);
+    --radius-md: 8px;
+    --radius-lg: 10px;
+
+    background: var(--paper);
+    color: var(--ink);
+  }
+
+  /* ---------------------------------------------------------- heading */
+
+  :root body .hero {
+    background: none;
+    color: var(--ink);
+    padding: 32px clamp(16px, 3vw, 40px) 0;
+  }
+
+  :root body .hero h1 {
+    margin: 0 0 8px;
+    font-size: 1.75rem;
+    color: var(--teal);
+  }
+
+  :root body .hero .lead {
+    max-width: 60rem;
+    margin: 0;
+    font-size: 1rem;
+    color: var(--ink);
+  }
+
+  :root body .hero .eyebrow {
+    display: none;
+  }
+
+  :root body .hero-bar {
+    justify-content: flex-end;
+    margin-bottom: 8px;
+  }
+
+  :root body .hero-bar nav {
+    margin-right: auto;
+  }
+
+  :root body .breadcrumb,
+  :root body .breadcrumb a,
+  :root body .breadcrumb li {
+    color: var(--muted);
+  }
+
+  :root body .hero .btn {
+    background: #ffffff;
+    color: var(--teal);
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+  }
+
+  :root body .hero .btn-download {
+    background: #ffffff;
+    color: var(--teal);
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+
+  :root body .badges {
+    margin-top: 16px;
+    gap: 8px;
+  }
+
+  :root body .badge {
+    background: var(--teal-soft);
+    border: 1px solid var(--card-line);
+    border-radius: 8px;
+    color: var(--teal);
+    padding: 3px 10px;
+  }
+
+  /* ----------------------------------------------------------- content */
+
+  :root body .main-content,
+  :root body .main-content > section,
+  :root body .toc-col,
+  :root body .related {
+    background: transparent;
+    border-color: var(--line);
+  }
+
+  :root body .main-content > section {
+    padding: 24px 0;
+    border: 0;
+  }
+
+  :root body .main-content .container {
+    padding-inline: clamp(16px, 3vw, 40px);
+    margin: 0;
+  }
+
+  :root body h2 {
+    color: var(--teal);
+  }
+
+  :root body .main-content h2 {
+    font-size: 1.5rem;
+  }
+
+  :root body .eyebrow,
+  :root body .card-kicker,
+  :root body .course-tag {
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--muted);
+  }
+
+  :root body .resource-card,
+  :root body .related-list .card {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    box-shadow: none;
+  }
+
+  :root body .resource-card:hover,
+  :root body .related-list .card:hover {
+    border-color: var(--teal);
+  }
+
+  :root body .resource-card h3 a {
+    color: var(--teal);
+    font-size: 1.1rem;
+  }
+
+  :root body .resource-card .btn {
+    display: none;
+  }
+
+  :root body .resource-card .card-tags li {
+    border-radius: 8px;
+    background: var(--panel);
+    border-color: var(--line);
+  }
+
+  :root body .search-input,
+  :root body .select-field select {
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    background: #ffffff;
+    color: var(--teal);
+  }
+
+  :root body .search-field,
+  :root body .search-input {
+    max-width: none;
+    color: var(--ink);
+  }
+
+  /* The page heading names the view, so the list needs no second one. */
+  :root body #all-resources {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  /* Search is hidden for now; remove this rule to bring it back. */
+  :root body .search-field {
+    display: none;
+  }
+
+  /* Filters as drop-downs. */
+  .selects {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+  }
+
+  .select-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-weight: 700;
+  }
+
+  :root body .select-field select {
+    width: 100%;
+    padding: 10px 12px;
+    font: inherit;
+    font-weight: 400;
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  /* An own arrow, because the native one sits against the edge. */
+  :root body .select-field select {
+    appearance: none;
+    padding-right: 44px;
+    background: #ffffff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%230f5f6e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 16px center;
+    text-overflow: ellipsis;
+  }
+
+  :root body .select-field select:disabled {
+    opacity: 0.55;
+    cursor: default;
+  }
+
+  /* Browsers treat a click on a drop-down like keyboard focus, so the mark is
+     the thin border in teal and no second ring. */
+  :root body .select-field select:focus,
+  :root body .select-field select:focus-visible {
+    border-color: var(--teal);
+    outline: none;
+    box-shadow: none;
+  }
+
+  /* ------------------------------------------------------ resource page */
+
+  :root body .resource-layout {
+    background: transparent;
+  }
+
+  :root body .toc-col {
+    border-left: 1px solid var(--line);
+  }
+
+  :root body .toc a[aria-current="true"] {
+    color: var(--teal);
+    border-color: var(--teal);
+  }
+
+  :root body .prose .table-wrap,
+  :root body .prose figure img {
+    border-color: var(--line);
+    border-radius: 10px;
+  }
+
+  :root body .site-footer {
+    background: transparent;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+  }
+
+  :root body .site-footer a,
+  :root body .site-footer p {
+    color: var(--muted);
+  }
+
+  /* The copyright line stays in one piece; the links move below it if needed. */
+  :root body .site-footer p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+  }
+
+  :root body .site-footer .copyright {
+    white-space: nowrap;
+  }
+
+  :root body .site-footer p a {
+    margin: 0;
+  }
+
+  /* The shared stylesheet sets the footer in bold. */
+  :root body .site-footer p,
+  :root body .site-footer p a {
+    font-weight: 400;
+  }
+
+  /* ------------------------------------------------------------ narrow */
+
+  @media (max-width: 700px) {
+    :root body .site-footer .copyright {
+      font-size: 0.8rem;
+    }
+
+    .selects {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    :root body .toc-col {
+      border-left: 0;
+    }
+  }
+
+  /* One left edge for header, worksheet and footer. */
+  :root body .template-main,
+  :root body .site-footer .container {
+    padding-inline: clamp(16px, 3vw, 40px);
+  }
+
+  :root body .hero .lead + .btn {
+    margin-top: 16px;
+  }
 }
