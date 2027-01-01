@@ -166,47 +166,17 @@
   }
 
   body.app .search-input,
-  body.app .chip {
+  body.app .select-field select {
     border: 1px solid var(--line-strong);
     border-radius: 8px;
     background: #ffffff;
     color: var(--teal);
   }
 
+  body.app .search-field,
   body.app .search-input {
+    max-width: none;
     color: var(--ink);
-  }
-
-  body.app .chip[aria-pressed="true"] {
-    background: var(--teal);
-    border-color: var(--teal);
-    color: #ffffff;
-  }
-
-  /* Modules of the chosen collection as a segmented control. */
-  body.app .filter-group[data-group="module"] legend {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-  }
-
-  body.app .filter-group[data-group="module"] .chips {
-    gap: 0;
-  }
-
-  body.app .filter-group[data-group="module"] .chip {
-    border-radius: 0;
-    margin: 0 -1px -1px 0;
-  }
-
-  body.app .filter-group[data-group="module"] .chip.first {
-    border-radius: 8px 0 0 8px;
-  }
-
-  body.app .filter-group[data-group="module"] .chip.last {
-    border-radius: 0 8px 8px 0;
   }
 
   /* The page heading names the view, so the list needs no second one. */
@@ -218,23 +188,33 @@
     clip-path: inset(50%);
   }
 
-  .topics-toggle {
-    align-self: flex-start;
-    width: max-content;
+  /* Filters as drop-downs. */
+  .selects {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
     margin-top: 16px;
-    padding: 8px 16px;
-    border: 1px solid var(--line-strong);
-    border-radius: 8px;
-    background: #ffffff;
+  }
+
+  .select-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-weight: 700;
+  }
+
+  body.app .select-field select {
+    width: 100%;
+    padding: 10px 12px;
     font: inherit;
-    font-size: 0.9rem;
-    color: var(--teal);
+    font-weight: 400;
+    color: var(--ink);
     cursor: pointer;
   }
 
-  .topics-toggle[aria-expanded="true"] {
-    background: var(--teal-soft);
-    border-color: var(--teal);
+  .select-field select:focus-visible {
+    outline: 2px solid var(--teal);
+    outline-offset: 2px;
   }
 
   /* ------------------------------------------------------ resource page */
@@ -291,13 +271,8 @@
       font-size: 0.8rem;
     }
 
-    body.app .filter-group[data-group="module"] .chips {
-      gap: 8px;
-    }
-
-    body.app .filter-group[data-group="module"] .chip {
-      margin: 0;
-      border-radius: 8px;
+    .selects {
+      grid-template-columns: minmax(0, 1fr);
     }
 
     body.app .toc-col {
