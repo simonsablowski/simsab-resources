@@ -1,0 +1,429 @@
+/* ==========================================================================
+   The visual language of the organisational assessment app (assess.simsab.net):
+   warm paper, teal headings, outlined boxes and a sidebar.
+
+   Screen only, so that the printed PDFs stay as they are. Applies to pages with
+   <body class="app">, and is loaded after resources.css.
+   ========================================================================== */
+
+@media screen {
+  body.app {
+    --paper: #fbfaf7;
+    --panel: #f5f2eb;
+    --hover: #ece7dc;
+    --line: #e3ddd0;
+    --line-strong: #cfc8b8;
+    --teal: #0f5f6e;
+    --teal-soft: #e6f1f3;
+    --card-fill: #e3f0f2;
+    --card-line: #a9cfd6;
+    --ink: #22302f;
+    --muted: #65706d;
+
+    --color-bg: var(--paper);
+    --color-surface: var(--paper);
+    --color-surface-alt-bg: var(--paper);
+    --color-surface-alt: #ffffff;
+    --color-surface-alt-strong: #ffffff;
+    --color-text: var(--ink);
+    --color-text-light: var(--muted);
+    --color-eyebrow: var(--muted);
+    --color-border: var(--line);
+    --radius-md: 8px;
+    --radius-lg: 10px;
+
+    background: var(--paper);
+    color: var(--ink);
+  }
+
+  /* ------------------------------------------------------------- shell */
+
+  body.app .page-shell {
+    width: auto;
+    margin: 0;
+    padding-left: 250px;
+  }
+
+  .sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 20;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 24px 16px;
+    overflow-y: auto;
+    background: var(--panel);
+    border-right: 1px solid var(--line);
+    font-size: 0.95rem;
+  }
+
+  .sidebar-title {
+    margin: 0 8px 16px;
+    font-family: var(--font-family-heading);
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--teal);
+    text-decoration: none;
+  }
+
+  .sidebar-menu {
+    display: none;
+  }
+
+  .sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .sidebar-nav h2 {
+    margin: 16px 8px 4px;
+    font-family: var(--font-family-body);
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--muted);
+  }
+
+  .nav-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 12px;
+    border: 0;
+    border-radius: 8px;
+    background: none;
+    font: inherit;
+    line-height: 1.3;
+    text-align: left;
+    text-decoration: none;
+    color: var(--teal);
+    cursor: pointer;
+  }
+
+  .nav-item:hover {
+    background: var(--hover);
+  }
+
+  .nav-item[aria-current="true"],
+  .nav-item[aria-current="page"],
+  .nav-item[aria-current="true"]:hover,
+  .nav-item[aria-current="page"]:hover {
+    background: var(--teal);
+    color: #ffffff;
+  }
+
+  .nav-item svg {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .nav-item.sub {
+    padding-block: 7px;
+    font-size: 0.9rem;
+  }
+
+  .sidebar-foot {
+    margin: auto 8px 0;
+    padding-top: 24px;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+
+  /* ---------------------------------------------------------- heading */
+
+  body.app .hero {
+    background: none;
+    color: var(--ink);
+    padding: 32px clamp(16px, 3vw, 40px) 0;
+  }
+
+  body.app .hero h1 {
+    margin: 0 0 8px;
+    font-size: 1.75rem;
+    color: var(--teal);
+  }
+
+  body.app .hero .lead {
+    max-width: 60rem;
+    margin: 0;
+    font-size: 1rem;
+    color: var(--ink);
+  }
+
+  body.app .hero .eyebrow {
+    display: none;
+  }
+
+  body.app .hero-bar {
+    justify-content: flex-end;
+    margin-bottom: 8px;
+  }
+
+  body.app .hero-bar nav {
+    margin-right: auto;
+  }
+
+  body.app .breadcrumb,
+  body.app .breadcrumb a,
+  body.app .breadcrumb li {
+    color: var(--muted);
+  }
+
+  body.app .hero .btn-download {
+    background: #ffffff;
+    color: var(--teal);
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+
+  body.app .badges {
+    margin-top: 16px;
+    gap: 8px;
+  }
+
+  body.app .badge {
+    background: var(--teal-soft);
+    border: 1px solid var(--card-line);
+    border-radius: 8px;
+    color: var(--teal);
+    padding: 3px 10px;
+  }
+
+  /* ----------------------------------------------------------- content */
+
+  body.app .main-content,
+  body.app .main-content > section,
+  body.app .toc-col,
+  body.app .related,
+  body.app .pager-section {
+    background: transparent;
+    border-color: var(--line);
+  }
+
+  body.app .main-content > section {
+    padding: 24px 0;
+    border: 0;
+  }
+
+  body.app .main-content .container {
+    padding-inline: clamp(16px, 3vw, 40px);
+    margin: 0;
+  }
+
+  body.app h2 {
+    color: var(--teal);
+  }
+
+  body.app .main-content h2 {
+    font-size: 1.5rem;
+  }
+
+  body.app .eyebrow,
+  body.app .card-kicker,
+  body.app .course-tag {
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--muted);
+  }
+
+  body.app .resource-card,
+  body.app .related-list .card,
+  body.app .pager a {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    box-shadow: none;
+  }
+
+  body.app .resource-card:hover,
+  body.app .related-list .card:hover,
+  body.app .pager a:hover {
+    border-color: var(--teal);
+  }
+
+  body.app .resource-card h3 a {
+    color: var(--teal);
+    font-size: 1.1rem;
+  }
+
+  body.app .resource-card .btn {
+    display: none;
+  }
+
+  body.app .resource-card .card-tags li {
+    border-radius: 8px;
+    background: var(--panel);
+    border-color: var(--line);
+  }
+
+  body.app .search-input,
+  body.app .chip {
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    background: #ffffff;
+    color: var(--teal);
+  }
+
+  body.app .search-input {
+    color: var(--ink);
+  }
+
+  body.app .chip[aria-pressed="true"] {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: #ffffff;
+  }
+
+  /* The sidebar replaces the collection filter. */
+  body.app .filter-group[data-group="collection"] {
+    display: none;
+  }
+
+  /* Modules of the chosen collection as a segmented control. */
+  body.app .filter-group[data-group="module"] legend {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  body.app .filter-group[data-group="module"] .chips {
+    gap: 0;
+  }
+
+  body.app .filter-group[data-group="module"] .chip {
+    border-radius: 0;
+    margin: 0 -1px -1px 0;
+  }
+
+  body.app .filter-group[data-group="module"] .chip.first {
+    border-radius: 8px 0 0 8px;
+  }
+
+  body.app .filter-group[data-group="module"] .chip.last {
+    border-radius: 0 8px 8px 0;
+  }
+
+  /* The page heading names the view, so the list needs no second one. */
+  body.app #all-resources {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .topics-toggle {
+    align-self: flex-start;
+    width: max-content;
+    margin-top: 16px;
+    padding: 8px 16px;
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    background: #ffffff;
+    font: inherit;
+    font-size: 0.9rem;
+    color: var(--teal);
+    cursor: pointer;
+  }
+
+  .topics-toggle[aria-expanded="true"] {
+    background: var(--teal-soft);
+    border-color: var(--teal);
+  }
+
+  /* ------------------------------------------------------ resource page */
+
+  body.app .resource-layout {
+    background: transparent;
+  }
+
+  body.app .toc-col {
+    border-left: 1px solid var(--line);
+  }
+
+  body.app .toc a[aria-current="true"] {
+    color: var(--teal);
+    border-color: var(--teal);
+  }
+
+  body.app .prose .table-wrap,
+  body.app .prose figure img {
+    border-color: var(--line);
+    border-radius: 10px;
+  }
+
+  body.app .site-footer {
+    background: transparent;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+  }
+
+  body.app .site-footer a,
+  body.app .site-footer p {
+    color: var(--muted);
+  }
+
+  /* ------------------------------------------------------------ narrow */
+
+  @media (max-width: 900px) {
+    body.app .page-shell {
+      padding-left: 0;
+    }
+
+    .sidebar {
+      position: static;
+      width: auto;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      border-right: 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .sidebar-title {
+      margin: 0;
+      font-size: 1.3rem;
+    }
+
+    .sidebar-menu {
+      display: inline-block;
+      padding: 6px 14px;
+      border: 1px solid var(--line-strong);
+      border-radius: 8px;
+      background: #ffffff;
+      font: inherit;
+      color: var(--teal);
+    }
+
+    .sidebar-nav,
+    .sidebar-foot {
+      display: none;
+    }
+
+    .sidebar.open .sidebar-nav {
+      display: flex;
+      width: 100%;
+      margin-top: 12px;
+    }
+
+    body.app .toc-col {
+      border-left: 0;
+    }
+  }
+}
